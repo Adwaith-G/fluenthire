@@ -1,0 +1,169 @@
+# software | Software development | Tech | Developers, full-stack and app roles
+Q Explain your main project.
+W Do you understand it end to end, and which part was yours?
+P The problem ; What you built and with what ; Your part ; One challenge and the result
+A My project is an attendance app for small tuition centres. Teachers were using paper registers, and parents never knew when a child was absent. We built an Android app with a Firebase database. My part was the login and the attendance screens. The hardest problem was working without internet, so I stored the records on the phone and synced them later. Two centres in my town are using it now.
+K problem/because/need, built/developed/used/created, my part/my role/i built/i designed/i worked, challenge/hard/difficult/issue
+Q What is object-oriented programming?
+W Can you explain concepts simply, with an example?
+P Define it in one line ; Name the four pillars ; Give a real example
+A Object-oriented programming means organising code around objects, which hold both data and behaviour. It has four main ideas: encapsulation, inheritance, polymorphism and abstraction. For example, in a banking app, an Account class keeps the balance private and allows changes only through deposit and withdraw. A Savings Account can inherit from it and add interest.
+K object/class, encapsulat, inherit, polymorph, abstract
+Q How do you debug a problem you have never seen before?
+W Do you work step by step instead of guessing?
+P Reproduce it ; Read the error and logs ; Narrow it down ; Fix, test and prevent
+A First, I try to reproduce the problem, because I cannot fix what I cannot see. Then I read the error message and the logs carefully. I narrow it down by checking one part at a time and looking at what changed recently. Once I find the cause, I fix it, test it, and add a test so that it does not come back.
+K reproduce/repeat, log/error message, narrow/isolate/step/one part, test/fix
+Q What is the difference between an array and a linked list?
+W Do you know trade-offs, not only definitions?
+P Memory layout ; Access speed ; Insert and delete ; When to use each
+A An array stores items next to each other in memory, so I can reach any item directly by its index in constant time. A linked list stores each item with a pointer to the next one, so to reach an item I have to walk through the list. However, inserting at a known position is cheaper in a linked list, because nothing needs to shift. I use an array when I read often.
+K memory/contiguous/next to, index/access/constant, pointer/node/next, insert/delete
+Q What is an API? Explain it to a non-technical person.
+W Can you communicate with clients?
+P Use a daily-life comparison ; Say what is sent and returned ; Give one real example
+A An API is like a waiter in a restaurant. You don't go into the kitchen. You give your order to the waiter, and the waiter brings back the food. In the same way, one app sends a request to another system and gets a response. For example, when a travel site shows prices from many airlines, it is asking each airline's API.
+K request/order/ask, response/return/bring, system/app/server, example/like
+Q What is the difference between SQL and NoSQL databases?
+W Can you choose the right tool?
+P Structure ; Relationships and transactions ; Scaling ; When you would use each
+A SQL databases store data in tables with a fixed schema, and they are strong at relationships and transactions. NoSQL databases store documents, key-value pairs or graphs, and the structure is more flexible. I would use SQL for a billing system, where accuracy is critical. I might use NoSQL for a chat app or a product catalogue, where the data changes shape often.
+K table/schema/structure, relation/join/transaction, flexible/document/key, use/example
+Q How do you use Git in a team?
+W Have you really worked with others on code?
+P Branch ; Small commits ; Pull request and review ; Resolve conflicts
+A I create a new branch for each feature, so the main branch always works. I make small commits with clear messages. When I finish, I open a pull request, and a teammate reviews it before we merge. If there is a conflict, I pull the latest changes, talk to the person who edited the same lines, and test again after resolving it.
+K branch, commit, review/pull request, conflict/merge
+Q What happens when you type a website address and press Enter?
+W Do you understand the basics of the web?
+P DNS lookup ; Connection ; Request and response ; Rendering
+A First, the browser finds the IP address of the site, using DNS. Then it opens a connection to that server, and for HTTPS it also sets up encryption. Next, it sends an HTTP request, and the server returns a response, usually HTML. Finally, the browser reads the HTML, downloads the CSS, JavaScript and images, and draws the page.
+K dns/ip address, connect/https/tcp, request/response, render/draw/html/display
+
+# data | Data and analytics | Tech | Data analyst, BI and data science starters
+Q Walk me through how you would analyse a new dataset.
+W Do you have a clear process?
+P Understand the question ; Clean the data ; Explore ; Share a finding and an action
+A I start with the business question, because that decides which data matters. Then I check the data for missing values, duplicates and wrong formats. After that, I explore it with simple summaries and charts to find patterns. Finally, I present two or three findings with a clear recommendation, not only the charts.
+K question/business/goal, clean/missing/duplicate, explore/chart/pattern/summary, recommend/finding/present/insight
+Q How do you handle missing data?
+W Do you think before you delete?
+P Find out why it is missing ; Measure how much ; Choose to remove, fill or flag ; Explain the effect
+A First, I find out why the values are missing, because that changes the solution. If only a few rows are affected and they are random, I may remove them. If a column is important, I may fill it with the median or a value from a similar group. I always note what I did, so that the reader knows how it could affect the result.
+K why/reason/random, remove/delete/drop, fill/median/mean/impute, note/document/effect/flag
+Q What is the difference between INNER JOIN and LEFT JOIN?
+W Can you use SQL in practice?
+P Define each ; Give one example ; Mention NULLs
+A An INNER JOIN returns only the rows that match in both tables. A LEFT JOIN returns every row from the left table, and shows NULL where there is no match on the right. For example, if I want all customers, including those who never ordered, I use a LEFT JOIN from customers to orders.
+K match/both, left/all, null/no match, example/customer
+Q Explain a technical result to a manager who is not technical.
+W Can you turn numbers into decisions?
+P Start with the conclusion ; Give one simple number ; Say what to do next
+A I would begin with the conclusion. For example: “We are losing customers in the second month, mostly those who never used the support chat.” Then I would show one simple chart. Finally, I would suggest an action, such as a welcome call in the first two weeks. I would keep the method for the end, in case they ask.
+K conclusion/first/main point, simple/chart/example, action/suggest/recommend/next
+Q Which tools have you used, and for what?
+W Real use, not a list of names.
+P Tool and task ; Level of comfort ; What you are learning now
+A I use Excel for quick checks and pivot tables. For larger data, I use SQL to filter and join tables, and Python with pandas for cleaning. I built two dashboards in Power BI for my final-year project on local fuel prices. At the moment, I am learning more about statistics so that I can test my conclusions properly.
+K excel/sql/python/power bi/tableau, used/use, project/dashboard/built, learning
+Q Correlation is not causation. What does that mean?
+W Do you avoid wrong conclusions?
+P Define it ; Give an example ; Say how you would check
+A It means two things can move together without one causing the other. For example, ice cream sales and drowning cases both rise in summer, but ice cream does not cause drowning. The heat explains both. Before I claim a cause, I look for other factors, and where possible I suggest a controlled test.
+K together/relat, cause, example, test/factor/experiment/check
+
+# support | IT support and networking | Tech | Helpdesk, system admin and network roles
+Q A user says the internet is not working. What do you do?
+W Do you troubleshoot in order and stay polite?
+P Ask questions ; Check the simple things ; Isolate the layer ; Confirm and document
+A First, I ask a few questions: is it one computer or everyone, and when did it start? Then I check simple things such as the cable, the Wi-Fi and the IP address. I ping the gateway and then an outside address, so I know whether the fault is local or with the provider. Once it works, I confirm with the user and note the solution in the ticket.
+K ask/question, cable/wi-fi/check, ping/ip/gateway, confirm/ticket/document/note
+Q What is the difference between TCP and UDP?
+W Clear basics with a use case.
+P Reliability ; Speed ; Example of each
+A TCP sets up a connection and checks that all the data arrives in order, so it is reliable. UDP sends data without checking, so it is faster but some packets may be lost. We use TCP for websites, email and file transfer. We use UDP for live video, voice calls and games, where speed matters more than a lost packet.
+K reliable/connection/order, fast/speed, lost/without, video/website/example/email
+Q What is DNS?
+W Can you explain simply?
+P Define it ; Compare it ; Say what happens when it fails
+A DNS stands for Domain Name System. It changes a website name into an IP address, like the contact list on a phone changes a name into a number. If DNS fails, you may still be connected to the internet, but websites will not open by name. In that case, I would test with an IP address and try another DNS server.
+K name/domain, ip/address/number, like/example, fail/test/server
+Q How do you explain a technical problem to an angry user?
+W Patience and simple language.
+P Listen ; Acknowledge ; Explain without jargon ; Give a time
+A I let the person finish, because they need to feel heard. Then I say something like, “I understand this is stopping your work, and I will help you now.” I explain the problem in plain words and avoid technical terms. I give a realistic time, and I call back even if it is not fixed yet, so they are not left waiting.
+K listen/finish/heard, understand/sorry, simple/plain/avoid, time/update/call back
+Q How do you prioritise many support tickets?
+W Do you think about business impact?
+P Impact ; Urgency ; Agreed response times ; Keep users informed
+A I look at impact and urgency. If a server is down and fifty people cannot work, that comes before one printer. I also check the agreed response times. For quick fixes, I sometimes clear a few together. I update the waiting users, so everyone knows that their ticket has been seen.
+K impact/affect/people, urgent/urgency, sla/response time/agreed, update/inform
+Q How would you protect an office network?
+W Security awareness.
+P Updates ; Passwords and access ; Firewall and backups ; Training people
+A I would work in layers. I would keep systems updated, use strong passwords with two-factor authentication, and give people only the access they need. I would set up a firewall and antivirus, and test the backups regularly. Finally, I would train the staff to recognise phishing emails, because many attacks start with one click.
+K update/patch, password/two-factor/access, firewall/antivirus, backup, train/phishing
+
+# testing | Software testing | Tech | Manual and automation QA roles
+Q What is the difference between severity and priority?
+W A standard QA concept, with examples.
+P Define severity ; Define priority ; Give an example where they differ
+A Severity shows how badly a bug affects the system. Priority shows how soon it should be fixed. They can be different. For example, a wrong company logo on the home page has low severity because everything works, but high priority because every customer sees it. A crash in a feature that almost nobody uses may be the opposite.
+K severity/affect/impact, priority/soon/fix, example, different/low/high
+Q How do you write a good bug report?
+W Would a developer be able to act on it?
+P Clear title ; Steps to reproduce ; Expected and actual result ; Evidence and environment
+A I write a short, specific title, such as “Login fails when the email has a capital letter”. Then I list the exact steps to reproduce it, the expected result and the actual result. I add the device, the version and a screenshot. Before I submit it, I repeat the steps once to make sure that they work.
+K title, step/reproduce, expected/actual, screenshot/version/device/log
+Q How would you test a login page?
+W Do you cover more than the happy path?
+P Valid login ; Invalid inputs ; Security ; Usability and devices
+A I would begin with a valid username and password. Then I would try wrong passwords, empty fields, very long text and special characters. For security, I would check that the password is hidden, that the account locks after several attempts, and that SQL injection fails. I would also test “Forgot password”, slow networks, and different browsers.
+K valid/correct, wrong/invalid/empty, security/lock/injection/hidden, browser/device/network/forgot
+Q When do you stop testing?
+W Practical judgement.
+P Exit criteria ; Coverage and open bugs ; Risk and time
+A Testing can never prove that there are no bugs, so I look at agreed exit criteria. For example, all critical test cases have passed, no high-severity bugs are open, and the main risks are covered. If time is short, I test the riskiest areas first and clearly report what was not tested, so that the manager can decide.
+K criteria/agreed, critical/severity/bugs, risk/cover, time/deadline/report
+Q A developer says your bug is not a bug. What do you do?
+W Communication without ego.
+P Recheck ; Show the requirement ; Discuss ; Involve the product owner if needed
+A I check it again first, because I could be wrong. Then I show the developer the steps, a recording, and the requirement it breaks. If the requirement is unclear, we ask the product owner together. My goal is a better product, not to win an argument. If it is not a bug, I close it and note the reason.
+K check/again/reproduce, requirement/show/evidence, discuss/talk/together, owner/manager/lead
+Q What is regression testing?
+W Do you know why it matters?
+P Define it ; Say when it is done ; Mention automation
+A Regression testing means checking that old features still work after a change. For example, a new payment option should not break the existing card payment. We do it before each release. Because the same tests are repeated many times, regression is usually the best place to start with automation.
+K old/existing/still work, change/new/after, release/before, automat
+
+# core | Core engineering | Tech | Mechanical, civil, electrical and electronics
+Q Tell me about your final-year project and your role in it.
+W Practical understanding and honesty about your part.
+P The aim ; Method and materials ; Your part ; Result and one improvement
+A Our project was a solar-powered water pump for small farms. The aim was to reduce diesel costs. I was responsible for selecting the motor and calculating the load. We tested it for two weeks at a farm near Palakkad, and it pumped around two thousand litres an hour in full sun. If I did it again, I would add a small battery for cloudy days.
+K aim/goal/purpose, i was/my role/responsib/my part, tested/result/measured, improve/again/learned
+Q How do you make sure of safety at a site or plant?
+W Safety must come before speed.
+P Risk check before work ; Protective equipment ; Training and signs ; Report near misses
+A Safety comes before speed. Before the work starts, I would check the risks and make sure everyone has a short safety talk. I would check helmets, gloves and harnesses, and lock out the power during maintenance. I would also ask people to report near misses, because a near miss today can become an accident tomorrow.
+K risk/hazard, helmet/protective/equipment/ppe, train/talk/sign, report/check
+Q A machine stops during production. What is your first step?
+W A logical approach under pressure.
+P Make it safe ; Inform ; Find the cause ; Restart and prevent
+A My first step is to make it safe, so I would isolate the power and keep people away. Then I would inform the supervisor and give a rough time. I would check the simple causes first, such as the power supply, overload and sensors, and then the maintenance record. After it restarts, I would record the root cause and suggest a preventive check.
+K safe/isolate/power, inform/supervisor, cause/check, record/prevent/maintenance
+Q How do you read and use technical drawings?
+W Practical basics.
+P Title block and scale ; Views and dimensions ; Tolerances and symbols ; Clarify doubts early
+A I start with the title block, to check the scale, the units and the revision number. Then I study the views and the main dimensions, and after that the tolerances, materials and symbols. If something does not match, I ask the designer before the work starts, because a mistake on paper is much cheaper than a mistake in steel or concrete.
+K scale/title/revision/unit, dimension/view, tolerance/symbol/material, ask/clarify/check
+Q How would you reduce cost without reducing quality?
+W Engineering plus business sense.
+P Find the waste ; Compare options ; Test ; Measure the saving
+A I would first look for waste, such as rework, scrap, waiting time and extra material. Then I would compare options, for example a different supplier or a better cutting plan. I would test the change on a small batch and check the quality against the standard. If the quality holds, I would apply it fully and measure the saving every month.
+K waste/scrap/rework, supplier/material/option/compare, test/quality/standard, measure/saving
+Q Would you work at a site or in the field?
+W Are your expectations realistic?
+P Answer directly ; Show you know the conditions ; Say what you gain from it
+A Yes, I would prefer to start on site. I know that it means long hours, heat and sometimes working on weekends. During my internship, I spent a month at a construction site, and I learned more there than in a whole semester. I believe an engineer who understands the site makes better designs later.
+K yes/prefer/willing, site/field, hours/weather/conditions/heat, learn/experience

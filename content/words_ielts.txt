@@ -1,0 +1,83 @@
+# i_trends | Describing charts | For Academic Writing Task 1
+rise | verb | to go up | ഉയരുക | Prices rose steadily.
+decline | noun | a fall | കുറവ് | There was a decline in sales.
+peak | verb | to reach the highest point | ഉച്ചസ്ഥായിയിലെത്തുക | Numbers peaked in 2015.
+fluctuate | verb | to go up and down often | ഏറ്റക്കുറച്ചിലുണ്ടാവുക | Oil prices fluctuated all year.
+remain stable | phrase | not to change | മാറ്റമില്ലാതെ തുടരുക | The figure remained stable.
+gradual | adjective | slow and steady | ക്രമേണയുള്ള | There was a gradual increase.
+sharp | adjective | sudden and large | കുത്തനെയുള്ള | We saw a sharp fall in May.
+proportion | noun | a part of the whole | അനുപാതം | A large proportion of users are young.
+approximately | adverb | about, not exactly | ഏകദേശം | Approximately half of them agreed.
+respectively | adverb | in the same order as mentioned | യഥാക്രമം | Rice and tea made up 40% and 20% respectively.
+twofold | adjective | two times as much | ഇരട്ടിയായ | There was a twofold increase.
+account for | phrase | to make up a part of | ഒരു ഭാഗമായിരിക്കുക | Cars account for half the traffic.
+
+# i_environment | Environment | A very common IELTS topic
+pollution | noun | harm to air, water or land | മലിനീകരണം | Air pollution is worse in winter.
+emission | noun | gas sent into the air | പുറന്തള്ളൽ | Factories must cut their emissions.
+renewable | adjective | that can be replaced naturally | പുനരുപയോഗിക്കാവുന്ന (ഊർജ്ജം) | Solar power is renewable energy.
+conservation | noun | the protection of nature | സംരക്ഷണം | Forest conservation protects our rivers.
+habitat | noun | the natural home of an animal | ആവാസവ്യവസ്ഥ | Tigers are losing their habitat.
+extinct | adjective | no longer existing | വംശനാശം സംഭവിച്ച | Many species may become extinct.
+deforestation | noun | the cutting down of forests | വനനശീകരണം | Deforestation causes landslides.
+climate change | noun | long-term change in the weather | കാലാവസ്ഥാ വ്യതിയാനം | Climate change affects farmers first.
+dispose of | phrase | to throw away | ഉപേക്ഷിക്കുക | We must dispose of plastic safely.
+scarce | adjective | not enough of | ദുർലഭമായ | Clean water is scarce in summer.
+ecosystem | noun | all living things in an area together | പരിസ്ഥിതി വ്യവസ്ഥ | Mangroves are a rich ecosystem.
+carbon footprint | noun | the carbon gases a person causes | കാർബൺ പാദമുദ്ര | Trains have a small carbon footprint.
+
+# i_society | Society and government | For Task 2 and Speaking Part 3
+citizen | noun | a member of a country | പൗരൻ | Every citizen can vote.
+policy | noun | an official plan | നയം | The new policy helps small shops.
+tax | noun | money paid to the government | നികുതി | Taxes pay for our schools.
+inequality | noun | an unfair difference between groups | അസമത്വം | Inequality is growing in cities.
+poverty | noun | being very poor | ദാരിദ്ര്യം | Education can reduce poverty.
+migration | noun | movement of people to live elsewhere | കുടിയേറ്റം | Migration changed our village.
+generation | noun | people of about the same age | തലമുറ | My generation grew up with phones.
+tradition | noun | an old custom | പാരമ്പര്യം | We should keep this tradition alive.
+welfare | noun | health, comfort and support | ക്ഷേമം | The state cares for their welfare.
+crime rate | noun | how much crime there is | കുറ്റകൃത്യ നിരക്ക് | The crime rate has fallen.
+infrastructure | noun | roads, power, water and so on | അടിസ്ഥാന സൗകര്യങ്ങൾ | Good infrastructure attracts companies.
+ageing population | noun | a society with more old people | പ്രായമാകുന്ന ജനസംഖ്യ | Kerala has an ageing population.
+
+# i_education | Education and work | For essays and discussion
+curriculum | noun | the subjects taught in a school | പാഠ്യപദ്ധതി | Life skills belong in the curriculum.
+compulsory | adjective | that you must do | നിർബന്ധിതമായ | School is compulsory until fourteen.
+literacy | noun | the ability to read and write | സാക്ഷരത | Kerala has high literacy.
+academic | adjective | of study and universities | അക്കാദമിക | Her academic results are excellent.
+vocational | adjective | teaching skills for a job | തൊഴിലധിഷ്ഠിത | He took a vocational course.
+tuition | noun | teaching, or money paid for it | ട്യൂഷൻ | Tuition is free in public schools.
+unemployment | noun | the situation of having no work | തൊഴിലില്ലായ്മ | Youth unemployment is a concern.
+career path | noun | the steps in a working life | തൊഴിൽ ജീവിതത്തിന്റെ വഴി | Nursing offers a clear career path.
+workforce | noun | all the people who work | തൊഴിൽസേന | Women are half of the workforce.
+automation | noun | machines doing human work | യന്ത്രവൽക്കരണം | Automation will change many jobs.
+work-life balance | noun | enough time for both work and life | ജോലിയും ജീവിതവും തമ്മിലുള്ള സന്തുലനം | I value my work-life balance.
+lifelong learning | noun | learning all through life | ജീവിതാന്ത്യം വരെയുള്ള പഠനം | Lifelong learning keeps the mind active.
+
+# i_health | Health and lifestyle | For essays and Speaking
+obesity | noun | being dangerously overweight | അമിതവണ്ണം | Obesity is rising among children.
+nutrition | noun | the food the body needs | പോഷണം | Good nutrition begins at home.
+sedentary | adjective | sitting too much | ഇരുന്നുള്ള (ജീവിതരീതി) | Office work is sedentary.
+prevention | noun | stopping something before it happens | പ്രതിരോധം | Prevention is better than cure.
+symptom | noun | a sign of illness | രോഗലക്ഷണം | Fever is a common symptom.
+epidemic | noun | a disease that spreads quickly | പകർച്ചവ്യാധി | The epidemic closed the schools.
+mental health | noun | the health of the mind | മാനസികാരോഗ്യം | Exercise improves mental health.
+life expectancy | noun | how long people usually live | ആയുർദൈർഘ്യം | Life expectancy has increased.
+addiction | noun | being unable to stop a habit | ആസക്തി | Phone addiction affects sleep.
+wellbeing | noun | being healthy and happy | സുഖാവസ്ഥ | Friends are important for our wellbeing.
+medical treatment | noun | care given for an illness | ചികിത്സ | Medical treatment can be expensive.
+moderate | adjective | not too much or too little | മിതമായ | Moderate exercise is enough.
+
+# i_academic | Academic verbs and links | To argue clearly and precisely
+argue | verb | to give reasons for a view | വാദിക്കുക | Some people argue that cars should be banned.
+claim | verb | to say something is true | അവകാശപ്പെടുക | The company claims it is safe.
+illustrate | verb | to show with an example | ഉദാഹരിക്കുക | This case illustrates the problem.
+indicate | verb | to show or suggest | സൂചിപ്പിക്കുക | The data indicate a change.
+derive from | phrase | to come from | ഉത്ഭവിക്കുക | The word derives from Latin.
+undermine | verb | to make weaker | ദുർബലപ്പെടുത്തുക | Corruption undermines trust.
+facilitate | verb | to make easier | സുഗമമാക്കുക | Technology facilitates learning.
+outweigh | verb | to be more important than | മുന്നിട്ടുനിൽക്കുക | The benefits outweigh the risks.
+controversial | adjective | causing disagreement | വിവാദപരമായ | It was a controversial decision.
+inevitable | adjective | that cannot be avoided | അനിവാര്യമായ | Some change is inevitable.
+adequate | adjective | enough | മതിയായ | They lack adequate training.
+to a large extent | phrase | mostly | വലിയൊരളവോളം | I agree to a large extent.

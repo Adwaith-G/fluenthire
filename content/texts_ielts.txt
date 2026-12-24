@@ -1,0 +1,189 @@
+# ie_l1 | Listening Part 1: Joining a swimming club | listening | A phone conversation. Part 1 is about everyday matters, and most answers are names, numbers and single words.
+> Receptionist | Lakeside Sports Centre, good afternoon. How can I help?
+> Man | Hello. I'd like to ask about joining the swimming club.
+> Receptionist | Certainly. I'll take a few details first. Could I have your name?
+> Man | It's Daniel Marlow. That's M, A, R, L, O, W.
+> Receptionist | Thank you, Mr Marlow. And a contact number?
+> Man | It's 0, 7, 7, 0, 0, 9, 0, 0, 4, 5, 8. Sorry, I'll check. Yes, it ends in 4, 5, 8.
+> Receptionist | Lovely. Do you live nearby?
+> Man | Quite near. I'm at 27 Orchard Street.
+> Receptionist | And have you swum with a club before?
+> Man | Not a club. I swam at university, but that's ten years ago. I'd say I'm an intermediate swimmer.
+> Receptionist | That's fine. We have intermediate sessions on Tuesdays and Thursdays. Tuesday is full at the moment, I'm afraid.
+> Man | Thursday suits me better in any case. What time does it start?
+> Receptionist | At a quarter past seven in the evening, and it lasts an hour.
+> Man | Perfect. And how much is it?
+> Receptionist | It's thirty-two pounds a month. There used to be a joining fee of fifteen pounds, but we're not charging it this month.
+> Man | Oh, good. Is there anything I need to bring?
+> Receptionist | You'll need a padlock for the lockers. Towels are provided. And please wear a cap. We sell those here if you haven't got one.
+> Man | I have one, thanks. Is there parking?
+> Receptionist | There is, behind the building. It's free for members, but you'll need to give us your car registration.
+> Man | I'll come by bicycle, actually.
+> Receptionist | Even better. Then I'd only ask you to fill in a health form on your first visit, so please come ten minutes early.
+h Complete the notes. Write one word or a number for each answer.
+_ Surname: Daniel ___ | Marlow | He spells it: M, A, R, L, O, W.
+_ Phone number ends in ___ | 458 | “It ends in 4, 5, 8.”
+_ Address: 27 ___ Street | Orchard | “I'm at 27 Orchard Street.”
+_ Level: ___ | intermediate | “I'd say I'm an intermediate swimmer.”
+_ Day of session: ___ | Thursday/Thursdays | Tuesday is full, and Thursday suits him better.
+_ Start time: ___ p.m. | 7.15/7:15/quarter past seven/a quarter past seven/seven fifteen | “At a quarter past seven in the evening.”
+_ Monthly cost: £___ | 32/£32/thirty-two/thirty two/32 pounds | “Thirty-two pounds a month.” The fifteen pounds is not charged.
+_ He must bring a ___ for the locker | padlock | “You'll need a padlock for the lockers.”
+_ He will travel by ___ | bicycle/bike/cycle | “I'll come by bicycle, actually.”
+_ On his first visit he must complete a ___ form | health | “Fill in a health form on your first visit.”
+
+# ie_l2 | Listening Part 2: A tour of a farm museum | listening | One person gives information to a group. Listen for changes of plan and for directions.
+> Guide | Good morning, everyone, and welcome to Hill End Farm Museum. My name's Grace. Before you go off on your own, I'll tell you a little about the place and what's on today.
+> Guide | The farm was started by the Carter family in 1842. They grew wheat at first, but the soil was poor, and it was sheep that made them rich. The last member of the family left in 1961, and for years the buildings were used only for storage. The museum opened in 1987, thanks to a group of local teachers.
+> Guide | Now, a couple of changes. The bread-making demonstration is normally at eleven, but our baker has been held up, so it'll be at half past twelve today. The tractor ride is running as usual, every thirty minutes from the main gate. I'm sorry to say that the watermill is closed for repairs until next month.
+> Guide | Let me help you find your way. We're standing at the entrance. If you take the path on your left, you'll come to the old schoolroom. It's worth seeing, and children can try writing with ink. Straight ahead of us is the pond, and the café is just beyond it. If you go right, you'll pass the orchard and reach the animals.
+> Guide | Speaking of animals, please don't feed the goats. They look hungry, but it's an act. You're welcome to feed the ducks, and you can buy a bag of grain at the shop for fifty pence. Please don't use bread, because it makes them ill.
+> Guide | Finally, tickets. The one you've bought today lets you return free of charge for a whole year, so don't throw it away. If you'd like a guided walk, put your name on the list at the shop. The walk is free, but there are only fifteen places. Enjoy your visit.
+h Choose the correct answer.
+? What made the Carter family rich? | sheep | wheat | bread | “It was sheep that made them rich.”
+? Who helped to open the museum? | local teachers | the Carter family | the government | “Thanks to a group of local teachers.”
+? What time is the bread-making today? | 12.30 | 11.00 | 11.30 | It is normally at eleven, but today at half past twelve.
+? Which part is closed? | the watermill | the schoolroom | the tractor ride | It is closed for repairs until next month.
+? What is on the path to the left? | the schoolroom | the café | the animals | “The path on your left… the old schoolroom.”
+? What is just beyond the pond? | the café | the orchard | the shop | “The café is just beyond it.”
+h Complete the sentences. Write one word or a number.
+_ Visitors must not feed the ___. | goats/goat | “Please don't feed the goats.”
+_ Bread makes the ducks ___. | ill/sick | “Because it makes them ill.”
+_ A ticket can be used again for one ___. | year | “Free of charge for a whole year.”
+_ The guided walk has only ___ places. | 15/fifteen | “There are only fifteen places.”
+
+# ie_l3 | Listening Part 3: Planning a project | listening | Two students and a tutor. Listen for who thinks what, and for changes of mind.
+> Tutor | Come in, both of you. So, Hannah and Omar, how is the project on food waste coming along?
+> Hannah | We've done most of the reading. The trouble is that the topic keeps getting bigger.
+> Tutor | That's normal. What are you focusing on?
+> Omar | At first we wanted to look at supermarkets, but they wouldn't share their figures. So we're looking at university canteens instead.
+> Tutor | A good decision. And how will you collect your data?
+> Hannah | I suggested a questionnaire, because it's quick.
+> Omar | I wasn't sure about that. People don't always admit how much they throw away. I thought we should weigh the waste ourselves.
+> Tutor | What do you think now, Hannah?
+> Hannah | Omar's right, actually. We'll weigh it, for two weeks. I'd still like to do a few interviews with the kitchen staff.
+> Tutor | Yes, they'll know things that numbers can't tell you. Have you asked for permission?
+> Omar | The manager has agreed, but she wants us to finish before the exams begin, because the kitchen gets busy then.
+> Tutor | Understandable. Now, I read your introduction. The writing is clear, but there are too many quotations. I'd like to hear your own voice more.
+> Hannah | OK. That was my part. I'll rewrite it.
+> Tutor | And the article by Lindqvist that you mention: how useful was it?
+> Omar | The method is excellent. We're going to copy it. But the study was done in Sweden, where canteens are quite different, so we can't really compare the results.
+> Tutor | Good point. Say exactly that in your report. So, what's next?
+> Hannah | We need to borrow scales from the science department.
+> Omar | I'll do that this afternoon. Then we'll draw up a timetable together on Friday.
+> Tutor | Excellent. Send me the timetable, and we'll meet again on the ninth.
+h Choose the correct answer.
+? Why did the students stop studying supermarkets? | They could not get the figures. | The topic was too small. | The tutor told them to. | “They wouldn't share their figures.”
+? What was Omar's worry about a questionnaire? | People may not be honest. | It takes too long. | It costs too much. | “People don't always admit how much they throw away.”
+? How will they collect their main data? | by weighing the waste | by questionnaire | by taking photographs | Hannah agrees: “We'll weigh it, for two weeks.”
+? When must they finish in the canteen? | before the exams | on Friday | on the ninth | “She wants us to finish before the exams begin.”
+? What is the tutor's criticism of the introduction? | It has too many quotations. | It is not clear. | It is too short. | “There are too many quotations.”
+? What do they think of Lindqvist's article? | The method is useful, but the results are hard to compare. | The results are useful, but the method is poor. | It is not useful at all. | “The method is excellent… we can't really compare the results.”
+h Who will do each thing? Choose Hannah, Omar or both.
+? Rewrite the introduction | Hannah | Omar | both | “That was my part. I'll rewrite it.”
+? Borrow the scales | Omar | Hannah | both | “I'll do that this afternoon.”
+? Draw up the timetable | both | Hannah | Omar | “We'll draw up a timetable together.”
+h Write one word.
+_ They also want to interview the kitchen ___. | staff | “A few interviews with the kitchen staff.”
+
+# ie_l4 | Listening Part 4: The history of the umbrella | listening | A lecture with no break. Read all the questions first and follow the order of the notes.
+> Lecturer | Today, in our series on everyday objects, I'd like to talk about the umbrella, which is a good deal older than most people imagine.
+> Lecturer | For most of its history it had nothing to do with rain. In ancient Egypt, Assyria and India, it gave protection from the sun, and it was a sign of rank. An ordinary person might be punished for using one. The word itself comes from the Latin “umbra”, meaning shade.
+> Lecturer | It was in China that people first made the umbrella waterproof, by putting wax on paper. Chinese craftsmen also made umbrellas that could be folded, using sliding metal parts that look surprisingly modern.
+> Lecturer | In Europe, the umbrella was for a long time seen as something for women. In London, in the 1750s, a traveller named Jonas Hanway began to carry one in the street. People laughed at him. The drivers of hired carriages were especially hostile, because they made most of their money on wet days, and they saw the umbrella as a threat to their income.
+> Lecturer | Early European umbrellas were not very practical. The frames were made from wood or whalebone, and the cloth was cotton covered with oil. They were heavy, and once wet they were difficult to open and close.
+> Lecturer | The great change came in 1852, when Samuel Fox introduced a frame made of steel. It was light, strong and, above all, cheap to produce. Within a few decades the umbrella had passed from the wealthy to almost everybody.
+> Lecturer | The next important step was the pocket umbrella, developed in Germany in the 1920s by Hans Haupt. He had been injured in the war and walked with a stick, and he found it awkward to carry a full-length umbrella as well.
+> Lecturer | Today the main concern is waste. Vast numbers of cheap umbrellas are thrown away each year, often after a single storm. They are hard to recycle, because the metal, plastic and cloth are difficult to separate. Some designers are now producing umbrellas from one material only, and in several cities you can borrow one, as you might a bicycle.
+h Complete the notes. Write one word or a number for each answer.
+_ In ancient times the umbrella gave protection from the ___. | sun | “It gave protection from the sun.”
+_ The Latin word “umbra” means ___. | shade | “Meaning shade.”
+_ The Chinese made paper waterproof with ___. | wax | “By putting wax on paper.”
+_ In London, Hanway was opposed by the drivers of ___. | carriages/hired carriages | They earned most on wet days.
+_ Early European frames were made of wood or ___. | whalebone/whale bone | “From wood or whalebone.”
+_ In 1852 Samuel Fox introduced a frame made of ___. | steel | “A frame made of steel.”
+_ The most important advantage of the new frame was that it was ___ to produce. | cheap | “Above all, cheap to produce.”
+_ The pocket umbrella was developed in ___. | Germany | “Developed in Germany in the 1920s.”
+_ Haupt already had to carry a walking ___. | stick | “He walked with a stick.”
+_ In several cities people can now ___ an umbrella. | borrow | “You can borrow one, as you might a bicycle.”
+
+# ie_r1 | Reading 1: The return of the stepwell | reading | Academic style. Shorter than a real passage. Give yourself 15 minutes.
+. A  In the dry regions of western India, the visitor sometimes comes to the edge of what looks like a building turned upside down. Flights of steps, pillars and carved galleries go down into the earth, sometimes for several storeys, until they reach water. These are stepwells, and for more than a thousand years they made life possible in places where rain falls for only a few weeks of the year.
+. B  The principle is simple. An ordinary well gives access to water only through a rope and a bucket. In a stepwell, people walk down to the water itself, whatever its level. After the monsoon, only a few steps may be visible; by early summer, the user may have to descend to the bottom. The structure therefore works in every season, and it can be cleaned and repaired from the inside when the water is low.
+. C  Stepwells were also social places. Several degrees cooler than the surface, they offered shade to travellers and traders. Because fetching water was usually the work of women, the wells were among the few public places where women could meet and talk freely. Many were paid for by wealthy women, and inscriptions still record their names.
+. D  Their decline had several causes. Under British rule, officials regarded the open water as unhealthy, and with some reason: parasites were present in many wells. Pipes and pumps were installed, and stepwells lost their purpose. Later, electric pumps allowed farmers to draw water from far deeper underground. The water table fell, and many stepwells dried up altogether. Some were filled with rubbish, and others disappeared beneath new buildings.
+. E  In recent years there has been renewed interest. In several cities, old wells have been cleared of mud and waste, often by volunteers, and in some cases water has returned. Supporters argue that restored wells can collect rainwater and help to refill the ground beneath. Engineers are more cautious. A single well, they point out, makes little difference to a city of millions, and without control of pumping, the gains will soon be lost.
+. F  Perhaps the greatest value of the stepwell today is as a lesson. It was built on the understanding that water is limited and changes with the seasons, and that a community must look after it together. Modern taps, by hiding the source, make it easy to forget both facts.
+h Do these statements agree with the passage? Choose True, False or Not given.
+? Stepwells were built in areas with rain throughout the year. | False | True | Not given | Rain there “falls for only a few weeks of the year”.
+? Stepwells could be repaired when the water level was low. | True | False | Not given | Paragraph B: “cleaned and repaired from the inside when the water is low”.
+? Stepwells were more expensive to build than ordinary wells. | Not given | True | False | The passage does not compare the cost.
+? British officials had no good reason to worry about health. | False | True | Not given | They worried “with some reason”, because parasites were present.
+? Volunteers have helped to clean some old wells. | True | False | Not given | Paragraph E: “often by volunteers”.
+h Which paragraph contains this information? Choose the letter.
+? a reason why stepwells were important to women | C | B | D | F | Women could meet and talk freely there.
+? doubts about how much restored wells can achieve | E | A | D | F | Engineers “are more cautious”.
+h Complete the sentences with one word from the passage.
+_ In an ordinary well, people need a rope and a ___. | bucket | Paragraph B.
+_ Electric pumps caused the water ___ to fall. | table | Paragraph D: “The water table fell.”
+_ The writer says that modern taps hide the ___ of water. | source | Paragraph F: “by hiding the source”.
+
+# ie_r2 | Reading 2: How babies hear language | reading | Academic style. Shorter than a real passage. Give yourself 15 minutes.
+. A  A newborn child knows no words, yet it is not a beginner. Hearing develops well before birth, and in the last months of pregnancy the rhythm and melody of speech reach the child, although individual sounds are blurred. Studies in which babies suck on a special dummy to hear a recording show that, within days of birth, they prefer their mother's voice to a stranger's and the family's language to one with a different rhythm.
+. B  In the first half-year, infants have an ability that adults have lost. They can distinguish speech sounds from almost any language. Japanese adults, for instance, often find it hard to hear the difference between the English “r” and “l”, since Japanese does not use it. Japanese babies of six months notice it as easily as American ones do. By their first birthday, however, most have become less sensitive to contrasts that their own language ignores.
+. C  This was once described simply as a loss. Many researchers now see it as specialisation. The child is directing attention to the differences that matter, and those who do so early tend, on average, to have larger vocabularies later. To learn one language well, it seems, the brain must stop treating all sounds as equally important.
+. D  What drives the process? Quantity of speech plays a part, but the source also matters. In a well-known experiment, American babies of nine months were exposed to Mandarin. One group played with a Mandarin speaker, while others saw the same person on a screen or only heard the voice. After twelve sessions, those who had met the speaker could distinguish Mandarin sounds. Those who had watched or listened to recordings had learned nothing measurable.
+. E  The finding is often quoted against educational videos for infants. It should not be stretched too far, since the study was small and looked at only one skill. But it fits a wider pattern: babies learn language from people who respond to them. A pause, a smile, a turn of the head tell the child that these noises are meant for him or her.
+. F  Children in bilingual homes face a more complex task, and it used to be feared that two languages would confuse them. The evidence is reassuring. They may know fewer words in each language at first, but their total vocabulary is usually similar to that of other children, and they reach the main stages of speech at about the same age.
+h Choose the correct answer.
+? What can babies already recognise soon after birth? | the rhythm of the family's language | individual words | the difference between two voices on a screen | Paragraph A: they prefer the family's language “to one with a different rhythm”.
+? The example of Japanese babies shows that… | young infants hear differences that adults of their language may not | Japanese is harder than English | American babies hear better | Paragraph B.
+? In paragraph C, the change in the first year is described as… | a useful focusing of attention | a sign of poor hearing | a result of too much speech | “Many researchers now see it as specialisation.”
+? In the Mandarin experiment, which babies learned? | those who met the speaker | those who watched the screen | all three groups | Paragraph D.
+? What is the writer's attitude to the experiment? | It is interesting but limited. | It is wrong. | It proves that all videos are harmful. | “It should not be stretched too far.”
+h Choose Yes, No or Not given to match the writer's views.
+? Bilingual children speak much later than others. | No | Yes | Not given | They reach the main stages “at about the same age”.
+? Parents should speak only one language at home. | Not given | Yes | No | The writer gives no such advice.
+? Babies need signs that speech is meant for them. | Yes | No | Not given | Paragraph E: a pause, a smile, a turn of the head.
+h Complete the summary with one word from the passage.
+_ Researchers used a special ___ that babies suck to test what they prefer to hear. | dummy | Paragraph A.
+_ A bilingual child's total ___ is usually similar to that of other children. | vocabulary | Paragraph F.
+
+# ie_r3 | Reading 3: The trouble with averages | reading | Academic style and more abstract, like the last passage in the test. Give yourself 20 minutes.
+. A  In the late 1940s, the United States Air Force had a problem: too many pilots were losing control of their aircraft. One suspicion was that the cockpit, designed around the average pilot of 1926, no longer fitted a taller generation. In 1950 a young researcher, Gilbert Daniels, was given the measurements of more than four thousand pilots. He chose ten dimensions, such as height, chest and sleeve length, and asked how many men were close to the average on all ten. His superiors expected most of them to be. The answer was none.
+. B  Daniels's conclusion was blunt. A cockpit designed for the average man fitted nobody. The Air Force responded by demanding equipment that could be adjusted: seats, pedals and helmet straps. Manufacturers protested that this would be costly, but solutions turned out to be neither difficult nor expensive.
+. C  The story is a favourite of those who argue that we rely too heavily on averages, and the point can be extended. An average income tells us little about a town in which a few are very rich. A medicine that helps patients “on average” may do a great deal for some and nothing for others. In each case, a single number hides the very variety that we need to see.
+. D  It would be a mistake, though, to conclude that averages are useless. An insurance company does not need to know who will have an accident, only how many people will. A public health officer comparing two regions must begin somewhere, and an average is a sensible place to begin. The difficulty arises when a figure that describes a group is used to judge a member of it.
+. E  Why do we make this error so readily? Part of the answer is convenience, since one number is easier to remember than a range. But there is also a habit of thought. In the nineteenth century, the astronomer Adolphe Quetelet applied to human beings the method that he used for the stars. Astronomers took the average of many imperfect observations to find the true position of a planet. Quetelet went further: he treated the average man as the true one, and individuals as errors. Few would say so today. Yet whenever a child is described as “behind” because of a chart, something of the idea survives.
+. F  The remedy is not to abandon statistics but to ask for more of them. How widely are the results spread? Are there two groups hidden within one? A map of a country that gave only its average height above sea level would be accurate, and quite useless to a walker.
+h Choose the correct answer.
+? What did Daniels's superiors expect? | that most pilots would be near the average | that pilots had become shorter | that no pilot would fit | “His superiors expected most of them to be.”
+? What was the result of his work? | Equipment was made adjustable. | Taller pilots were refused. | A new average was used. | Paragraph B.
+? Why does the writer mention insurance companies? | to show where averages are useful | to show how averages mislead | to explain how accidents happen | Paragraph D gives cases where averages work.
+? What did Quetelet believe? | The average person was the ideal, and differences were errors. | Stars and people cannot be compared. | Averages should not be used for planets. | Paragraph E.
+? What is the purpose of the map in paragraph F? | to show that an accurate average can be useless | to show that maps are often wrong | to help walkers | “Accurate, and quite useless to a walker.”
+h Do these statements agree with the passage? Choose True, False or Not given.
+? Manufacturers were at first unhappy with the Air Force's demand. | True | False | Not given | “Manufacturers protested that this would be costly.”
+? Making equipment adjustable proved to be very expensive. | False | True | Not given | “Neither difficult nor expensive.”
+? The number of accidents fell sharply after 1950. | Not given | True | False | The passage does not say what happened to accidents.
+h Complete the sentences with one word from the passage.
+_ An average ___ says little about a town with a few very rich people. | income | Paragraph C.
+_ Problems arise when a group figure is used to ___ one member of the group. | judge | Paragraph D.
+
+# ie_g1 | General Training: Notices at work | reading | General Training has shorter, practical texts first. Give yourself 10 minutes.
+. STAFF HOLIDAYS. Full-time staff receive 24 days of paid holiday a year, in addition to public holidays. Requests must be made on the online form at least three weeks in advance. Requests for more than ten working days together need the approval of the department head. Up to five unused days may be carried into the next year, but they must be used by 31 March.
+. No holidays will be approved between 10 and 31 December in the warehouse, as this is our busiest period. Other departments are not affected.
+. ILLNESS. If you are ill, telephone your supervisor before your shift begins. Do not send a text message. A doctor's certificate is needed for absences of four days or more. Staff who become ill during a holiday may claim those days back if they provide a certificate.
+. SAFETY SHOES. From 1 May, safety shoes must be worn by everyone who enters the loading area, including visitors and office staff. The company will pay up to £45 for one pair a year. Keep your receipt and give it to Ms Allen in the finance office. Shoes for visitors are kept at reception.
+h Choose True, False or Not given.
+? Public holidays are included in the 24 days. | False | True | Not given | They are “in addition to public holidays”.
+? Office staff can take a holiday in the middle of December. | True | False | Not given | Only the warehouse is affected.
+? You may report illness by text message. | False | True | Not given | “Do not send a text message.”
+? Part-time staff receive twelve days of holiday. | Not given | True | False | The notice speaks only about full-time staff.
+? Visitors to the loading area must wear safety shoes. | True | False | Not given | “Including visitors and office staff.”
+h Write a number or one word from the text.
+_ How many weeks before a holiday must you ask? | 3/three | “At least three weeks in advance.”
+_ How many unused days can you keep for next year? | 5/five | “Up to five unused days.”
+_ After an absence of ___ days you need a doctor's certificate. | 4/four | “Four days or more.”
+_ To get money for shoes, give Ms Allen your ___. | receipt | “Keep your receipt and give it to Ms Allen.”
+_ Where are the visitors' shoes kept? | reception/at reception | “Shoes for visitors are kept at reception.”

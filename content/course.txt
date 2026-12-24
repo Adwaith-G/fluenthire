@@ -1,0 +1,87 @@
+# a1 | Beginner | തുടക്കക്കാർക്ക് | A1 | Your first sentences: who you are, what you have, and what you do every day.
+u Hello! | Introduce yourself and others
+s guide:g_learn, lesson:tobe, lesson:pronouns, words:c_people, text:a1_meet
+u My things and my family | Say what you have and whose it is
+s lesson:havegot, lesson:thisthat, lesson:possessives, lesson:nouns
+u My day | Describe your routine
+s lesson:sentence, lesson:presentsimple, words:c_home, text:a1_day, lesson:timedates
+u At the shop | Ask for things and understand prices
+s lesson:therebe, lesson:questions, words:c_shop, text:a1_shop, lesson:imperatives
+u Checkpoint | Put it together
+s lesson:presentcontinuous, words:c_food, track:s_a1, write:wa1_me
+
+# a2 | Elementary | അടിസ്ഥാനം | A2 | Talk about the past, make plans, and manage everyday situations.
+u What happened? | Tell a simple story
+s lesson:auxiliaries, lesson:pastsimple, lesson:irregular, lesson:pastcontinuous, text:a2_email
+u Getting around | Ask the way and travel
+s lesson:prepplace, words:c_travel, text:a2_directions, lesson:articles
+u Feeling well | Speak to a doctor and give advice
+s words:c_health, lesson:modals, text:a2_doctor, lesson:purpose
+u How much, how many? | Compare and count
+s lesson:quantifiers, lesson:adjectives, lesson:adverbs, lesson:partsofspeech
+u Plans | Talk about the future
+s lesson:futureforms, lesson:twoobjects, lesson:agreement, words:c_weather
+u Checkpoint | Put it together
+s track:s_a2, write:wa2_mail
+
+# b1 | Intermediate | ഇടത്തരം | B1 | Share experiences, give opinions with reasons, and handle most daily situations.
+u Experiences | Link the past to now
+s lesson:presentperfect, lesson:justyet, lesson:presentperfectcont, words:c_study
+u Feelings | Say how things make you feel
+s lesson:edging, words:c_feelings, lesson:stative, lesson:sosuch
+u Work and change | Talk about jobs and habits
+s text:b1_job, lesson:usedto, lesson:pasthabits, lesson:obligation, lesson:gerunds
+u If… | Real and imaginary situations
+s lesson:conditionals, lesson:certainty, lesson:negatives, text:b1_flat
+u People and places | Describe exactly
+s lesson:relative, words:c_town, lesson:zeroarticle, lesson:eachboth, lesson:phrasal
+u News and stories | Read and retell
+s text:b1_plastic, lesson:passive, lesson:reported, words:c_media, lesson:tensemap
+u Joining ideas | Speak and write smoothly
+s lesson:connectors, lesson:contrast2, lesson:prepverbs, words:c_colloc
+u Checkpoint | Put it together
+s track:s_b1, write:wb1_story, write:wb1_complaint
+
+# b2 | Upper intermediate | ഉയർന്ന ഇടത്തരം | B2 | Argue a point, understand natural speech, and write clear, organised texts.
+u Guessing and certainty | Work out what is or was true
+s lesson:deductnow, lesson:deductpast, lesson:pastability, lesson:pastperfect
+u Regrets and wishes | Imagine another past
+s lesson:mixedcond, lesson:wish, text:b2_sleep
+u Precision | Choose the exact form
+s lesson:doingchange, lesson:gradable, lesson:morecompare, lesson:aslike
+u At work | Natural workplace English
+s text:b2_remote, lesson:causative, lesson:phrasalorder, lesson:indianisms, lesson:polite, lesson:tensechoice
+u Reporting | Pass on news and views
+s lesson:askreport, lesson:passive2, text:b2_news, lesson:futureadvanced
+u Better words | Grow your vocabulary faster
+s lesson:wordforms, lesson:saytell, words:idioms, lesson:ukus
+u Checkpoint | Put it together
+s lesson:punctuation, lesson:pronunciation, track:s_b2, write:wb2_opinion
+
+# c1 | Advanced | ഉന്നതം | C1 | Speak and write with precision, emphasis and the right tone.
+u Emphasis | Put the focus where you want it
+s lesson:cleft, lesson:inversion, lesson:invertcond
+u Shorter and smoother | Say more with fewer words
+s lesson:participle, lesson:ellipsis, lesson:nounmod, text:c1_memory
+u Beyond real time | Subtle uses of tense
+s lesson:presentuses, lesson:futurepast, lesson:unrealtime, lesson:subjunctive
+u Formal and careful | Write for study and work
+s lesson:nominal, lesson:hedging, words:discussion, text:c1_lecture
+u Checkpoint | Put it together
+s lesson:discourse, lesson:parallel, track:s_c1, write:wc1_report
+
+# ielts | IELTS preparation | IELTS തയ്യാറെടുപ്പ് | IELTS | For Academic and General Training. All practice here is our own, written in the style of the test. Best started at level B1 or higher.
+u Know the test | What it is and how it is marked
+s guide:g_ielts, words:i_society
+u Listening | One set of four parts, 40 questions
+s guide:g_listen, text:ie_l1, text:ie_l2, text:ie_l3, text:ie_l4
+u Reading | Three Academic texts and one for General Training
+s guide:g_read, words:i_academic, text:ie_r1, text:ie_r2, text:ie_r3, text:ie_g1
+u Writing Task 1 | A table for Academic, a letter for General Training
+s guide:g_task1, words:i_trends, lesson:nominal, write:wi_a1, write:wi_g1
+u Writing Task 2 | Two full essays with model answers
+s guide:g_task2, words:i_environment, words:i_education, lesson:hedging, write:wi_t2a, write:wi_t2b
+u Speaking | All three parts
+s guide:g_speak, words:i_health, track:s_i1, track:s_i2, track:s_i3
+u Ready | The last week
+s guide:g_testday

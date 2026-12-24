@@ -1,0 +1,148 @@
+# questions | Asking questions | ചോദ്യങ്ങൾ | Basic
+. In a question, the auxiliary comes before the subject. In an indirect question, which is more polite, the word order goes back to normal.
+~ "What is your name?" എന്നതിൽ is ആദ്യം. "Could you tell me what your name is?" എന്നതിൽ സാധാരണ ക്രമം.
+= Yes / no | Do you…? Are you…? Have you…? Can you…?
+= Wh- | Question word + auxiliary + subject + verb: Where do you work?
+= Indirect | Could you tell me + question word + subject + verb
+- What does a typical day look like? | ഒരു സാധാരണ ദിവസം എങ്ങനെയായിരിക്കും?
+- Could you tell me when the results will be out? | ഫലം എപ്പോൾ വരുമെന്ന് പറയാമോ?
+x What you are doing? | What are you doing? | Put the auxiliary before the subject.
+x Can you tell me what is the salary? | Can you tell me what the salary is? | Indirect questions use normal order.
+i Ask at the end: “Could you tell me what the next step is?”
+? ___ the training last? | How long does | How long is | How much long | Question word plus “does” plus subject.
+? Which is correct? | Where do you live? | Where you live? | Where you are living? | “Do” comes before the subject.
+? Could you tell me where ___? | the office is | is the office | does the office | Indirect questions use normal order.
+? What ___ the job involve? | does | do | is | “The job” is singular.
+? Who ___ the team? | leads | does lead | do leads | When “who” is the subject, no auxiliary is needed.
+
+# negatives | Negatives and question tags | നിഷേധവും "അല്ലേ" എന്നതും | Core
+. Add “not” after the auxiliary. Use only one negative in a sentence. A question tag repeats the auxiliary: positive sentence, negative tag.
+~ "അല്ലേ?" എന്നതിന് "isn't it?" എല്ലായിടത്തും ചേരില്ല. You are ready, aren't you? He works here, doesn't he?
+= Negative | subject + auxiliary + not + verb
+= Tag | You can drive, can't you? · She didn't call, did she?
+= Agreeing with a negative | “You don't drive?” – “No, I don't.”
+- I don't have any work experience yet. | എനിക്ക് ഇതുവരെ ജോലി പരിചയമില്ല.
+- The office is in Kakkanad, isn't it? | ഓഫീസ് കാക്കനാട്ടാണ്, അല്ലേ?
+x I don't know nothing. | I don't know anything. | One negative is enough.
+x You are coming, isn't it? | You are coming, aren't you? | The tag must match the auxiliary.
+i If asked “You don't have experience?”, answer “No, I don't, but I have done two related projects.”
+? You have applied, ___? | haven't you | isn't it | don't you | The tag repeats “have”.
+? I don't have ___ issues with shifts. | any | no | none | Avoid a double negative.
+? She works here, ___? | doesn't she | isn't she | don't she | The present simple uses “does”.
+? “You haven't used Tally?” If you have not, say: | No, I haven't. | Yes, I haven't. | Yes, I didn't. | “No” goes with the negative.
+? He ___ never late. | is | isn't | doesn't | “Never” is already negative.
+
+# conditionals | If sentences | "എങ്കിൽ" വാക്യങ്ങൾ | Core
+. The verb forms show how real the situation is: always true, likely, imaginary, or too late.
+~ Second conditional: സാങ്കൽപ്പികം — "ഞാൻ മാനേജർ ആയിരുന്നെങ്കിൽ..." = If I were the manager, I would...
+= Zero (fact) | If + present, present: If you save often, you lose less.
+= First (likely) | If + present, will: If I get the job, I will relocate.
+= Second (imaginary) | If + past, would: If I had more time, I would learn design.
+= Third (too late) | If + had + participle, would have + participle: If I had asked, I would have saved time.
+- If a customer shouted at me, I would stay calm. | ഒരു ഉപഭോക്താവ് ദേഷ്യപ്പെട്ടാൽ ഞാൻ ശാന്തമായിരിക്കും.
+x If I will get the job, I will move. | If I get the job, I will move. | No “will” in the “if” part.
+x If I would be the manager, I would help. | If I were the manager, I would help. | Use the past form after “if” for imagination.
+i “What would you do if…?” needs the second conditional: “I would first listen, then I would…”
+? If I ___ selected, I will join at once. | am | will be | would be | Present after “if” in the first conditional.
+? If I were you, I ___ accept it. | would | will | had | Second conditional.
+? If we had planned better, we ___ on time. | would have finished | will finish | would finished | Third conditional.
+? “What would you do if a colleague made a mistake?” | I would speak to them privately. | I will spoke to them. | I am speaking to them. | Match “would” in the question.
+? If you ___ water to 100°C, it boils at sea level. | heat | will heat | heated | Facts use the zero conditional.
+
+# reported | Reported speech | മറ്റൊരാൾ പറഞ്ഞത് പറയാൻ | Advanced
+. When you report what someone said, the tense usually moves one step back, and words like “tomorrow” change.
+~ He said, "I am busy" → He said that he was busy.
+= am / is → was | “I am tired.” → She said she was tired.
+= past / perfect → had | “I finished.” → He said he had finished.
+= will → would, can → could | “I will call.” → She said she would call.
+= Question | “Where do you live?” → They asked where I lived.
+= Request | “Please wait.” → He asked me to wait.
+- My manager told me that I had done a good job. | ഞാൻ നന്നായി ചെയ്തു എന്ന് മാനേജർ പറഞ്ഞു.
+x He said me to wait. | He told me to wait. | “Tell” takes a person. “Say” does not.
+x She asked where was I. | She asked where I was. | Reported questions use normal order.
+i Report praise simply: “My supervisor told me that my reports were always clear.”
+? She ___ me that the job was open. | told | said | spoke | “Tell” is followed by a person.
+? He said he ___ help. | would | will can | wills | “Will” becomes “would”.
+? They asked me where I ___. | lived | do live | did I live | Reported questions use normal order and a past verb.
+? The client asked us ___ the price. | to reduce | reduce | reducing | Reported request: “ask someone to do”.
+
+# relative | Who, which, that, whose | ബന്ധസൂചക വാക്യങ്ങൾ | Core
+. A relative clause adds information about a noun. Use who for people, which for things, that for both, whose for possession and where for places.
+~ "ഞാൻ ചെയ്ത പ്രോജക്റ്റ്" = the project that I did. മലയാളത്തിൽ വിവരണം മുൻപിൽ, ഇംഗ്ലീഷിൽ പിന്നിൽ.
+= Essential | The app that I built has 300 users.
+= Extra (commas, no “that”) | My project, which took three months, won a prize.
+- I like managers who give clear feedback. | വ്യക്തമായ അഭിപ്രായം പറയുന്ന മാനേജർമാരെ എനിക്ക് ഇഷ്ടമാണ്.
+- The company where I did my internship is in Kochi. | ഞാൻ ഇന്റേൺഷിപ്പ് ചെയ്ത കമ്പനി കൊച്ചിയിലാണ്.
+x The person which called you is here. | The person who called you is here. | Use “who” for people.
+x The project that I did it was hard. | The project that I did was hard. | Do not repeat the object.
+i Join two short sentences: “I did a project that reduced billing time by half.”
+? I worked with a team ___ was very supportive. | that | who's | whose | “That” works for a group or thing.
+? She is the manager ___ hired me. | who | which | whose | “Who” is for people.
+? The student ___ project won is my friend. | whose | who | that | “Whose” shows possession.
+? This is the office ___ I trained. | where | which | who | “Where” is for places.
+
+# connectors | Linking words | ബന്ധിപ്പിക്കുന്ന വാക്കുകൾ | Core
+. Linking words show how ideas connect. They make an answer easy to follow.
+~ because = കാരണം, although = എങ്കിലും, so = അതുകൊണ്ട്, however = എന്നിരുന്നാലും.
+= Order | first, then, after that, finally
+= Reason | because, since, because of + noun
+= Result | so, therefore, as a result
+= Contrast | but, although, however, despite + noun / -ing
+= Adding | also, in addition, as well as
+= Example | for example, for instance, such as
+- Although I am a fresher, I have done three live projects. | ഞാൻ ഫ്രഷർ ആണെങ്കിലും മൂന്ന് ലൈവ് പ്രോജക്റ്റുകൾ ചെയ്തിട്ടുണ്ട്.
+- We lost time because of a power cut. | കറന്റ് പോയതിനാൽ ഞങ്ങൾക്ക് സമയം നഷ്ടപ്പെട്ടു.
+x Although I was tired, but I finished. | Although I was tired, I finished. | Use “although” or “but”, not both.
+x Despite of the rain, we went. | Despite the rain, we went. | “Despite” has no “of”.
+x The reason is because I like it. | The reason is that I like it. | “Reason” and “because” repeat each other.
+i Use First, Then, Finally in every story answer. The interviewer can follow you without effort.
+? ___ I was nervous, I spoke clearly. | Although | Despite | But | “Although” is followed by a full clause.
+? We were late ___ traffic. | because of | because | so | “Because of” is followed by a noun.
+? ___ the delay, we met the deadline. | Despite | Despite of | Although | “Despite” is followed by a noun.
+? The server failed. ___, we lost two hours. | As a result | However | For example | It shows a consequence.
+? I know several tools, ___ Excel and Tally. | such as | because | so that | It introduces examples.
+
+# prepplace | Prepositions of place and time | in, on, at | Core
+. Go from big to small. “In” is for large or enclosed spaces and long periods, “on” for surfaces and days, “at” for exact points.
+~ in = ഉള്ളിൽ / വലിയ സ്ഥലം / മാസം, വർഷം. on = മുകളിൽ / ദിവസം, തീയതി. at = കൃത്യമായ സ്ഥലം / സമയം.
+= in | in Kerala, in 2024, in May, in the morning
+= on | on Monday, on 5 June, on the second floor
+= at | at 9 a.m., at the office, at Infopark, at night
+= Time limits | by Friday (not later than), until Friday (up to)
+= No preposition | last week, next month, this year, every day
+- The interview is at 10 a.m. on Monday. | ഇന്റർവ്യൂ തിങ്കളാഴ്ച രാവിലെ 10 മണിക്കാണ്.
+- I was born in Palakkad in 2002. | ഞാൻ 2002-ൽ പാലക്കാട് ജനിച്ചു.
+x I joined on last Monday. | I joined last Monday. | No preposition before “last”, “next” or “this”.
+x I will finish it until Friday. | I will finish it by Friday. | “By” is for a deadline.
+i “I can join by the first of next month” is clear and professional.
+? The meeting is ___ Tuesday. | on | in | at | Days take “on”.
+? I graduated ___ 2023. | in | on | at | Years take “in”.
+? Please reach ___ 9:30. | at | in | on | Clock times take “at”.
+? Submit the form ___ Friday at the latest. | by | until | in | “By” shows a deadline.
+? I joined the course ___. | last month | in last month | on last month | No preposition before “last”.
+? Our office is ___ the third floor. | on | in | at | Floors take “on”.
+
+# prepverbs | Words with fixed prepositions | കൂടെ വരുന്ന പ്രിപ്പോസിഷനുകൾ | Core
+. Many verbs, adjectives and nouns have one fixed preposition. Learn them together as one phrase.
+~ ഇവ നിയമമല്ല, ശീലമാണ്. ഒരുമിച്ച് പഠിക്കുക: good at, responsible for, interested in.
+= at | good at, weak at, excellent at
+= for | responsible for, apply for, thank you for, reason for
+= in | interested in, experience in, specialise in, believe in
+= of | capable of, proud of, a lack of, aware of
+= to | listen to, reply to, similar to, married to
+= with | familiar with, deal with, agree with (a person), work with
+= on | focus on, depend on, work on, rely on
+= No preposition | discuss, contact, enter, reach, join, attend
+- I was responsible for a team of six. | ആറുപേരുടെ ടീമിന്റെ ചുമതല എനിക്കായിരുന്നു.
+- I am familiar with MS Office. | എനിക്ക് MS Office പരിചിതമാണ്.
+x I am good in communication. | I am good at communication. | “Good at” a skill.
+x I attended to the workshop. | I attended the workshop. | “Attend” an event takes no preposition.
+x Explain me the process. | Explain the process to me. | Explain, describe and suggest need "to" before a person.
+x I contacted to the vendor. | I contacted the vendor. | “Contact” takes a direct object.
+i “I was responsible for…” introduces duties well. Follow it with a result.
+? I am responsible ___ training. | for | of | to | “Responsible for”.
+? She is good ___ planning. | at | in | on | “Good at”.
+? I am interested ___ this role. | in | on | to | “Interested in”.
+? We need to discuss ___. | the budget | about the budget | on the budget | “Discuss” takes no preposition.
+? He is capable ___ leading. | of | to | for | “Capable of”.
+? I applied ___ the position. | for | to | on | Apply for a job, apply to a company.

@@ -1,0 +1,27 @@
+# The files the app reads: kind | file | section title. Raise the version whenever you change any lesson.
+version | 1
+
+lessons | grammar_starter.txt | First steps
+lessons | grammar_basics.txt | Foundations
+lessons | grammar_tenses.txt | Tenses
+lessons | grammar_verbs.txt | Verbs in use
+lessons | grammar_sentences.txt | Building sentences
+lessons | grammar_accuracy.txt | Speaking correctly
+lessons | grammar_further.txt | Going further
+lessons | grammar_expert.txt | Advanced English
+
+words | words_course.txt | Everyday English
+words | words.txt | Work and interviews
+words | words_ielts.txt | IELTS and study
+
+interview | interview_common.txt
+interview | interview_tech.txt
+interview | interview_nontech.txt
+guides | guides.txt
+
+speaking | speaking.txt
+texts | texts_course.txt
+texts | texts_ielts.txt
+writing | writing.txt
+studyguides | guides_study.txt
+course | course.txt

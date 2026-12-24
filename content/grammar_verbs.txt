@@ -1,0 +1,131 @@
+# auxiliaries | Be, do and have | സഹായക ക്രിയകൾ | Basic
+. These three verbs build questions, negatives and tenses. “Be” links to a description or -ing, “do” supports the simple tenses, and “have” builds the perfect tenses.
+~ be = ആണ്, do = ചോദ്യത്തിനും നിഷേധത്തിനും, have = "ചെയ്തിട്ടുണ്ട്" എന്നതിനും ഉടമസ്ഥതയ്ക്കും.
+= be | am, is, are, was, were, been, being
+= do | do, does, did
+= have | have, has, had
+- I am ready. I do not need notes. I have prepared well. | മൂന്നും ഒരുമിച്ച്.
+x I am agree with you. | I agree with you. | “Agree” is already a verb. Do not add “am”.
+x I not finished it. | I have not finished it. | A negative needs an auxiliary.
+i Say “I agree”, not “I am agree” or “I am agreeing”.
+? I ___ with your point. | agree | am agree | am agreeing | “Agree” is the main verb.
+? ___ you ready to start? | Are | Do | Have | “Ready” is an adjective, so use “be”.
+? She ___ not like delays. | does | is | has | The present simple negative uses “does not”.
+? They ___ finished the work. | have | are | do | Perfect tense with “have”.
+
+# modals | Modal verbs | മോഡൽ ക്രിയകൾ | Core
+. Modals show ability, permission, advice, duty and possibility. They are followed by the base verb, without “to”, and never take -s.
+~ can = കഴിയും, should = വേണം (ഉപദേശം), must = നിർബന്ധം, may / might = ആയേക്കാം, could = മര്യാദയോടെ ചോദിക്കാൻ.
+= Ability | can, could, be able to
+= Polite request | could, would, may
+= Advice | should, ought to
+= Duty | must, have to, need to
+= Possibility | may, might, could
+= Past modals | should have + past participle: I should have asked.
+- I can work under pressure. | എനിക്ക് സമ്മർദ്ദത്തിൽ ജോലി ചെയ്യാൻ കഴിയും.
+- Could you please repeat the question? | ചോദ്യം ഒന്നുകൂടി പറയാമോ?
+x I can able to manage. | I can manage. / I am able to manage. | Use “can” or “able to”, not both.
+x She cans speak French. | She can speak French. | Modals never take -s.
+x You must to wear it. | You must wear it. | No “to” after a modal.
+i “Could you please repeat that?” is polite and costs you nothing. It is better than guessing.
+? I ___ speak three languages. | can | can able to | am can | “Can” alone shows ability.
+? ___ you tell me more about the role? | Could | Must | Should to | “Could you” is a polite request.
+? He should ___ earlier. | leave | to leave | leaves | Base verb after a modal.
+? It ___ rain later. I'm not sure. | might | must | has | “Might” shows possibility.
+? I should have ___ for help. | asked | ask | asking | “Should have” plus the past participle.
+
+# irregular | Irregular verbs you need most | ക്രമമില്ലാത്ത ക്രിയകൾ | Core
+. Many common verbs do not take -ed. Learn them in three forms: base, past, past participle.
+~ മൂന്ന് രൂപങ്ങളും ഉറക്കെ പറഞ്ഞു പഠിക്കുക: go – went – gone.
+= All same | put – put – put, cut – cut – cut, set – set – set
+= Last two same | build – built – built, lead – led – led, teach – taught – taught
+= Last two same | find – found – found, make – made – made, meet – met – met, keep – kept – kept
+= Last two same | bring – brought – brought, buy – bought – bought, think – thought – thought
+= All different | go – went – gone, do – did – done, see – saw – seen, take – took – taken
+= All different | write – wrote – written, speak – spoke – spoken, give – gave – given
+= All different | begin – began – begun, choose – chose – chosen, grow – grew – grown
+- I have taken many responsibilities. | ഞാൻ പല ഉത്തരവാദിത്തങ്ങളും ഏറ്റെടുത്തിട്ടുണ്ട്.
+x I have wrote the report. | I have written the report. | After “have”, use the third form.
+x I seen that. | I saw that. / I have seen that. | The third form cannot stand alone.
+i Verbs that sell your experience: led, built, wrote, taught, grew, won, cut (costs), met (targets).
+? I have ___ to many clients. | spoken | spoke | speaked | Third form after “have”.
+? She ___ the team for a year. | led | leaded | lead | The past of “lead” is “led”.
+? We ___ a new system last year. | built | builded | build | The past of “build” is “built”.
+? The meeting has ___. | begun | began | begin | Third form after “has”.
+? He ___ me how to use it. | taught | teached | teach | The past of “teach” is “taught”.
+? Sales have ___ this year. | grown | grew | growed | Third form after “have”.
+
+# passive | Active and passive voice | കർമ്മണിപ്രയോഗം | Core
+. Use the active voice to show who did it. Use the passive when the action matters more than the person, or when the person is unknown.
+~ Active: ഞാൻ റിപ്പോർട്ട് തയ്യാറാക്കി. Passive: റിപ്പോർട്ട് തയ്യാറാക്കപ്പെട്ടു.
+= Present | is / are + past participle: Bills are checked daily.
+= Past | was / were + past participle: The bug was fixed.
+= Perfect | has / have been + past participle: It has been approved.
+= Future and modals | will be / can be + past participle: It can be improved.
+- I was selected as team leader. | എന്നെ ടീം ലീഡറായി തിരഞ്ഞെടുത്തു.
+- The order was delivered late. | ഓർഡർ വൈകിയാണ് എത്തിച്ചത്.
+x I was select for the role. | I was selected for the role. | The passive needs the past participle.
+x The event was happened in May. | The event happened in May. | “Happen” has no passive.
+i Use the active voice for your own achievements. “I reduced errors” is stronger than “Errors were reduced”.
+? The report ___ yesterday. | was submitted | submitted by | is submit | Past passive: “was” plus the participle.
+? I ___ in Kannur. | was born | am born | born | “Be born” is used in the past for a birth.
+? The issue has been ___. | resolved | resolve | resolving | “Has been” plus the participle.
+? Which is stronger for your resume? | I trained six new staff. | Six new staff were trained. | Training was done. | The active voice shows it was you.
+? The meeting can ___ online. | be held | held | be hold | Modal plus “be” plus the participle.
+
+# gerunds | To do or doing? | to + verb, verb + ing | Core
+. Some verbs are followed by “to + verb”, others by “-ing”. After a preposition, always use -ing.
+~ in, at, of, for, about എന്നിവയ്ക്ക് ശേഷം എപ്പോഴും "-ing" വരും: good at solving.
+= + to do | want, decide, plan, hope, learn, agree, manage, offer
+= + doing | enjoy, avoid, finish, suggest, consider, practise, keep
+= Preposition + doing | good at solving, interested in learning
+= to (preposition) + doing | look forward to meeting, used to working (= accustomed)
+- I enjoy solving problems. | പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നത് എനിക്ക് ഇഷ്ടമാണ്.
+- I decided to change my field. | എന്റെ മേഖല മാറ്റാൻ ഞാൻ തീരുമാനിച്ചു.
+x I am interested to join. | I am interested in joining. | Use “interested in” plus -ing.
+x I look forward to hear from you. | I look forward to hearing from you. | Here “to” is a preposition.
+x I enjoy to work in a team. | I enjoy working in a team. | “Enjoy” takes -ing.
+i End well: “I look forward to hearing from you.”
+? I look forward to ___ with you. | working | work | worked | “Look forward to” takes -ing.
+? She is good at ___ people. | managing | manage | to manage | Preposition plus -ing.
+? I hope ___ a leader one day. | to become | becoming | become | “Hope” takes “to”.
+? He avoided ___ the question. | answering | to answer | answer | “Avoid” takes -ing.
+? I decided ___ the job. | to accept | accepting | accept | “Decide” takes “to”.
+
+# usedto | Used to, be used to, would rather | പണ്ട് ചെയ്യുമായിരുന്നു / ശീലമായി | Advanced
+. “Used to do” is a past habit that has ended. “Be used to doing” means something feels normal. “Would rather” shows a preference.
+~ I used to work = പണ്ട് ജോലി ചെയ്യുമായിരുന്നു. I am used to working = ജോലി ചെയ്ത് ശീലമായി.
+= Past habit | used to + base verb
+= Familiar | am / is / are used to + verb-ing
+= Preference | would rather + base verb (than …)
+- I used to be afraid of public speaking. | പൊതുവേദിയിൽ സംസാരിക്കാൻ എനിക്ക് പണ്ട് പേടിയായിരുന്നു.
+- I am used to working night shifts. | രാത്രി ഷിഫ്റ്റിൽ ജോലി ചെയ്ത് എനിക്ക് ശീലമുണ്ട്.
+x I am used to work late. | I am used to working late. | “Be used to” takes -ing.
+i Perfect for a weakness answer: “I used to avoid presentations. Now I volunteer for them.”
+? I ___ play cricket, but I stopped. | used to | am used to | use to | A finished past habit.
+? She is used to ___ with difficult clients. | dealing | deal | dealt | “Be used to” takes -ing.
+? I would rather ___ early. | start | to start | starting | Base verb after “would rather”.
+? “I am used to pressure” means… | pressure feels normal to me | I had pressure in the past | I use pressure | “Be used to” means accustomed.
+
+# phrasal | Phrasal verbs for work | ഫ്രേസൽ ക്രിയകൾ | Core
+. A phrasal verb is a verb plus a small word, and together they have a new meaning. They are common in spoken workplace English.
+~ വാക്കിനു വാക്ക് അർത്ഥം നോക്കരുത്. "carry out" = നടപ്പിലാക്കുക, "look into" = അന്വേഷിക്കുക.
+= carry out | do a task: We carried out a survey.
+= look into | investigate: I will look into it.
+= follow up | check again later: I followed up with the client.
+= set up | arrange or install: She set up the meeting.
+= take over | get control or duty: I took over the project.
+= come up with | think of: We came up with a plan.
+= deal with | handle: I deal with complaints.
+= sort out | solve: We sorted out the issue.
+= put off | delay: They put off the launch.
+= turn down | refuse: He turned down the offer.
+- I came up with a cheaper solution. | ഞാൻ ചെലവു കുറഞ്ഞ ഒരു പരിഹാരം കണ്ടെത്തി.
+x I coped up with the pressure. | I coped with the pressure. | “Cope up with” is not standard English.
+x We discussed about the issue. | We discussed the issue. / We talked about the issue. | “Discuss” takes a direct object.
+i One or two phrasal verbs sound natural: “I followed up every day until we sorted it out.”
+? I will ___ the matter and reply today. | look into | look after | look for | “Look into” means investigate.
+? They ___ the meeting until Friday. | put off | put on | put up | “Put off” means delay.
+? She ___ a great idea. | came up with | came across to | came down with | “Come up with” means think of.
+? I ___ the role when my manager left. | took over | took off | took after | “Take over” means get the responsibility.
+? He ___ the offer because of the location. | turned down | turned up | turned on | “Turn down” means refuse.
