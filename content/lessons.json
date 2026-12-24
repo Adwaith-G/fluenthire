@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2026-12-24",
  "lessons": [
   {
@@ -1877,6 +1877,535 @@
    ]
   },
   {
+   "id": "whwords",
+   "title": "Who, what, when, where, why, how",
+   "ml": "ചോദ്യവാക്കുകൾ",
+   "level": "Starter",
+   "section": "Foundations",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A question word comes first, then the helping verb, then the subject. If “who” or “what” is the subject, no helping verb is needed."
+    },
+    {
+     "type": "malayalam",
+     "text": "ക്രമം: ചോദ്യവാക്ക് + do/does/did/is + ആൾ + verb. \"Where do you live?\" ചെയ്തത് ആരെന്ന് ചോദിക്കുമ്പോൾ do വേണ്ട: \"Who called?\""
+    },
+    {
+     "type": "pattern",
+     "label": "Person",
+     "text": "who"
+    },
+    {
+     "type": "pattern",
+     "label": "Thing",
+     "text": "what, which (from a few)"
+    },
+    {
+     "type": "pattern",
+     "label": "Time and place",
+     "text": "when, where"
+    },
+    {
+     "type": "pattern",
+     "label": "Reason and way",
+     "text": "why, how"
+    },
+    {
+     "type": "pattern",
+     "label": "Owner",
+     "text": "whose"
+    },
+    {
+     "type": "pattern",
+     "label": "Amount",
+     "text": "how much (money, water), how many (books)"
+    },
+    {
+     "type": "pattern",
+     "label": "More with how",
+     "text": "how old, how far, how long, how often"
+    },
+    {
+     "type": "pattern",
+     "label": "Order",
+     "text": "Where do you live? What did he say?"
+    },
+    {
+     "type": "pattern",
+     "label": "Who as subject",
+     "text": "Who called you? What happened?"
+    },
+    {
+     "type": "example",
+     "en": "How often do you exercise?",
+     "ml": "എത്ര തവണ വ്യായാമം ചെയ്യും?"
+    },
+    {
+     "type": "example",
+     "en": "Whose umbrella is this?",
+     "ml": "ഇത് ആരുടെ കുടയാണ്?"
+    },
+    {
+     "type": "example",
+     "en": "Why did she leave early?",
+     "ml": "അവൾ എന്തിനാണ് നേരത്തേ പോയത്?"
+    },
+    {
+     "type": "fix",
+     "wrong": "Where you live?",
+     "right": "Where do you live?",
+     "why": "The question needs “do”."
+    },
+    {
+     "type": "fix",
+     "wrong": "Who did call me?",
+     "right": "Who called me?",
+     "why": "“Who” is the subject here, so no “did”."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ bag is this? It's Anu's.",
+     "options": [
+      "Whose",
+      "Who",
+      "Which one"
+     ],
+     "answer": 0,
+     "explain": "It asks for the owner."
+    },
+    {
+     "q": "How ___ brothers do you have?",
+     "options": [
+      "many",
+      "much",
+      "any"
+     ],
+     "answer": 0,
+     "explain": "Brothers can be counted."
+    },
+    {
+     "q": "What time ___ the bank open?",
+     "options": [
+      "does",
+      "do",
+      "is"
+     ],
+     "answer": 0,
+     "explain": "The bank = it, so “does”."
+    },
+    {
+     "q": "Who ___ this window?",
+     "options": [
+      "broke",
+      "did break",
+      "did broke"
+     ],
+     "answer": 0,
+     "explain": "“Who” is the subject."
+    },
+    {
+     "q": "___ do you go to the gym? Twice a week.",
+     "options": [
+      "How often",
+      "How long",
+      "How far"
+     ],
+     "answer": 0,
+     "explain": "It asks about frequency."
+    }
+   ]
+  },
+  {
+   "id": "plurals",
+   "title": "One and many: plural nouns",
+   "ml": "ബഹുവചനം",
+   "level": "Starter",
+   "section": "Foundations",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Most nouns add -s. Some change their spelling and a few have a special form. Some words are always plural and some are never plural."
+    },
+    {
+     "type": "malayalam",
+     "text": "സാധാരണ -s ചേർക്കും. ചിലത് മുഴുവനായി മാറും: child → children, man → men, foot → feet. information, advice, furniture എന്നിവയ്ക്ക് -s ഇല്ല."
+    },
+    {
+     "type": "pattern",
+     "label": "Add -s",
+     "text": "book → books"
+    },
+    {
+     "type": "pattern",
+     "label": "-s, -sh, -ch, -x: add -es",
+     "text": "bus → buses, box → boxes"
+    },
+    {
+     "type": "pattern",
+     "label": "Consonant + y: -ies",
+     "text": "city → cities, baby → babies"
+    },
+    {
+     "type": "pattern",
+     "label": "-f, -fe: -ves",
+     "text": "knife → knives, leaf → leaves, life → lives"
+    },
+    {
+     "type": "pattern",
+     "label": "Special",
+     "text": "man men · woman women · child children · person people · foot feet · tooth teeth · mouse mice"
+    },
+    {
+     "type": "pattern",
+     "label": "No change",
+     "text": "sheep, fish, series, aircraft"
+    },
+    {
+     "type": "pattern",
+     "label": "Always plural",
+     "text": "trousers, scissors, glasses, clothes"
+    },
+    {
+     "type": "pattern",
+     "label": "Never plural",
+     "text": "information, advice, furniture, luggage, news"
+    },
+    {
+     "type": "example",
+     "en": "Three women and five children came.",
+     "ml": "മൂന്ന് സ്ത്രീകളും അഞ്ച് കുട്ടികളും വന്നു."
+    },
+    {
+     "type": "example",
+     "en": "These scissors are sharp.",
+     "ml": "ഈ കത്രികയ്ക്ക് മൂർച്ചയുണ്ട്."
+    },
+    {
+     "type": "example",
+     "en": "The news is good.",
+     "ml": "വാർത്ത നല്ലതാണ്."
+    },
+    {
+     "type": "fix",
+     "wrong": "Two childrens are playing.",
+     "right": "Two children are playing.",
+     "why": "“Children” is already plural."
+    },
+    {
+     "type": "fix",
+     "wrong": "I need a trouser.",
+     "right": "I need a pair of trousers.",
+     "why": "“Trousers” is always plural."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The plural of “tooth” is ___.",
+     "options": [
+      "teeth",
+      "tooths",
+      "teeths"
+     ],
+     "answer": 0,
+     "explain": "A special form."
+    },
+    {
+     "q": "I bought three ___.",
+     "options": [
+      "knives",
+      "knifes",
+      "knife"
+     ],
+     "answer": 0,
+     "explain": "-fe becomes -ves."
+    },
+    {
+     "q": "The news ___ on at nine.",
+     "options": [
+      "is",
+      "are",
+      "were"
+     ],
+     "answer": 0,
+     "explain": "“News” is singular."
+    },
+    {
+     "q": "How many ___ live here?",
+     "options": [
+      "people",
+      "peoples",
+      "person"
+     ],
+     "answer": 0,
+     "explain": "Person, people."
+    },
+    {
+     "q": "We visited four ___.",
+     "options": [
+      "cities",
+      "citys",
+      "cityes"
+     ],
+     "answer": 0,
+     "explain": "Consonant + y: -ies."
+    }
+   ]
+  },
+  {
+   "id": "adjorder",
+   "title": "A nice big red bag: order of adjectives",
+   "ml": "വിശേഷണങ്ങളുടെ ക്രമം",
+   "level": "Further",
+   "section": "Foundations",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When you use two or more adjectives, they follow a fixed order. Opinion comes first; material is closest to the noun. Three is usually the most."
+    },
+    {
+     "type": "malayalam",
+     "text": "അഭിപ്രായം → വലുപ്പം → പ്രായം → ആകൃതി → നിറം → നാട് → മെറ്റീരിയൽ → noun. \"a beautiful old wooden house\"."
+    },
+    {
+     "type": "pattern",
+     "label": "1 Opinion",
+     "text": "nice, beautiful, useful"
+    },
+    {
+     "type": "pattern",
+     "label": "2 Size",
+     "text": "big, small, long"
+    },
+    {
+     "type": "pattern",
+     "label": "3 Age",
+     "text": "new, old, young"
+    },
+    {
+     "type": "pattern",
+     "label": "4 Shape",
+     "text": "round, square"
+    },
+    {
+     "type": "pattern",
+     "label": "5 Colour",
+     "text": "red, dark blue"
+    },
+    {
+     "type": "pattern",
+     "label": "6 Origin",
+     "text": "Indian, Japanese"
+    },
+    {
+     "type": "pattern",
+     "label": "7 Material",
+     "text": "cotton, wooden, steel"
+    },
+    {
+     "type": "pattern",
+     "label": "8 Purpose + noun",
+     "text": "a sleeping bag, running shoes"
+    },
+    {
+     "type": "example",
+     "en": "She wore a lovely long silk dress.",
+     "ml": "അവൾ ഭംഗിയുള്ള നീണ്ട പട്ടുവസ്ത്രം ധരിച്ചു."
+    },
+    {
+     "type": "example",
+     "en": "We bought a small round table.",
+     "ml": "ഞങ്ങൾ ഒരു ചെറിയ വട്ടമേശ വാങ്ങി."
+    },
+    {
+     "type": "fix",
+     "wrong": "a red big car",
+     "right": "a big red car",
+     "why": "Size comes before colour."
+    },
+    {
+     "type": "fix",
+     "wrong": "a wooden old box",
+     "right": "an old wooden box",
+     "why": "Age comes before material."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is right?",
+     "options": [
+      "a beautiful old house",
+      "an old beautiful house",
+      "a house old beautiful"
+     ],
+     "answer": 0,
+     "explain": "Opinion first."
+    },
+    {
+     "q": "He has a ___ bag.",
+     "options": [
+      "small black leather",
+      "leather small black",
+      "black small leather"
+     ],
+     "answer": 0,
+     "explain": "Size, colour, material."
+    },
+    {
+     "q": "They sell ___ rugs.",
+     "options": [
+      "lovely Indian cotton",
+      "cotton lovely Indian",
+      "Indian lovely cotton"
+     ],
+     "answer": 0,
+     "explain": "Opinion, origin, material."
+    },
+    {
+     "q": "She found a ___ coin.",
+     "options": [
+      "tiny round silver",
+      "silver tiny round",
+      "round tiny silver"
+     ],
+     "answer": 0,
+     "explain": "Size, shape, material."
+    }
+   ]
+  },
+  {
+   "id": "anotherother",
+   "title": "Another, other, the other, others",
+   "ml": "മറ്റൊന്ന്, മറ്റുള്ളവ",
+   "level": "Further",
+   "section": "Foundations",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "“Another” means one more or a different one, with a singular noun. “Other” goes before a plural noun. “The other” is the last one of two or of a group. “Others” stands alone."
+    },
+    {
+     "type": "malayalam",
+     "text": "another + ഒരെണ്ണം (another cup). other + ബഹുവചനം (other cups). the other = രണ്ടിൽ ബാക്കിയുള്ളത്. others = മറ്റുള്ളവർ, noun വേണ്ട."
+    },
+    {
+     "type": "pattern",
+     "label": "another + singular",
+     "text": "another day, another reason"
+    },
+    {
+     "type": "pattern",
+     "label": "another + number",
+     "text": "another ten minutes"
+    },
+    {
+     "type": "pattern",
+     "label": "other + plural",
+     "text": "other people, other ideas"
+    },
+    {
+     "type": "pattern",
+     "label": "the other + singular",
+     "text": "one hand … the other hand"
+    },
+    {
+     "type": "pattern",
+     "label": "the others",
+     "text": "all the rest"
+    },
+    {
+     "type": "pattern",
+     "label": "others",
+     "text": "Some like tea; others like coffee."
+    },
+    {
+     "type": "pattern",
+     "label": "each other",
+     "text": "They help each other."
+    },
+    {
+     "type": "example",
+     "en": "Can I have another cup of tea?",
+     "ml": "ഒരു ചായ കൂടി തരാമോ?"
+    },
+    {
+     "type": "example",
+     "en": "One brother is a teacher and the other is a nurse.",
+     "ml": "ഒരു സഹോദരൻ അധ്യാപകനും മറ്റേയാൾ നഴ്സുമാണ്."
+    },
+    {
+     "type": "example",
+     "en": "Some agreed; others did not.",
+     "ml": "ചിലർ സമ്മതിച്ചു; മറ്റുള്ളവർ സമ്മതിച്ചില്ല."
+    },
+    {
+     "type": "fix",
+     "wrong": "Do you have another questions?",
+     "right": "Do you have other questions?",
+     "why": "Plural nouns take “other”."
+    },
+    {
+     "type": "fix",
+     "wrong": "Others people think so.",
+     "right": "Other people think so.",
+     "why": "No -s before a noun."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "I need ___ chair. One is not enough.",
+     "options": [
+      "another",
+      "other",
+      "others"
+     ],
+     "answer": 0,
+     "explain": "One more, singular."
+    },
+    {
+     "q": "I have two sisters. One is tall and ___ is short.",
+     "options": [
+      "the other",
+      "another",
+      "other"
+     ],
+     "answer": 0,
+     "explain": "The last of two."
+    },
+    {
+     "q": "Are there any ___ questions?",
+     "options": [
+      "other",
+      "others",
+      "another"
+     ],
+     "answer": 0,
+     "explain": "Before a plural noun."
+    },
+    {
+     "q": "Give me ___ five minutes.",
+     "options": [
+      "another",
+      "other",
+      "the others"
+     ],
+     "answer": 0,
+     "explain": "Another + number."
+    },
+    {
+     "q": "Some people sing; ___ dance.",
+     "options": [
+      "others",
+      "other",
+      "another"
+     ],
+     "answer": 0,
+     "explain": "It stands alone."
+    }
+   ]
+  },
+  {
    "id": "tensemap",
    "title": "The 12 tenses on one page",
    "ml": "12 കാലങ്ങൾ ഒറ്റനോട്ടത്തിൽ",
@@ -3077,6 +3606,1504 @@
    ]
   },
   {
+   "id": "presentforms",
+   "title": "Present tenses: yes, no and questions",
+   "ml": "വർത്തമാനകാലം: +, −, ?",
+   "level": "Starter",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Every tense has three forms: positive (+), negative (−) and question (?). Learn them as a set. After do, does, don't and doesn't, the verb goes back to its base form."
+    },
+    {
+     "type": "malayalam",
+     "text": "ഓരോ tense-നും മൂന്ന് രൂപമുണ്ട്: ഉണ്ട് (+), ഇല്ല (−), ചോദ്യം (?). do/does വന്നാൽ പിന്നെ verb-ൽ -s വേണ്ട: \"Does she work?\""
+    },
+    {
+     "type": "pattern",
+     "label": "Simple +",
+     "text": "I work. She works."
+    },
+    {
+     "type": "pattern",
+     "label": "Simple −",
+     "text": "I don't work. She doesn't work."
+    },
+    {
+     "type": "pattern",
+     "label": "Simple ?",
+     "text": "Do you work? Does she work?"
+    },
+    {
+     "type": "pattern",
+     "label": "Continuous +",
+     "text": "I am working. She is working. They are working."
+    },
+    {
+     "type": "pattern",
+     "label": "Continuous −",
+     "text": "I'm not working. She isn't working."
+    },
+    {
+     "type": "pattern",
+     "label": "Continuous ?",
+     "text": "Are you working? Is she working?"
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect +",
+     "text": "I have worked. She has worked."
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect −",
+     "text": "I haven't worked. She hasn't worked."
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect ?",
+     "text": "Have you worked? Has she worked?"
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect continuous +",
+     "text": "I have been working. She has been working."
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect continuous −",
+     "text": "I haven't been working."
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect continuous ?",
+     "text": "Have you been working?"
+    },
+    {
+     "type": "example",
+     "en": "Does your brother drive?",
+     "ml": "നിന്റെ ചേട്ടൻ വണ്ടി ഓടിക്കുമോ?"
+    },
+    {
+     "type": "example",
+     "en": "She isn't listening.",
+     "ml": "അവൾ ശ്രദ്ധിക്കുന്നില്ല."
+    },
+    {
+     "type": "example",
+     "en": "Have they arrived?",
+     "ml": "അവർ എത്തിയോ?"
+    },
+    {
+     "type": "example",
+     "en": "We haven't been waiting long.",
+     "ml": "ഞങ്ങൾ അധികനേരമായി കാത്തിരിക്കുന്നില്ല."
+    },
+    {
+     "type": "fix",
+     "wrong": "Does he works here?",
+     "right": "Does he work here?",
+     "why": "“Does” already carries the -s."
+    },
+    {
+     "type": "fix",
+     "wrong": "She not coming.",
+     "right": "She isn't coming.",
+     "why": "The continuous needs am, is or are."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ your sister live in Kochi?",
+     "options": [
+      "Does",
+      "Do",
+      "Is"
+     ],
+     "answer": 0,
+     "explain": "She takes “does”."
+    },
+    {
+     "q": "He ___ eat meat.",
+     "options": [
+      "doesn't",
+      "don't",
+      "isn't"
+     ],
+     "answer": 0,
+     "explain": "He, she and it take “doesn't”."
+    },
+    {
+     "q": "They ___ playing now.",
+     "options": [
+      "aren't",
+      "don't",
+      "haven't"
+     ],
+     "answer": 0,
+     "explain": "Continuous: are + not + -ing."
+    },
+    {
+     "q": "___ you finished your work?",
+     "options": [
+      "Have",
+      "Are",
+      "Do"
+     ],
+     "answer": 0,
+     "explain": "Perfect: have + past participle."
+    },
+    {
+     "q": "Does she ___ tea?",
+     "options": [
+      "drink",
+      "drinks",
+      "drinking"
+     ],
+     "answer": 0,
+     "explain": "Base form after “does”."
+    },
+    {
+     "q": "How long ___ you been waiting?",
+     "options": [
+      "have",
+      "are",
+      "do"
+     ],
+     "answer": 0,
+     "explain": "Have been + -ing."
+    }
+   ]
+  },
+  {
+   "id": "pastforms",
+   "title": "Past tenses: yes, no and questions",
+   "ml": "ഭൂതകാലം: +, −, ?",
+   "level": "Further",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "In the past simple, “did” does the work in negatives and questions, so the main verb returns to its base form. The other past tenses use was, were or had."
+    },
+    {
+     "type": "malayalam",
+     "text": "past simple-ൽ negative-നും question-നും did മതി. did വന്നാൽ verb base form ആകും: \"Did you go?\" (went അല്ല)."
+    },
+    {
+     "type": "pattern",
+     "label": "Simple +",
+     "text": "I worked. She went."
+    },
+    {
+     "type": "pattern",
+     "label": "Simple −",
+     "text": "I didn't work. She didn't go."
+    },
+    {
+     "type": "pattern",
+     "label": "Simple ?",
+     "text": "Did you work? Did she go?"
+    },
+    {
+     "type": "pattern",
+     "label": "Continuous +",
+     "text": "I was working. They were working."
+    },
+    {
+     "type": "pattern",
+     "label": "Continuous −",
+     "text": "I wasn't working. They weren't working."
+    },
+    {
+     "type": "pattern",
+     "label": "Continuous ?",
+     "text": "Were you working?"
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect +",
+     "text": "I had worked."
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect −",
+     "text": "I hadn't worked."
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect ?",
+     "text": "Had you worked?"
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect continuous +",
+     "text": "I had been working."
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect continuous −",
+     "text": "I hadn't been working."
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect continuous ?",
+     "text": "Had you been working?"
+    },
+    {
+     "type": "example",
+     "en": "Did you see the match?",
+     "ml": "നീ കളി കണ്ടോ?"
+    },
+    {
+     "type": "example",
+     "en": "We didn't buy anything.",
+     "ml": "ഞങ്ങൾ ഒന്നും വാങ്ങിയില്ല."
+    },
+    {
+     "type": "example",
+     "en": "Were they sleeping when you called?",
+     "ml": "നീ വിളിച്ചപ്പോൾ അവർ ഉറങ്ങുകയായിരുന്നോ?"
+    },
+    {
+     "type": "example",
+     "en": "I hadn't met her before that day.",
+     "ml": "അന്നു മുൻപ് ഞാൻ അവളെ കണ്ടിട്ടുണ്ടായിരുന്നില്ല."
+    },
+    {
+     "type": "fix",
+     "wrong": "Did you went there?",
+     "right": "Did you go there?",
+     "why": "Base form after “did”."
+    },
+    {
+     "type": "fix",
+     "wrong": "They was late.",
+     "right": "They were late.",
+     "why": "You, we and they take “were”."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Did you ___ him yesterday?",
+     "options": [
+      "see",
+      "saw",
+      "seen"
+     ],
+     "answer": 0,
+     "explain": "Base form after “did”."
+    },
+    {
+     "q": "We ___ watching TV at nine.",
+     "options": [
+      "were",
+      "was",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "We takes “were”."
+    },
+    {
+     "q": "She ___ not eaten before the flight.",
+     "options": [
+      "had",
+      "was",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "Past perfect: had + past participle."
+    },
+    {
+     "q": "I ___ hear the bell.",
+     "options": [
+      "didn't",
+      "wasn't",
+      "hadn't"
+     ],
+     "answer": 0,
+     "explain": "Past simple negative."
+    },
+    {
+     "q": "___ it raining when you left?",
+     "options": [
+      "Was",
+      "Did",
+      "Were"
+     ],
+     "answer": 0,
+     "explain": "It takes “was”."
+    }
+   ]
+  },
+  {
+   "id": "futuretables",
+   "title": "Future tenses: yes, no and questions",
+   "ml": "ഭാവികാലം: +, −, ?",
+   "level": "Further",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "All four future tenses begin with “will”. The short negative is “won't”. After “will” comes a base form: be, have or the main verb."
+    },
+    {
+     "type": "malayalam",
+     "text": "എല്ലാ future tense-ലും will ഉണ്ട്. will not = won't. will-നു ശേഷം verb-ന്റെ base form."
+    },
+    {
+     "type": "pattern",
+     "label": "Simple +",
+     "text": "I will work."
+    },
+    {
+     "type": "pattern",
+     "label": "Simple −",
+     "text": "I won't work."
+    },
+    {
+     "type": "pattern",
+     "label": "Simple ?",
+     "text": "Will you work?"
+    },
+    {
+     "type": "pattern",
+     "label": "Going to",
+     "text": "I am going to work. I'm not going to work. Are you going to work?"
+    },
+    {
+     "type": "pattern",
+     "label": "Continuous +",
+     "text": "I will be working."
+    },
+    {
+     "type": "pattern",
+     "label": "Continuous −",
+     "text": "I won't be working."
+    },
+    {
+     "type": "pattern",
+     "label": "Continuous ?",
+     "text": "Will you be working?"
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect +",
+     "text": "I will have worked."
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect −",
+     "text": "I won't have worked."
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect ?",
+     "text": "Will you have worked?"
+    },
+    {
+     "type": "pattern",
+     "label": "Perfect continuous",
+     "text": "I will have been working."
+    },
+    {
+     "type": "example",
+     "en": "Will you help me?",
+     "ml": "എന്നെ സഹായിക്കുമോ?"
+    },
+    {
+     "type": "example",
+     "en": "He won't be joining us.",
+     "ml": "അവൻ നമ്മളോടൊപ്പം വരില്ല."
+    },
+    {
+     "type": "example",
+     "en": "They won't have finished by six.",
+     "ml": "ആറ് മണിക്ക് മുൻപ് അവർ തീർത്തിട്ടുണ്ടാകില്ല."
+    },
+    {
+     "type": "example",
+     "en": "Are you going to apply?",
+     "ml": "നീ അപേക്ഷിക്കാൻ പോകുകയാണോ?"
+    },
+    {
+     "type": "fix",
+     "wrong": "She will comes tomorrow.",
+     "right": "She will come tomorrow.",
+     "why": "Base form after “will”."
+    },
+    {
+     "type": "fix",
+     "wrong": "I willn't go.",
+     "right": "I won't go.",
+     "why": "The short form is “won't”."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "I ___ tell anyone.",
+     "options": [
+      "won't",
+      "willn't",
+      "don't will"
+     ],
+     "answer": 0,
+     "explain": "Will not = won't."
+    },
+    {
+     "q": "She will ___ here at ten.",
+     "options": [
+      "be",
+      "is",
+      "being"
+     ],
+     "answer": 0,
+     "explain": "Base form after “will”."
+    },
+    {
+     "q": "By Friday I will ___ finished.",
+     "options": [
+      "have",
+      "has",
+      "had"
+     ],
+     "answer": 0,
+     "explain": "Will have + past participle."
+    },
+    {
+     "q": "___ you going to buy it?",
+     "options": [
+      "Are",
+      "Will",
+      "Do"
+     ],
+     "answer": 0,
+     "explain": "“Going to” uses am, is or are."
+    },
+    {
+     "q": "This time tomorrow we will be ___.",
+     "options": [
+      "travelling",
+      "travel",
+      "travelled"
+     ],
+     "answer": 0,
+     "explain": "Will be + -ing."
+    }
+   ]
+  },
+  {
+   "id": "timewords",
+   "title": "Time words that show the tense",
+   "ml": "കാലം തിരിച്ചറിയാനുള്ള വാക്കുകൾ",
+   "level": "Further",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A time word often tells you which tense to use. Find it first, then choose the verb."
+    },
+    {
+     "type": "malayalam",
+     "text": "വാക്യത്തിലെ സമയവാക്ക് നോക്കിയാൽ tense കിട്ടും: yesterday വന്നാൽ past simple, now വന്നാൽ present continuous, since വന്നാൽ present perfect."
+    },
+    {
+     "type": "pattern",
+     "label": "Present simple",
+     "text": "always, usually, often, never, every day, on Mondays"
+    },
+    {
+     "type": "pattern",
+     "label": "Present continuous",
+     "text": "now, right now, at the moment, today, this week"
+    },
+    {
+     "type": "pattern",
+     "label": "Present perfect",
+     "text": "ever, never, just, already, yet, so far, since, for, recently"
+    },
+    {
+     "type": "pattern",
+     "label": "Past simple",
+     "text": "yesterday, last week, two days ago, in 2020, when I was young"
+    },
+    {
+     "type": "pattern",
+     "label": "Past continuous",
+     "text": "while, at 8 last night, all evening"
+    },
+    {
+     "type": "pattern",
+     "label": "Past perfect",
+     "text": "before, after, by the time, already (then)"
+    },
+    {
+     "type": "pattern",
+     "label": "Future",
+     "text": "tomorrow, next week, soon, in two days"
+    },
+    {
+     "type": "pattern",
+     "label": "Future perfect",
+     "text": "by next June, by then, by the end of the year"
+    },
+    {
+     "type": "example",
+     "en": "I usually walk to work.",
+     "ml": "ഞാൻ സാധാരണ നടന്നാണ് ജോലിക്ക് പോകുന്നത്."
+    },
+    {
+     "type": "example",
+     "en": "She called two minutes ago.",
+     "ml": "രണ്ട് മിനിറ്റ് മുൻപ് അവൾ വിളിച്ചു."
+    },
+    {
+     "type": "example",
+     "en": "We have sold fifty tickets so far.",
+     "ml": "ഇതുവരെ ഞങ്ങൾ അമ്പത് ടിക്കറ്റ് വിറ്റു."
+    },
+    {
+     "type": "example",
+     "en": "By next June I will have graduated.",
+     "ml": "അടുത്ത ജൂണോടെ ഞാൻ ബിരുദം നേടിയിരിക്കും."
+    },
+    {
+     "type": "fix",
+     "wrong": "I have seen him yesterday.",
+     "right": "I saw him yesterday.",
+     "why": "“Yesterday” is finished time, so use the past simple."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which word goes with “I have ___ eaten”?",
+     "options": [
+      "already",
+      "yesterday",
+      "tomorrow"
+     ],
+     "answer": 0,
+     "explain": "“Already” goes with the perfect."
+    },
+    {
+     "q": "I ___ her last week.",
+     "options": [
+      "met",
+      "have met",
+      "meet"
+     ],
+     "answer": 0,
+     "explain": "“Last week” needs the past simple."
+    },
+    {
+     "q": "Look! It ___.",
+     "options": [
+      "is snowing",
+      "snows",
+      "snowed"
+     ],
+     "answer": 0,
+     "explain": "“Look!” points to now."
+    },
+    {
+     "q": "He ___ here since Monday.",
+     "options": [
+      "has been",
+      "is",
+      "was"
+     ],
+     "answer": 0,
+     "explain": "“Since” needs the present perfect."
+    },
+    {
+     "q": "By 2030 they ___ the bridge.",
+     "options": [
+      "will have built",
+      "have built",
+      "built"
+     ],
+     "answer": 0,
+     "explain": "“By” + a future time: future perfect."
+    },
+    {
+     "q": "She ___ goes out on Sundays.",
+     "options": [
+      "never",
+      "yet",
+      "ago"
+     ],
+     "answer": 0,
+     "explain": "“Never” fits the present simple."
+    }
+   ]
+  },
+  {
+   "id": "verbspelling",
+   "title": "Spelling: -s, -ing and -ed",
+   "ml": "-s, -ing, -ed ചേർക്കുമ്പോൾ",
+   "level": "Starter",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Most verbs simply add -s, -ing or -ed. A few endings change the spelling."
+    },
+    {
+     "type": "malayalam",
+     "text": "അവസാനത്തെ അക്ഷരം നോക്കുക: consonant + y ആണെങ്കിൽ y മാറി ies/ied ആകും (study → studies). e-യിൽ തീർന്നാൽ e കളഞ്ഞ് ing (make → making)."
+    },
+    {
+     "type": "pattern",
+     "label": "-s, -sh, -ch, -x, -o: add -es",
+     "text": "pass → passes, watch → watches, go → goes"
+    },
+    {
+     "type": "pattern",
+     "label": "Consonant + y: -ies, -ied",
+     "text": "study → studies, studied"
+    },
+    {
+     "type": "pattern",
+     "label": "Vowel + y: no change",
+     "text": "play → plays, played"
+    },
+    {
+     "type": "pattern",
+     "label": "Ends in -e: drop it before -ing",
+     "text": "make → making, write → writing"
+    },
+    {
+     "type": "pattern",
+     "label": "Ends in -e: add only -d",
+     "text": "like → liked, move → moved"
+    },
+    {
+     "type": "pattern",
+     "label": "Short verb, one vowel + one consonant: double it",
+     "text": "stop → stopping, stopped; plan → planning, planned"
+    },
+    {
+     "type": "pattern",
+     "label": "Ends in -ie",
+     "text": "lie → lying, die → dying"
+    },
+    {
+     "type": "example",
+     "en": "She studies at night.",
+     "ml": "അവൾ രാത്രി പഠിക്കുന്നു."
+    },
+    {
+     "type": "example",
+     "en": "The bus stopped suddenly.",
+     "ml": "ബസ് പെട്ടെന്ന് നിന്നു."
+    },
+    {
+     "type": "example",
+     "en": "He is writing a letter.",
+     "ml": "അവൻ കത്ത് എഴുതുകയാണ്."
+    },
+    {
+     "type": "fix",
+     "wrong": "She studys hard.",
+     "right": "She studies hard.",
+     "why": "Consonant + y becomes -ies."
+    },
+    {
+     "type": "fix",
+     "wrong": "I am writting an email.",
+     "right": "I am writing an email.",
+     "why": "Drop the -e; the t is not doubled."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "He ___ TV every night.",
+     "options": [
+      "watches",
+      "watchs",
+      "watchies"
+     ],
+     "answer": 0,
+     "explain": "-ch takes -es."
+    },
+    {
+     "q": "The -ing form of “run” is ___.",
+     "options": [
+      "running",
+      "runing",
+      "runeing"
+     ],
+     "answer": 0,
+     "explain": "One vowel + one consonant: double it."
+    },
+    {
+     "q": "The past of “carry” is ___.",
+     "options": [
+      "carried",
+      "carryed",
+      "carrid"
+     ],
+     "answer": 0,
+     "explain": "Consonant + y: -ied."
+    },
+    {
+     "q": "The -ing form of “come” is ___.",
+     "options": [
+      "coming",
+      "comeing",
+      "comming"
+     ],
+     "answer": 0,
+     "explain": "Drop the -e."
+    },
+    {
+     "q": "She ___ the piano.",
+     "options": [
+      "plays",
+      "plaies",
+      "playes"
+     ],
+     "answer": 0,
+     "explain": "Vowel + y: just add -s."
+    }
+   ]
+  },
+  {
+   "id": "pastperfectcont",
+   "title": "Past perfect continuous",
+   "ml": "അതുവരെ ചെയ്തുകൊണ്ടിരുന്നു",
+   "level": "Further",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Use it for an activity that had been going on for some time before another past moment. It often explains the reason for a past result."
+    },
+    {
+     "type": "malayalam",
+     "text": "പഴയ ഒരു സമയം വരെ കുറേ നേരമായി നടന്നുകൊണ്ടിരുന്ന കാര്യം: \"അവൻ വന്നപ്പോൾ ഞാൻ ഒരു മണിക്കൂറായി കാത്തിരിക്കുകയായിരുന്നു\"."
+    },
+    {
+     "type": "pattern",
+     "label": "+",
+     "text": "had been + verb-ing"
+    },
+    {
+     "type": "pattern",
+     "label": "−",
+     "text": "had not (hadn't) been + verb-ing"
+    },
+    {
+     "type": "pattern",
+     "label": "?",
+     "text": "Had + subject + been + verb-ing?"
+    },
+    {
+     "type": "example",
+     "en": "I had been waiting for an hour when he came.",
+     "ml": "അവൻ വന്നപ്പോൾ ഞാൻ ഒരു മണിക്കൂറായി കാത്തിരിക്കുകയായിരുന്നു."
+    },
+    {
+     "type": "example",
+     "en": "Her eyes were red because she had been crying.",
+     "ml": "കരഞ്ഞുകൊണ്ടിരുന്നതിനാൽ അവളുടെ കണ്ണ് ചുവന്നിരുന്നു."
+    },
+    {
+     "type": "example",
+     "en": "Had they been living there long?",
+     "ml": "അവർ കുറേ കാലമായി അവിടെ താമസിക്കുകയായിരുന്നോ?"
+    },
+    {
+     "type": "fix",
+     "wrong": "I was waiting for two hours when she arrived.",
+     "right": "I had been waiting for two hours when she arrived.",
+     "why": "“How long” up to a past moment needs had been + -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "He had been knowing her for years.",
+     "right": "He had known her for years.",
+     "why": "“Know” does not take -ing."
+    },
+    {
+     "type": "tip",
+     "text": "It shows effort over time: “We had been losing customers for months, so I called each of them.”"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The road was wet because it had been ___.",
+     "options": [
+      "raining",
+      "rain",
+      "rained"
+     ],
+     "answer": 0,
+     "explain": "Had been + -ing."
+    },
+    {
+     "q": "They ___ been driving for six hours before they stopped.",
+     "options": [
+      "had",
+      "have",
+      "were"
+     ],
+     "answer": 0,
+     "explain": "Before a past moment: had."
+    },
+    {
+     "q": "How long had you ___ working there?",
+     "options": [
+      "been",
+      "be",
+      "being"
+     ],
+     "answer": 0,
+     "explain": "Had + been + -ing."
+    },
+    {
+     "q": "Which is correct?",
+     "options": [
+      "I had known him for years.",
+      "I had been knowing him for years.",
+      "I had being known him."
+     ],
+     "answer": 0,
+     "explain": "“Know” is a state, so no -ing."
+    }
+   ]
+  },
+  {
+   "id": "futureperfcont",
+   "title": "Future perfect continuous",
+   "ml": "അപ്പോഴേക്ക് … ആയി ചെയ്തുകൊണ്ടിരിക്കും",
+   "level": "Expert",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Use it to say how long something will have lasted at a point in the future. It nearly always has “for” and “by”."
+    },
+    {
+     "type": "malayalam",
+     "text": "ഭാവിയിലെ ഒരു സമയമെത്തുമ്പോൾ എത്ര കാലമായി ചെയ്യുന്നുണ്ടാകും എന്ന് പറയാൻ: \"ജൂണിൽ ഞാൻ ഇവിടെ അഞ്ചു വർഷം ജോലി ചെയ്തിട്ടുണ്ടാകും\"."
+    },
+    {
+     "type": "pattern",
+     "label": "+",
+     "text": "will have been + verb-ing"
+    },
+    {
+     "type": "pattern",
+     "label": "−",
+     "text": "won't have been + verb-ing"
+    },
+    {
+     "type": "pattern",
+     "label": "?",
+     "text": "Will + subject + have been + verb-ing?"
+    },
+    {
+     "type": "pattern",
+     "label": "Compare",
+     "text": "By six I will have finished. (complete) / By six I will have been working for ten hours. (how long)"
+    },
+    {
+     "type": "example",
+     "en": "By June I will have been working here for five years.",
+     "ml": "ജൂണോടെ ഞാൻ ഇവിടെ അഞ്ചു വർഷമായി ജോലി ചെയ്യുകയാകും."
+    },
+    {
+     "type": "example",
+     "en": "By noon they will have been travelling for eight hours.",
+     "ml": "ഉച്ചയാകുമ്പോൾ അവർ എട്ടു മണിക്കൂറായി യാത്രയിലായിരിക്കും."
+    },
+    {
+     "type": "fix",
+     "wrong": "Next month I will be working here for ten years.",
+     "right": "Next month I will have been working here for ten years.",
+     "why": "A length of time up to a future point needs will have been + -ing."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "By May she will have ___ teaching for 20 years.",
+     "options": [
+      "been",
+      "be",
+      "being"
+     ],
+     "answer": 0,
+     "explain": "Will have been + -ing."
+    },
+    {
+     "q": "Which one tells you how long?",
+     "options": [
+      "I will have been studying for four hours.",
+      "I will study at four.",
+      "I will be studying at four."
+     ],
+     "answer": 0,
+     "explain": "“For four hours” is a length of time."
+    },
+    {
+     "q": "At midnight we will have been driving ___ ten hours.",
+     "options": [
+      "for",
+      "since",
+      "from"
+     ],
+     "answer": 0,
+     "explain": "A length of time takes “for”."
+    },
+    {
+     "q": "By then I ___ the book.",
+     "options": [
+      "will have read",
+      "will have been reading",
+      "will be reading"
+     ],
+     "answer": 0,
+     "explain": "Complete by then: future perfect simple."
+    }
+   ]
+  },
+  {
+   "id": "pastorperfect",
+   "title": "I went or I have been?",
+   "ml": "went ആണോ have been ആണോ?",
+   "level": "Further",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Both talk about the past. Use the past simple when the time is finished or known. Use the present perfect when the time is not given, or is still going on, and the result matters now."
+    },
+    {
+     "type": "malayalam",
+     "text": "എപ്പോൾ എന്ന് പറഞ്ഞാൽ past simple (I went in 2022). എപ്പോൾ എന്ന് പറയാതെ അനുഭവം മാത്രം പറഞ്ഞാൽ present perfect (I have been to Delhi)."
+    },
+    {
+     "type": "pattern",
+     "label": "Finished time",
+     "text": "I went to Delhi in 2022."
+    },
+    {
+     "type": "pattern",
+     "label": "Experience, no time",
+     "text": "I have been to Delhi."
+    },
+    {
+     "type": "pattern",
+     "label": "Still true",
+     "text": "I have lived here for ten years. (I live here now)"
+    },
+    {
+     "type": "pattern",
+     "label": "Not true now",
+     "text": "I lived there for ten years. (I don't live there now)"
+    },
+    {
+     "type": "pattern",
+     "label": "Question",
+     "text": "When did you go? / Have you ever been?"
+    },
+    {
+     "type": "example",
+     "en": "Have you ever flown? Yes, I flew to Dubai last year.",
+     "ml": "നീ വിമാനത്തിൽ പോയിട്ടുണ്ടോ? ഉണ്ട്, കഴിഞ്ഞ വർഷം ദുബായിൽ പോയി."
+    },
+    {
+     "type": "example",
+     "en": "I have lost my key.",
+     "ml": "എന്റെ താക്കോൽ പോയി. (ഇപ്പോഴും കിട്ടിയിട്ടില്ല)"
+    },
+    {
+     "type": "example",
+     "en": "I lost my key, but I found it.",
+     "ml": "താക്കോൽ പോയി, പക്ഷേ കിട്ടി."
+    },
+    {
+     "type": "fix",
+     "wrong": "When have you joined?",
+     "right": "When did you join?",
+     "why": "“When” asks for a finished time."
+    },
+    {
+     "type": "fix",
+     "wrong": "I have completed it last night.",
+     "right": "I completed it last night.",
+     "why": "“Last night” is finished."
+    },
+    {
+     "type": "tip",
+     "text": "Start with the present perfect, then give details in the past simple: “I have led two teams. In 2023 I managed eight people.”"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "I ___ this film three times so far.",
+     "options": [
+      "have seen",
+      "am seeing",
+      "see"
+     ],
+     "answer": 0,
+     "explain": "Experience up to now, no time given."
+    },
+    {
+     "q": "When ___ you start this job?",
+     "options": [
+      "did",
+      "have",
+      "were"
+     ],
+     "answer": 0,
+     "explain": "“When” takes the past simple."
+    },
+    {
+     "q": "She ___ in Pune from 2015 to 2018.",
+     "options": [
+      "lived",
+      "has lived",
+      "has been living"
+     ],
+     "answer": 0,
+     "explain": "Those years are finished."
+    },
+    {
+     "q": "We ___ each other since school.",
+     "options": [
+      "have known",
+      "knew",
+      "know"
+     ],
+     "answer": 0,
+     "explain": "It is still true."
+    },
+    {
+     "q": "I ___ my wallet. I can't pay!",
+     "options": [
+      "have lost",
+      "lose",
+      "was losing"
+     ],
+     "answer": 0,
+     "explain": "The result matters now."
+    }
+   ]
+  },
+  {
+   "id": "storytenses",
+   "title": "Telling a story: three past tenses together",
+   "ml": "കഥ പറയാൻ മൂന്ന് past tense",
+   "level": "Further",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Use the past continuous for the background, the past simple for each event, and the past perfect for something that happened earlier."
+    },
+    {
+     "type": "malayalam",
+     "text": "പശ്ചാത്തലം: was/were + ing. സംഭവങ്ങൾ: past simple. അതിനും മുൻപ് നടന്നത്: had + V3."
+    },
+    {
+     "type": "pattern",
+     "label": "Background",
+     "text": "It was raining. I was driving home."
+    },
+    {
+     "type": "pattern",
+     "label": "Events, one after another",
+     "text": "A dog ran out. I braked and stopped."
+    },
+    {
+     "type": "pattern",
+     "label": "Earlier than the story",
+     "text": "Someone had left the gate open."
+    },
+    {
+     "type": "pattern",
+     "label": "Long action cut by a short one",
+     "text": "I was cooking when the phone rang."
+    },
+    {
+     "type": "example",
+     "en": "I was walking home when I saw an old friend.",
+     "ml": "വീട്ടിലേക്ക് നടക്കുമ്പോൾ ഞാൻ ഒരു പഴയ കൂട്ടുകാരനെ കണ്ടു."
+    },
+    {
+     "type": "example",
+     "en": "He had changed so much that I didn't recognise him.",
+     "ml": "അവൻ ഒരുപാട് മാറിയതിനാൽ എനിക്ക് മനസ്സിലായില്ല."
+    },
+    {
+     "type": "example",
+     "en": "While we were talking, the bus left.",
+     "ml": "ഞങ്ങൾ സംസാരിച്ചുകൊണ്ടിരിക്കെ ബസ് പോയി."
+    },
+    {
+     "type": "fix",
+     "wrong": "When the phone was ringing, I was answering it.",
+     "right": "When the phone rang, I answered it.",
+     "why": "Two short events, one after the other: past simple."
+    },
+    {
+     "type": "tip",
+     "text": "This is the shape of a STAR answer: the situation in the past continuous, your actions in the past simple."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "I ___ dinner when the lights went out.",
+     "options": [
+      "was cooking",
+      "am cooking",
+      "have cooked"
+     ],
+     "answer": 0,
+     "explain": "A long action interrupted."
+    },
+    {
+     "q": "When I got home, I saw that someone ___ the window.",
+     "options": [
+      "had broken",
+      "was breaking",
+      "breaks"
+     ],
+     "answer": 0,
+     "explain": "It happened before I got home."
+    },
+    {
+     "q": "He opened the door and ___ in.",
+     "options": [
+      "walked",
+      "was walking",
+      "had walked"
+     ],
+     "answer": 0,
+     "explain": "One event after another."
+    },
+    {
+     "q": "The sun ___ and birds were singing.",
+     "options": [
+      "was shining",
+      "had shone",
+      "shines"
+     ],
+     "answer": 0,
+     "explain": "Background uses the past continuous."
+    },
+    {
+     "q": "She was tired because she ___ well.",
+     "options": [
+      "hadn't slept",
+      "doesn't sleep",
+      "isn't sleeping"
+     ],
+     "answer": 0,
+     "explain": "Earlier than being tired."
+    }
+   ]
+  },
+  {
+   "id": "whichfuture",
+   "title": "Will, going to or I'm meeting?",
+   "ml": "ഏത് ഭാവികാലം?",
+   "level": "Further",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Choose by how the plan was made. A decision now: will. A plan already in your mind: going to. An arrangement with a time or person: present continuous. A timetable: present simple."
+    },
+    {
+     "type": "malayalam",
+     "text": "ഇപ്പോൾ തീരുമാനിച്ചത്: will. നേരത്തേ മനസ്സിൽ ഉള്ളത്: going to. സമയം ഉറപ്പിച്ചത്: I'm meeting. ടൈംടേബിൾ: The train leaves at six."
+    },
+    {
+     "type": "pattern",
+     "label": "Decision now, offer, promise",
+     "text": "I'll carry that for you."
+    },
+    {
+     "type": "pattern",
+     "label": "Plan",
+     "text": "I'm going to learn driving."
+    },
+    {
+     "type": "pattern",
+     "label": "Arrangement",
+     "text": "I'm meeting the manager at three."
+    },
+    {
+     "type": "pattern",
+     "label": "Timetable",
+     "text": "The train leaves at 6.10."
+    },
+    {
+     "type": "pattern",
+     "label": "Guess from what you see",
+     "text": "Look at those clouds. It's going to rain."
+    },
+    {
+     "type": "pattern",
+     "label": "General guess",
+     "text": "I think she'll win."
+    },
+    {
+     "type": "example",
+     "en": "The phone is ringing. I'll get it.",
+     "ml": "ഫോൺ അടിക്കുന്നു. ഞാൻ എടുക്കാം."
+    },
+    {
+     "type": "example",
+     "en": "We're going to paint the house this summer.",
+     "ml": "ഈ വേനലിൽ ഞങ്ങൾ വീട് പെയിന്റ് ചെയ്യാൻ പോകുന്നു."
+    },
+    {
+     "type": "example",
+     "en": "I'm seeing the dentist tomorrow at ten.",
+     "ml": "നാളെ പത്തിന് ഡെന്റിസ്റ്റിനെ കാണുന്നുണ്ട്."
+    },
+    {
+     "type": "fix",
+     "wrong": "When I will reach, I will call you.",
+     "right": "When I reach, I will call you.",
+     "why": "After when, if, before and until, use the present for the future."
+    },
+    {
+     "type": "tip",
+     "text": "For your goals, “I'm going to” sounds more decided than “I will try to”."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "“I'm thirsty.” “___ you some water.”",
+     "options": [
+      "I'll get",
+      "I got",
+      "I have got"
+     ],
+     "answer": 0,
+     "explain": "A decision made now."
+    },
+    {
+     "q": "Tomorrow the film ___ at 7.30.",
+     "options": [
+      "starts",
+      "started",
+      "has started"
+     ],
+     "answer": 0,
+     "explain": "A timetable."
+    },
+    {
+     "q": "Careful! You ___ fall!",
+     "options": [
+      "are going to",
+      "used to",
+      "have to"
+     ],
+     "answer": 0,
+     "explain": "You can see it coming."
+    },
+    {
+     "q": "I ___ my cousin tomorrow. We have booked a table.",
+     "options": [
+      "am meeting",
+      "met",
+      "have met"
+     ],
+     "answer": 0,
+     "explain": "A fixed arrangement."
+    },
+    {
+     "q": "I'll call you when I ___ home.",
+     "options": [
+      "get",
+      "will get",
+      "got"
+     ],
+     "answer": 0,
+     "explain": "Present after “when”."
+    }
+   ]
+  },
+  {
+   "id": "tensemix",
+   "title": "Tense test: all 12 together",
+   "ml": "12 tense-ഉം ചേർന്ന ടെസ്റ്റ്",
+   "level": "Further",
+   "section": "Tense forms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Twelve questions, one for each tense. Before you answer, look for the time word and ask: is it a fact, in progress, complete, or how long?"
+    },
+    {
+     "type": "malayalam",
+     "text": "ആദ്യം സമയവാക്ക് കണ്ടുപിടിക്കുക. പിന്നെ ചോദിക്കുക: സ്ഥിരം കാര്യമോ, നടന്നുകൊണ്ടിരിക്കുന്നതോ, തീർന്നതോ, എത്ര നേരമായതോ?"
+    },
+    {
+     "type": "pattern",
+     "label": "Fact or habit",
+     "text": "simple"
+    },
+    {
+     "type": "pattern",
+     "label": "In progress",
+     "text": "be + verb-ing"
+    },
+    {
+     "type": "pattern",
+     "label": "Complete by a point",
+     "text": "have + past participle"
+    },
+    {
+     "type": "pattern",
+     "label": "How long up to a point",
+     "text": "have been + verb-ing"
+    },
+    {
+     "type": "example",
+     "en": "I work, I am working, I have worked, I have been working."
+    },
+    {
+     "type": "example",
+     "en": "I worked, I was working, I had worked, I had been working."
+    },
+    {
+     "type": "example",
+     "en": "I will work, I will be working, I will have worked, I will have been working."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Water ___ at 100 degrees.",
+     "options": [
+      "boils",
+      "is boiling",
+      "boiled"
+     ],
+     "answer": 0,
+     "explain": "A fact: present simple."
+    },
+    {
+     "q": "Please be quiet. The baby ___.",
+     "options": [
+      "is sleeping",
+      "sleeps",
+      "slept"
+     ],
+     "answer": 0,
+     "explain": "Now: present continuous."
+    },
+    {
+     "q": "I ___ to Goa twice in my life.",
+     "options": [
+      "have been",
+      "went",
+      "was going"
+     ],
+     "answer": 0,
+     "explain": "Experience: present perfect."
+    },
+    {
+     "q": "I'm tired. I ___ since six this morning.",
+     "options": [
+      "have been working",
+      "am working",
+      "worked"
+     ],
+     "answer": 0,
+     "explain": "How long up to now: present perfect continuous."
+    },
+    {
+     "q": "Gandhi ___ in 1869.",
+     "options": [
+      "was born",
+      "is born",
+      "has been born"
+     ],
+     "answer": 0,
+     "explain": "A finished time: past simple."
+    },
+    {
+     "q": "At ten last night I ___ a book.",
+     "options": [
+      "was reading",
+      "am reading",
+      "have read"
+     ],
+     "answer": 0,
+     "explain": "In progress then: past continuous."
+    },
+    {
+     "q": "The film ___ before we sat down.",
+     "options": [
+      "had started",
+      "has started",
+      "starts"
+     ],
+     "answer": 0,
+     "explain": "Earlier than another past action: past perfect."
+    },
+    {
+     "q": "He was out of breath because he ___.",
+     "options": [
+      "had been running",
+      "has been running",
+      "runs"
+     ],
+     "answer": 0,
+     "explain": "Going on before a past moment: past perfect continuous."
+    },
+    {
+     "q": "Don't worry, I ___ you tomorrow.",
+     "options": [
+      "will help",
+      "helped",
+      "have helped"
+     ],
+     "answer": 0,
+     "explain": "A promise: future simple."
+    },
+    {
+     "q": "This time next week I ___ on a beach.",
+     "options": [
+      "will be lying",
+      "will have lain",
+      "lie"
+     ],
+     "answer": 0,
+     "explain": "In progress in the future: future continuous."
+    },
+    {
+     "q": "By the end of today I ___ the report.",
+     "options": [
+      "will have finished",
+      "have finished",
+      "finished"
+     ],
+     "answer": 0,
+     "explain": "Complete by a future time: future perfect."
+    },
+    {
+     "q": "In March I ___ here for ten years.",
+     "options": [
+      "will have been living",
+      "will be living",
+      "am living"
+     ],
+     "answer": 0,
+     "explain": "How long at a future point: future perfect continuous."
+    }
+   ]
+  },
+  {
    "id": "auxiliaries",
    "title": "Be, do and have",
    "ml": "സഹായക ക്രിയകൾ",
@@ -3904,6 +5931,534 @@
      ],
      "answer": 0,
      "explain": "“Turn down” means refuse."
+    }
+   ]
+  },
+  {
+   "id": "irrsame",
+   "title": "Irregular verbs 1: cut, cut, cut",
+   "ml": "മാറാത്ത verbs",
+   "level": "Further",
+   "section": "Verbs in use",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "These verbs have the same form in the present, the past and the past participle. Only “read” changes its sound: the past is said like “red”."
+    },
+    {
+     "type": "malayalam",
+     "text": "ഈ verbs മൂന്ന് രൂപത്തിലും ഒരുപോലെ: cut – cut – cut. read മാത്രം past-ൽ \"റെഡ്\" എന്ന് ഉച്ചരിക്കും."
+    },
+    {
+     "type": "pattern",
+     "label": "Cut and break",
+     "text": "cut, hurt, burst, split, shut"
+    },
+    {
+     "type": "pattern",
+     "label": "Put and let",
+     "text": "put, set, let, spread"
+    },
+    {
+     "type": "pattern",
+     "label": "Money",
+     "text": "cost, bet"
+    },
+    {
+     "type": "pattern",
+     "label": "Others",
+     "text": "hit, quit, cast, read"
+    },
+    {
+     "type": "example",
+     "en": "I cut my finger yesterday.",
+     "ml": "ഇന്നലെ എന്റെ വിരൽ മുറിഞ്ഞു."
+    },
+    {
+     "type": "example",
+     "en": "The shoes cost 900 rupees last year.",
+     "ml": "കഴിഞ്ഞ വർഷം ആ ഷൂസിന് 900 രൂപയായിരുന്നു."
+    },
+    {
+     "type": "example",
+     "en": "She has read this book.",
+     "ml": "അവൾ ഈ പുസ്തകം വായിച്ചിട്ടുണ്ട്."
+    },
+    {
+     "type": "fix",
+     "wrong": "He putted the bag down.",
+     "right": "He put the bag down.",
+     "why": "“Put” never changes."
+    },
+    {
+     "type": "fix",
+     "wrong": "It costed a lot.",
+     "right": "It cost a lot.",
+     "why": "The past of “cost” is “cost”."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Yesterday he ___ the door and left.",
+     "options": [
+      "shut",
+      "shutted",
+      "shuts"
+     ],
+     "answer": 0,
+     "explain": "Shut never changes."
+    },
+    {
+     "q": "The ball ___ him on the head.",
+     "options": [
+      "hit",
+      "hitted",
+      "hat"
+     ],
+     "answer": 0,
+     "explain": "Hit, hit, hit."
+    },
+    {
+     "q": "It has ___ us a lot of money.",
+     "options": [
+      "cost",
+      "costed",
+      "costs"
+     ],
+     "answer": 0,
+     "explain": "Cost, cost, cost."
+    },
+    {
+     "q": "She ___ her job last month.",
+     "options": [
+      "quit",
+      "quitted",
+      "quits"
+     ],
+     "answer": 0,
+     "explain": "Quit, quit, quit."
+    }
+   ]
+  },
+  {
+   "id": "irrtwo",
+   "title": "Irregular verbs 2: bring, brought, brought",
+   "ml": "past-ഉം V3-ഉം ഒരുപോലെ",
+   "level": "Further",
+   "section": "Verbs in use",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "In this group the past and the past participle are the same. Learn them by sound, because they rhyme."
+    },
+    {
+     "type": "malayalam",
+     "text": "ഇവിടെ past-ഉം past participle-ഉം ഒന്നുതന്നെ: buy – bought – bought. ശബ്ദം അനുസരിച്ച് പഠിച്ചാൽ എളുപ്പം."
+    },
+    {
+     "type": "pattern",
+     "label": "-ought, -aught",
+     "text": "bring brought · buy bought · think thought · catch caught · teach taught"
+    },
+    {
+     "type": "pattern",
+     "label": "-ept, -elt",
+     "text": "keep kept · sleep slept · sweep swept · feel felt · deal dealt"
+    },
+    {
+     "type": "pattern",
+     "label": "-ent, -ost",
+     "text": "send sent · spend spent · lend lent · build built · lose lost"
+    },
+    {
+     "type": "pattern",
+     "label": "-old, -ood",
+     "text": "sell sold · tell told · stand stood · understand understood"
+    },
+    {
+     "type": "pattern",
+     "label": "-ound, -eld",
+     "text": "find found · hold held"
+    },
+    {
+     "type": "pattern",
+     "label": "-aid, -ead",
+     "text": "say said · pay paid · lay laid · lead led"
+    },
+    {
+     "type": "pattern",
+     "label": "Others",
+     "text": "have had · hear heard · make made · meet met · leave left · win won · sit sat · get got · shoot shot · dig dug · stick stuck"
+    },
+    {
+     "type": "example",
+     "en": "He taught me to swim.",
+     "ml": "അവനാണ് എന്നെ നീന്താൻ പഠിപ്പിച്ചത്."
+    },
+    {
+     "type": "example",
+     "en": "I have spent all my money.",
+     "ml": "എന്റെ പണമെല്ലാം തീർന്നു."
+    },
+    {
+     "type": "example",
+     "en": "They sold their old car.",
+     "ml": "അവർ പഴയ കാർ വിറ്റു."
+    },
+    {
+     "type": "fix",
+     "wrong": "She teached us maths.",
+     "right": "She taught us maths.",
+     "why": "Teach, taught, taught."
+    },
+    {
+     "type": "fix",
+     "wrong": "I have payed the bill.",
+     "right": "I have paid the bill.",
+     "why": "Pay, paid, paid."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "I ___ a new phone last week.",
+     "options": [
+      "bought",
+      "buyed",
+      "brought"
+     ],
+     "answer": 0,
+     "explain": "Buy, bought. “Brought” comes from bring."
+    },
+    {
+     "q": "She has ___ her keys.",
+     "options": [
+      "lost",
+      "losed",
+      "loose"
+     ],
+     "answer": 0,
+     "explain": "Lose, lost, lost."
+    },
+    {
+     "q": "We ___ very well last night.",
+     "options": [
+      "slept",
+      "sleeped",
+      "sleep"
+     ],
+     "answer": 0,
+     "explain": "Sleep, slept, slept."
+    },
+    {
+     "q": "He ___ me the truth.",
+     "options": [
+      "told",
+      "telled",
+      "tell"
+     ],
+     "answer": 0,
+     "explain": "Tell, told, told."
+    },
+    {
+     "q": "I have never ___ so happy.",
+     "options": [
+      "felt",
+      "feeled",
+      "fallen"
+     ],
+     "answer": 0,
+     "explain": "Feel, felt, felt."
+    }
+   ]
+  },
+  {
+   "id": "irrthree",
+   "title": "Irregular verbs 3: go, went, gone",
+   "ml": "മൂന്ന് രൂപവും വ്യത്യസ്തം",
+   "level": "Further",
+   "section": "Verbs in use",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "These have three different forms. Use the second alone (I went) and the third with have, has, had or be (I have gone, it was broken)."
+    },
+    {
+     "type": "malayalam",
+     "text": "രണ്ടാമത്തെ രൂപം ഒറ്റയ്ക്ക് (I saw). മൂന്നാമത്തേത് have/has/had/be-യുടെ കൂടെ മാത്രം (I have seen)."
+    },
+    {
+     "type": "pattern",
+     "label": "i, a, u",
+     "text": "begin began begun · drink drank drunk · sing sang sung · swim swam swum · ring rang rung"
+    },
+    {
+     "type": "pattern",
+     "label": "-oke, -ose + n",
+     "text": "break broke broken · speak spoke spoken · choose chose chosen · steal stole stolen · wake woke woken · freeze froze frozen"
+    },
+    {
+     "type": "pattern",
+     "label": "-ew, -own",
+     "text": "know knew known · grow grew grown · throw threw thrown · fly flew flown · blow blew blown · draw drew drawn"
+    },
+    {
+     "type": "pattern",
+     "label": "-ode, -ove, -ote",
+     "text": "drive drove driven · ride rode ridden · write wrote written · rise rose risen"
+    },
+    {
+     "type": "pattern",
+     "label": "-ook, -aken",
+     "text": "take took taken · shake shook shaken"
+    },
+    {
+     "type": "pattern",
+     "label": "-ore, -orn",
+     "text": "wear wore worn · tear tore torn"
+    },
+    {
+     "type": "pattern",
+     "label": "Must know",
+     "text": "be was/were been · do did done · go went gone · see saw seen · give gave given · eat ate eaten · fall fell fallen · forget forgot forgotten · hide hid hidden · bite bit bitten · show showed shown"
+    },
+    {
+     "type": "pattern",
+     "label": "First and third the same",
+     "text": "come came come · become became become · run ran run"
+    },
+    {
+     "type": "example",
+     "en": "I have forgotten his name.",
+     "ml": "അവന്റെ പേര് ഞാൻ മറന്നുപോയി."
+    },
+    {
+     "type": "example",
+     "en": "The bell rang and we ran outside.",
+     "ml": "ബെല്ലടിച്ചു, ഞങ്ങൾ പുറത്തേക്ക് ഓടി."
+    },
+    {
+     "type": "example",
+     "en": "The window was broken.",
+     "ml": "ജനൽ പൊട്ടിയിരുന്നു."
+    },
+    {
+     "type": "fix",
+     "wrong": "I have went there.",
+     "right": "I have gone there.",
+     "why": "The third form goes with “have”."
+    },
+    {
+     "type": "fix",
+     "wrong": "I seen him.",
+     "right": "I saw him.",
+     "why": "The third form cannot stand alone."
+    },
+    {
+     "type": "tip",
+     "text": "Interviewers notice “I have did” and “I have went” at once. Practise: “I have done”, “I have written”, “I have spoken”."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "She has ___ three books.",
+     "options": [
+      "written",
+      "wrote",
+      "writed"
+     ],
+     "answer": 0,
+     "explain": "Third form after “has”."
+    },
+    {
+     "q": "I ___ him at the station.",
+     "options": [
+      "saw",
+      "seen",
+      "have saw"
+     ],
+     "answer": 0,
+     "explain": "Second form alone."
+    },
+    {
+     "q": "The thief has ___ my bag.",
+     "options": [
+      "stolen",
+      "stole",
+      "steal"
+     ],
+     "answer": 0,
+     "explain": "Steal, stole, stolen."
+    },
+    {
+     "q": "We ___ to school by bus.",
+     "options": [
+      "went",
+      "gone",
+      "goed"
+     ],
+     "answer": 0,
+     "explain": "Second form alone."
+    },
+    {
+     "q": "The meeting has already ___.",
+     "options": [
+      "begun",
+      "began",
+      "begin"
+     ],
+     "answer": 0,
+     "explain": "Begin, began, begun."
+    },
+    {
+     "q": "Have you ever ___ a horse?",
+     "options": [
+      "ridden",
+      "rode",
+      "rided"
+     ],
+     "answer": 0,
+     "explain": "Ride, rode, ridden."
+    }
+   ]
+  },
+  {
+   "id": "passivetable",
+   "title": "The passive in every tense",
+   "ml": "എല്ലാ tense-ലും passive",
+   "level": "Further",
+   "section": "Verbs in use",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "To change active to passive: move the object to the front, put “be” in the same tense, and use the past participle. Add “by …” only if the doer matters."
+    },
+    {
+     "type": "malayalam",
+     "text": "active-ൽ നിന്ന് passive-ലേക്ക്: object മുന്നിൽ, be അതേ tense-ൽ, പിന്നെ V3. \"They clean the room\" → \"The room is cleaned\"."
+    },
+    {
+     "type": "pattern",
+     "label": "Present simple",
+     "text": "They clean it. → It is cleaned."
+    },
+    {
+     "type": "pattern",
+     "label": "Present continuous",
+     "text": "They are cleaning it. → It is being cleaned."
+    },
+    {
+     "type": "pattern",
+     "label": "Present perfect",
+     "text": "They have cleaned it. → It has been cleaned."
+    },
+    {
+     "type": "pattern",
+     "label": "Past simple",
+     "text": "They cleaned it. → It was cleaned."
+    },
+    {
+     "type": "pattern",
+     "label": "Past continuous",
+     "text": "They were cleaning it. → It was being cleaned."
+    },
+    {
+     "type": "pattern",
+     "label": "Past perfect",
+     "text": "They had cleaned it. → It had been cleaned."
+    },
+    {
+     "type": "pattern",
+     "label": "Future",
+     "text": "They will clean it. → It will be cleaned."
+    },
+    {
+     "type": "pattern",
+     "label": "Modals",
+     "text": "They must clean it. → It must be cleaned."
+    },
+    {
+     "type": "pattern",
+     "label": "Not used",
+     "text": "The perfect continuous tenses have no everyday passive."
+    },
+    {
+     "type": "example",
+     "en": "My phone is being repaired.",
+     "ml": "എന്റെ ഫോൺ നന്നാക്കിക്കൊണ്ടിരിക്കുകയാണ്."
+    },
+    {
+     "type": "example",
+     "en": "The results will be announced on Monday.",
+     "ml": "ഫലം തിങ്കളാഴ്ച പ്രഖ്യാപിക്കും."
+    },
+    {
+     "type": "example",
+     "en": "The road has been closed.",
+     "ml": "റോഡ് അടച്ചിരിക്കുന്നു."
+    },
+    {
+     "type": "fix",
+     "wrong": "The work is completing.",
+     "right": "The work is being completed.",
+     "why": "The work does not do the action, so use the passive."
+    },
+    {
+     "type": "fix",
+     "wrong": "It was happened yesterday.",
+     "right": "It happened yesterday.",
+     "why": "“Happen” has no object, so it has no passive."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "They built the house in 1990. → The house ___ in 1990.",
+     "options": [
+      "was built",
+      "is built",
+      "has built"
+     ],
+     "answer": 0,
+     "explain": "Past simple passive: was + V3."
+    },
+    {
+     "q": "Someone is washing the car. → The car ___.",
+     "options": [
+      "is being washed",
+      "is washing",
+      "was washed"
+     ],
+     "answer": 0,
+     "explain": "Is being + V3."
+    },
+    {
+     "q": "The letters have ___ sent.",
+     "options": [
+      "been",
+      "being",
+      "be"
+     ],
+     "answer": 0,
+     "explain": "Has or have been + V3."
+    },
+    {
+     "q": "This form must be ___ today.",
+     "options": [
+      "signed",
+      "sign",
+      "signing"
+     ],
+     "answer": 0,
+     "explain": "Must be + V3."
+    },
+    {
+     "q": "Which has no passive?",
+     "options": [
+      "arrive",
+      "make",
+      "open"
+     ],
+     "answer": 0,
+     "explain": "“Arrive” has no object."
     }
    ]
   },
@@ -4852,6 +7407,262 @@
      ],
      "answer": 0,
      "explain": "Apply for a job, apply to a company."
+    }
+   ]
+  },
+  {
+   "id": "reporttable",
+   "title": "Direct to reported speech: the full table",
+   "ml": "Direct → Indirect",
+   "level": "Further",
+   "section": "Building sentences",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "When “said” is in the past, each tense usually moves one step back. The person and the time words change as well."
+    },
+    {
+     "type": "malayalam",
+     "text": "said, told എന്നിവ വന്നാൽ tense ഒരു പടി പിന്നോട്ട്: am → was, will → would, did → had done. today → that day, tomorrow → the next day."
+    },
+    {
+     "type": "pattern",
+     "label": "work → worked",
+     "text": "“I work here.” → He said he worked there."
+    },
+    {
+     "type": "pattern",
+     "label": "is working → was working",
+     "text": "“I'm working.” → She said she was working."
+    },
+    {
+     "type": "pattern",
+     "label": "have worked, worked → had worked",
+     "text": "“I finished it.” → He said he had finished it."
+    },
+    {
+     "type": "pattern",
+     "label": "will → would",
+     "text": "“I'll call.” → She said she would call."
+    },
+    {
+     "type": "pattern",
+     "label": "can → could, may → might, must → had to",
+     "text": "“I can swim.” → He said he could swim."
+    },
+    {
+     "type": "pattern",
+     "label": "Yes or no question",
+     "text": "“Do you smoke?” → He asked if I smoked."
+    },
+    {
+     "type": "pattern",
+     "label": "Wh- question",
+     "text": "“Where do you live?” → She asked where I lived."
+    },
+    {
+     "type": "pattern",
+     "label": "Order or request",
+     "text": "“Sit down.” → He told me to sit down."
+    },
+    {
+     "type": "pattern",
+     "label": "Time and place",
+     "text": "now → then, today → that day, tomorrow → the next day, yesterday → the day before, here → there, this → that"
+    },
+    {
+     "type": "example",
+     "en": "She asked me if I was ready.",
+     "ml": "ഞാൻ റെഡിയാണോ എന്ന് അവൾ ചോദിച്ചു."
+    },
+    {
+     "type": "example",
+     "en": "He told us not to worry.",
+     "ml": "വിഷമിക്കേണ്ടെന്ന് അവൻ ഞങ്ങളോട് പറഞ്ഞു."
+    },
+    {
+     "type": "example",
+     "en": "They said they would come the next day.",
+     "ml": "അടുത്ത ദിവസം വരുമെന്ന് അവർ പറഞ്ഞു."
+    },
+    {
+     "type": "fix",
+     "wrong": "She asked where did I live.",
+     "right": "She asked where I lived.",
+     "why": "A reported question has normal word order."
+    },
+    {
+     "type": "fix",
+     "wrong": "He said me that he was busy.",
+     "right": "He told me that he was busy.",
+     "why": "Say something; tell somebody."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "“I am tired.” → She said she ___ tired.",
+     "options": [
+      "was",
+      "is being",
+      "has"
+     ],
+     "answer": 0,
+     "explain": "Am → was."
+    },
+    {
+     "q": "“I will come tomorrow.” → He said he would come ___.",
+     "options": [
+      "the next day",
+      "yesterday",
+      "the day before"
+     ],
+     "answer": 0,
+     "explain": "Tomorrow → the next day."
+    },
+    {
+     "q": "“Where is the bank?” → He asked where the bank ___.",
+     "options": [
+      "was",
+      "is it",
+      "did"
+     ],
+     "answer": 0,
+     "explain": "Normal word order, one tense back."
+    },
+    {
+     "q": "“Do you drive?” → She asked ___ I drove.",
+     "options": [
+      "if",
+      "that",
+      "do"
+     ],
+     "answer": 0,
+     "explain": "Yes or no questions take if or whether."
+    },
+    {
+     "q": "“Don't touch it.” → He told me ___ it.",
+     "options": [
+      "not to touch",
+      "don't touch",
+      "to not touched"
+     ],
+     "answer": 0,
+     "explain": "A negative order: not to + verb."
+    }
+   ]
+  },
+  {
+   "id": "sentencetypes",
+   "title": "Simple, compound and complex sentences",
+   "ml": "വാക്യങ്ങളുടെ തരം",
+   "level": "Further",
+   "section": "Building sentences",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A simple sentence has one main idea. A compound sentence joins two equal ideas with and, but, or, so. A complex sentence has a main part and a part that cannot stand alone, starting with because, when, if, although, who or which."
+    },
+    {
+     "type": "malayalam",
+     "text": "Simple: ഒരു ആശയം. Compound: and/but/so കൊണ്ട് രണ്ട് തുല്യ ആശയം. Complex: because/when/if കൊണ്ട് ഒന്ന് മറ്റേതിനെ ആശ്രയിക്കുന്നു."
+    },
+    {
+     "type": "pattern",
+     "label": "Simple",
+     "text": "I missed the bus."
+    },
+    {
+     "type": "pattern",
+     "label": "Compound",
+     "text": "I missed the bus, so I walked."
+    },
+    {
+     "type": "pattern",
+     "label": "Complex",
+     "text": "I walked because I had missed the bus."
+    },
+    {
+     "type": "pattern",
+     "label": "Comma",
+     "text": "Because I had missed the bus, I walked. (comma when the because-part is first)"
+    },
+    {
+     "type": "pattern",
+     "label": "One link is enough",
+     "text": "Although it rained, we played. (no “but”)"
+    },
+    {
+     "type": "example",
+     "en": "The food was good, but the service was slow.",
+     "ml": "ഭക്ഷണം നന്നായിരുന്നു, പക്ഷേ സേവനം പതുക്കെയായിരുന്നു."
+    },
+    {
+     "type": "example",
+     "en": "If you hurry, you will catch the train.",
+     "ml": "വേഗം പോയാൽ ട്രെയിൻ കിട്ടും."
+    },
+    {
+     "type": "example",
+     "en": "The man who called is my uncle.",
+     "ml": "വിളിച്ചയാൾ എന്റെ അമ്മാവനാണ്."
+    },
+    {
+     "type": "fix",
+     "wrong": "Although he was ill, but he came.",
+     "right": "Although he was ill, he came.",
+     "why": "Use “although” or “but”, not both."
+    },
+    {
+     "type": "fix",
+     "wrong": "Because I was late.",
+     "right": "I ran because I was late.",
+     "why": "A because-part cannot stand alone."
+    },
+    {
+     "type": "tip",
+     "text": "Mix the three types. Only short sentences sound flat; only long ones are hard to follow."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is a complex sentence?",
+     "options": [
+      "I stayed home because I was ill.",
+      "I was ill.",
+      "I was ill and I stayed home."
+     ],
+     "answer": 0,
+     "explain": "“Because” makes one part depend on the other."
+    },
+    {
+     "q": "It was late, ___ we went home.",
+     "options": [
+      "so",
+      "because",
+      "although"
+     ],
+     "answer": 0,
+     "explain": "“So” gives the result."
+    },
+    {
+     "q": "___ she is young, she is very responsible.",
+     "options": [
+      "Although",
+      "But",
+      "So"
+     ],
+     "answer": 0,
+     "explain": "“Although” shows a surprise."
+    },
+    {
+     "q": "Which is a full sentence?",
+     "options": [
+      "The shop closed early.",
+      "When the shop closed.",
+      "Because of the shop."
+     ],
+     "answer": 0,
+     "explain": "It has a main idea that stands alone."
     }
    ]
   },
@@ -10180,6 +12991,2536 @@
    ]
   },
   {
+   "id": "v_verbs1",
+   "title": "Everyday verbs 1",
+   "about": "The actions you talk about most",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "bring",
+     "kind": "verb",
+     "meaning": "to carry something to a place",
+     "ml": "കൊണ്ടുവരിക",
+     "example": "Please bring your ID card."
+    },
+    {
+     "word": "carry",
+     "kind": "verb",
+     "meaning": "to hold and move something",
+     "ml": "ചുമക്കുക, എടുത്തുകൊണ്ടുപോകുക",
+     "example": "She carried the bag upstairs."
+    },
+    {
+     "word": "throw",
+     "kind": "verb",
+     "meaning": "to send something through the air",
+     "ml": "എറിയുക",
+     "example": "He threw the ball to me."
+    },
+    {
+     "word": "catch",
+     "kind": "verb",
+     "meaning": "to take hold of something moving",
+     "ml": "പിടിക്കുക",
+     "example": "Catch the ball with both hands."
+    },
+    {
+     "word": "push",
+     "kind": "verb",
+     "meaning": "to move something away from you",
+     "ml": "തള്ളുക",
+     "example": "Push the door to open it."
+    },
+    {
+     "word": "pull",
+     "kind": "verb",
+     "meaning": "to move something towards you",
+     "ml": "വലിക്കുക",
+     "example": "Pull the rope hard."
+    },
+    {
+     "word": "climb",
+     "kind": "verb",
+     "meaning": "to go up something",
+     "ml": "കയറുക",
+     "example": "We climbed the hill at sunrise."
+    },
+    {
+     "word": "drop",
+     "kind": "verb",
+     "meaning": "to let something fall",
+     "ml": "താഴെയിടുക",
+     "example": "I dropped my phone."
+    },
+    {
+     "word": "hide",
+     "kind": "verb",
+     "meaning": "to put something where nobody can see it",
+     "ml": "ഒളിപ്പിക്കുക",
+     "example": "She hid the gift under the bed."
+    },
+    {
+     "word": "search",
+     "kind": "verb",
+     "meaning": "to look carefully for something",
+     "ml": "തിരയുക",
+     "example": "We searched the whole house."
+    },
+    {
+     "word": "wait",
+     "kind": "verb",
+     "meaning": "to stay until something happens",
+     "ml": "കാത്തിരിക്കുക",
+     "example": "Wait here for a minute."
+    },
+    {
+     "word": "follow",
+     "kind": "verb",
+     "meaning": "to go behind someone",
+     "ml": "പിന്തുടരുക",
+     "example": "Follow the blue signs."
+    },
+    {
+     "word": "return",
+     "kind": "verb",
+     "meaning": "to come back or give back",
+     "ml": "മടങ്ങുക, തിരികെ നൽകുക",
+     "example": "I returned the book on Friday."
+    },
+    {
+     "word": "choose",
+     "kind": "verb",
+     "meaning": "to decide which one you want",
+     "ml": "തിരഞ്ഞെടുക്കുക",
+     "example": "Choose any colour you like."
+    }
+   ]
+  },
+  {
+   "id": "v_verbs2",
+   "title": "Everyday verbs 2",
+   "about": "Talking, thinking and helping",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "answer",
+     "kind": "verb",
+     "meaning": "to reply to a question",
+     "ml": "മറുപടി നൽകുക",
+     "example": "Nobody answered the door."
+    },
+    {
+     "word": "explain",
+     "kind": "verb",
+     "meaning": "to make something clear",
+     "ml": "വിശദീകരിക്കുക",
+     "example": "He explained the rules to us."
+    },
+    {
+     "word": "promise",
+     "kind": "verb",
+     "meaning": "to say you will surely do something",
+     "ml": "വാക്ക് കൊടുക്കുക",
+     "example": "I promise I will call you."
+    },
+    {
+     "word": "invite",
+     "kind": "verb",
+     "meaning": "to ask someone to come",
+     "ml": "ക്ഷണിക്കുക",
+     "example": "They invited us to the wedding."
+    },
+    {
+     "word": "agree",
+     "kind": "verb",
+     "meaning": "to have the same opinion",
+     "ml": "സമ്മതിക്കുക",
+     "example": "I agree with you."
+    },
+    {
+     "word": "refuse",
+     "kind": "verb",
+     "meaning": "to say no to something",
+     "ml": "നിരസിക്കുക",
+     "example": "She refused the money."
+    },
+    {
+     "word": "forget",
+     "kind": "verb",
+     "meaning": "not to remember",
+     "ml": "മറക്കുക",
+     "example": "Don't forget your umbrella."
+    },
+    {
+     "word": "remind",
+     "kind": "verb",
+     "meaning": "to help someone remember",
+     "ml": "ഓർമ്മിപ്പിക്കുക",
+     "example": "Remind me to buy milk."
+    },
+    {
+     "word": "hope",
+     "kind": "verb",
+     "meaning": "to want something to happen",
+     "ml": "പ്രതീക്ഷിക്കുക",
+     "example": "I hope you feel better soon."
+    },
+    {
+     "word": "believe",
+     "kind": "verb",
+     "meaning": "to think something is true",
+     "ml": "വിശ്വസിക്കുക",
+     "example": "I don't believe that story."
+    },
+    {
+     "word": "guess",
+     "kind": "verb",
+     "meaning": "to answer without being sure",
+     "ml": "ഊഹിക്കുക",
+     "example": "Guess how old I am."
+    },
+    {
+     "word": "share",
+     "kind": "verb",
+     "meaning": "to use or have together",
+     "ml": "പങ്കിടുക",
+     "example": "We shared a pizza."
+    },
+    {
+     "word": "allow",
+     "kind": "verb",
+     "meaning": "to let someone do something",
+     "ml": "അനുവദിക്കുക",
+     "example": "They don't allow phones in the exam hall."
+    },
+    {
+     "word": "thank",
+     "kind": "verb",
+     "meaning": "to say you are grateful",
+     "ml": "നന്ദി പറയുക",
+     "example": "I thanked her for the help."
+    }
+   ]
+  },
+  {
+   "id": "v_adj1",
+   "title": "Describing things",
+   "about": "Size, look and condition",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "heavy",
+     "kind": "adjective",
+     "meaning": "having a lot of weight",
+     "ml": "ഭാരമുള്ള",
+     "example": "This box is too heavy for me."
+    },
+    {
+     "word": "light",
+     "kind": "adjective",
+     "meaning": "not heavy",
+     "ml": "ഭാരം കുറഞ്ഞ",
+     "example": "My new laptop is very light."
+    },
+    {
+     "word": "narrow",
+     "kind": "adjective",
+     "meaning": "not wide",
+     "ml": "ഇടുങ്ങിയ",
+     "example": "The road is narrow here."
+    },
+    {
+     "word": "wide",
+     "kind": "adjective",
+     "meaning": "large from side to side",
+     "ml": "വീതിയുള്ള",
+     "example": "The river is wide and deep."
+    },
+    {
+     "word": "empty",
+     "kind": "adjective",
+     "meaning": "with nothing inside",
+     "ml": "ഒഴിഞ്ഞ",
+     "example": "The bottle is empty."
+    },
+    {
+     "word": "full",
+     "kind": "adjective",
+     "meaning": "with no more space",
+     "ml": "നിറഞ്ഞ",
+     "example": "The bus was full."
+    },
+    {
+     "word": "soft",
+     "kind": "adjective",
+     "meaning": "not hard",
+     "ml": "മൃദുവായ",
+     "example": "The baby has a soft blanket."
+    },
+    {
+     "word": "rough",
+     "kind": "adjective",
+     "meaning": "not smooth",
+     "ml": "പരുപരുത്ത",
+     "example": "The wall feels rough."
+    },
+    {
+     "word": "smooth",
+     "kind": "adjective",
+     "meaning": "flat, with no rough parts",
+     "ml": "മിനുസമുള്ള",
+     "example": "The table has a smooth surface."
+    },
+    {
+     "word": "dirty",
+     "kind": "adjective",
+     "meaning": "not clean",
+     "ml": "വൃത്തിയില്ലാത്ത",
+     "example": "His shoes were dirty."
+    },
+    {
+     "word": "broken",
+     "kind": "adjective",
+     "meaning": "damaged or not working",
+     "ml": "പൊട്ടിയ, കേടായ",
+     "example": "The chair is broken."
+    },
+    {
+     "word": "noisy",
+     "kind": "adjective",
+     "meaning": "making a lot of sound",
+     "ml": "ബഹളമുള്ള",
+     "example": "The street is noisy at night."
+    },
+    {
+     "word": "bright",
+     "kind": "adjective",
+     "meaning": "full of light",
+     "ml": "തിളക്കമുള്ള",
+     "example": "The room is bright and airy."
+    }
+   ]
+  },
+  {
+   "id": "v_time",
+   "title": "Time and how often",
+   "about": "Say when and how many times",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "early",
+     "kind": "adverb",
+     "meaning": "before the usual time",
+     "ml": "നേരത്തേ",
+     "example": "I woke up early today."
+    },
+    {
+     "word": "late",
+     "kind": "adverb",
+     "meaning": "after the right time",
+     "ml": "വൈകി",
+     "example": "The train came late."
+    },
+    {
+     "word": "soon",
+     "kind": "adverb",
+     "meaning": "in a short time",
+     "ml": "വേഗം, ഉടനെ",
+     "example": "Dinner will be ready soon."
+    },
+    {
+     "word": "later",
+     "kind": "adverb",
+     "meaning": "after some time",
+     "ml": "പിന്നീട്",
+     "example": "I'll call you later."
+    },
+    {
+     "word": "already",
+     "kind": "adverb",
+     "meaning": "before now",
+     "ml": "ഇതിനകം",
+     "example": "We have already eaten."
+    },
+    {
+     "word": "always",
+     "kind": "adverb",
+     "meaning": "every time",
+     "ml": "എപ്പോഴും",
+     "example": "She is always on time."
+    },
+    {
+     "word": "often",
+     "kind": "adverb",
+     "meaning": "many times",
+     "ml": "പലപ്പോഴും",
+     "example": "We often eat out on Sundays."
+    },
+    {
+     "word": "sometimes",
+     "kind": "adverb",
+     "meaning": "on some occasions",
+     "ml": "ചിലപ്പോൾ",
+     "example": "Sometimes I walk home."
+    },
+    {
+     "word": "rarely",
+     "kind": "adverb",
+     "meaning": "not often",
+     "ml": "അപൂർവമായി",
+     "example": "He rarely gets angry."
+    },
+    {
+     "word": "never",
+     "kind": "adverb",
+     "meaning": "at no time",
+     "ml": "ഒരിക്കലും ഇല്ല",
+     "example": "I have never seen snow."
+    },
+    {
+     "word": "fortnight",
+     "kind": "noun",
+     "meaning": "two weeks",
+     "ml": "രണ്ടാഴ്ച",
+     "example": "The shop closes for a fortnight."
+    },
+    {
+     "word": "weekday",
+     "kind": "noun",
+     "meaning": "any day except Saturday and Sunday",
+     "ml": "പ്രവൃത്തിദിവസം",
+     "example": "The office is open on weekdays."
+    },
+    {
+     "word": "midnight",
+     "kind": "noun",
+     "meaning": "twelve o'clock at night",
+     "ml": "അർദ്ധരാത്രി",
+     "example": "The flight lands at midnight."
+    },
+    {
+     "word": "once in a while",
+     "kind": "phrase",
+     "meaning": "sometimes, but not often",
+     "ml": "വല്ലപ്പോഴും",
+     "example": "We go to the cinema once in a while."
+    }
+   ]
+  },
+  {
+   "id": "v_kitchen",
+   "title": "In the kitchen",
+   "about": "Cooking tools and actions",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "knife",
+     "kind": "noun",
+     "meaning": "a tool for cutting",
+     "ml": "കത്തി",
+     "example": "Cut it with a sharp knife."
+    },
+    {
+     "word": "stove",
+     "kind": "noun",
+     "meaning": "the thing you cook on",
+     "ml": "അടുപ്പ്",
+     "example": "Turn off the stove, please."
+    },
+    {
+     "word": "pan",
+     "kind": "noun",
+     "meaning": "a flat metal pot for cooking",
+     "ml": "പാൻ, ചീനച്ചട്ടി",
+     "example": "Heat some oil in a pan."
+    },
+    {
+     "word": "peel",
+     "kind": "verb",
+     "meaning": "to take off the skin of fruit",
+     "ml": "തൊലി കളയുക",
+     "example": "Peel the potatoes first."
+    },
+    {
+     "word": "chop",
+     "kind": "verb",
+     "meaning": "to cut into small pieces",
+     "ml": "അരിയുക",
+     "example": "Chop the onions finely."
+    },
+    {
+     "word": "stir",
+     "kind": "verb",
+     "meaning": "to mix with a spoon",
+     "ml": "ഇളക്കുക",
+     "example": "Stir the curry slowly."
+    },
+    {
+     "word": "pour",
+     "kind": "verb",
+     "meaning": "to make liquid flow out",
+     "ml": "ഒഴിക്കുക",
+     "example": "Pour the milk into a glass."
+    },
+    {
+     "word": "grind",
+     "kind": "verb",
+     "meaning": "to crush into powder or paste",
+     "ml": "അരയ്ക്കുക, പൊടിക്കുക",
+     "example": "Grind the coconut with some cumin."
+    },
+    {
+     "word": "taste",
+     "kind": "verb",
+     "meaning": "to try a little food",
+     "ml": "രുചിച്ചുനോക്കുക",
+     "example": "Taste the soup before you add salt."
+    },
+    {
+     "word": "serve",
+     "kind": "verb",
+     "meaning": "to give food to people",
+     "ml": "വിളമ്പുക",
+     "example": "We served lunch at one."
+    },
+    {
+     "word": "burn",
+     "kind": "verb",
+     "meaning": "to damage with too much heat",
+     "ml": "കരിക്കുക",
+     "example": "I burnt the toast."
+    },
+    {
+     "word": "lid",
+     "kind": "noun",
+     "meaning": "the cover of a pot",
+     "ml": "മൂടി",
+     "example": "Put the lid on the pot."
+    },
+    {
+     "word": "sink",
+     "kind": "noun",
+     "meaning": "the place where you wash dishes",
+     "ml": "സിങ്ക്",
+     "example": "The sink is full of plates."
+    },
+    {
+     "word": "delicious",
+     "kind": "adjective",
+     "meaning": "very good to eat",
+     "ml": "സ്വാദിഷ്ടമായ",
+     "example": "The fish curry was delicious."
+    }
+   ]
+  },
+  {
+   "id": "v_clothes",
+   "title": "Clothes and appearance",
+   "about": "What people wear and how they look",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "sleeve",
+     "kind": "noun",
+     "meaning": "the part of a shirt that covers the arm",
+     "ml": "കൈ (വസ്ത്രത്തിന്റെ)",
+     "example": "He rolled up his sleeves."
+    },
+    {
+     "word": "pocket",
+     "kind": "noun",
+     "meaning": "a small bag sewn into clothes",
+     "ml": "പോക്കറ്റ്",
+     "example": "The keys are in my pocket."
+    },
+    {
+     "word": "button",
+     "kind": "noun",
+     "meaning": "a small round thing that closes a shirt",
+     "ml": "ബട്ടൺ",
+     "example": "A button is missing."
+    },
+    {
+     "word": "loose",
+     "kind": "adjective",
+     "meaning": "not tight",
+     "ml": "അയഞ്ഞ",
+     "example": "These trousers are loose."
+    },
+    {
+     "word": "tight",
+     "kind": "adjective",
+     "meaning": "fitting very closely",
+     "ml": "ഇറുകിയ",
+     "example": "My shoes are too tight."
+    },
+    {
+     "word": "casual",
+     "kind": "adjective",
+     "meaning": "comfortable and not formal",
+     "ml": "സാധാരണ, ഔപചാരികമല്ലാത്ത",
+     "example": "Friday is a casual day at our office."
+    },
+    {
+     "word": "formal",
+     "kind": "adjective",
+     "meaning": "right for serious occasions",
+     "ml": "ഔപചാരികമായ",
+     "example": "Wear formal clothes to the interview."
+    },
+    {
+     "word": "neat",
+     "kind": "adjective",
+     "meaning": "tidy and in order",
+     "ml": "വൃത്തിയും ഒതുക്കവുമുള്ള",
+     "example": "Her handwriting is neat."
+    },
+    {
+     "word": "iron",
+     "kind": "verb",
+     "meaning": "to make clothes smooth with heat",
+     "ml": "ഇസ്തിരിയിടുക",
+     "example": "I iron my shirts on Sunday."
+    },
+    {
+     "word": "get dressed",
+     "kind": "phrase",
+     "meaning": "to put on your clothes",
+     "ml": "വസ്ത്രം ധരിക്കുക",
+     "example": "I got dressed in five minutes."
+    },
+    {
+     "word": "take off",
+     "kind": "phrase",
+     "meaning": "to remove clothes or shoes",
+     "ml": "അഴിക്കുക, ഊരുക",
+     "example": "Take off your shoes at the door."
+    },
+    {
+     "word": "curly",
+     "kind": "adjective",
+     "meaning": "with round shapes, of hair",
+     "ml": "ചുരുണ്ട",
+     "example": "She has short curly hair."
+    },
+    {
+     "word": "slim",
+     "kind": "adjective",
+     "meaning": "thin in a nice way",
+     "ml": "മെലിഞ്ഞ",
+     "example": "He is tall and slim."
+    },
+    {
+     "word": "beard",
+     "kind": "noun",
+     "meaning": "hair on a man's face",
+     "ml": "താടി",
+     "example": "My uncle has a grey beard."
+    }
+   ]
+  },
+  {
+   "id": "v_house",
+   "title": "House and repairs",
+   "about": "Rooms, parts and problems",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "ceiling",
+     "kind": "noun",
+     "meaning": "the top inside part of a room",
+     "ml": "സീലിംഗ്, മച്ച്",
+     "example": "There is a fan on the ceiling."
+    },
+    {
+     "word": "roof",
+     "kind": "noun",
+     "meaning": "the top outside part of a building",
+     "ml": "മേൽക്കൂര",
+     "example": "The roof leaks when it rains."
+    },
+    {
+     "word": "balcony",
+     "kind": "noun",
+     "meaning": "a small outside area upstairs",
+     "ml": "ബാൽക്കണി",
+     "example": "We drink tea on the balcony."
+    },
+    {
+     "word": "tap",
+     "kind": "noun",
+     "meaning": "a thing that controls water",
+     "ml": "പൈപ്പ്, ടാപ്പ്",
+     "example": "The tap is dripping."
+    },
+    {
+     "word": "leak",
+     "kind": "verb",
+     "meaning": "to let water escape",
+     "ml": "ചോരുക",
+     "example": "This pipe is leaking."
+    },
+    {
+     "word": "plug",
+     "kind": "noun",
+     "meaning": "the end of an electric wire",
+     "ml": "പ്ലഗ്",
+     "example": "Pull out the plug first."
+    },
+    {
+     "word": "bulb",
+     "kind": "noun",
+     "meaning": "the glass part of a lamp",
+     "ml": "ബൾബ്",
+     "example": "Can you change the bulb?"
+    },
+    {
+     "word": "ladder",
+     "kind": "noun",
+     "meaning": "steps you can carry",
+     "ml": "ഏണി",
+     "example": "Hold the ladder for me."
+    },
+    {
+     "word": "repair",
+     "kind": "verb",
+     "meaning": "to make something work again",
+     "ml": "നന്നാക്കുക",
+     "example": "He repaired the old radio."
+    },
+    {
+     "word": "plumber",
+     "kind": "noun",
+     "meaning": "a person who repairs pipes",
+     "ml": "പ്ലംബർ",
+     "example": "We called a plumber."
+    },
+    {
+     "word": "electrician",
+     "kind": "noun",
+     "meaning": "a person who repairs electric things",
+     "ml": "ഇലക്ട്രീഷ്യൻ",
+     "example": "The electrician checked the wiring."
+    },
+    {
+     "word": "landlord",
+     "kind": "noun",
+     "meaning": "the owner of a rented house",
+     "ml": "വീട്ടുടമ",
+     "example": "Our landlord lives next door."
+    },
+    {
+     "word": "tenant",
+     "kind": "noun",
+     "meaning": "a person who pays rent",
+     "ml": "വാടകക്കാരൻ",
+     "example": "The new tenants moved in today."
+    },
+    {
+     "word": "power cut",
+     "kind": "phrase",
+     "meaning": "a time with no electricity",
+     "ml": "കറന്റ് പോകൽ",
+     "example": "There was a power cut last night."
+    }
+   ]
+  },
+  {
+   "id": "v_body",
+   "title": "Parts of the body",
+   "about": "From head to toe",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "shoulder",
+     "kind": "noun",
+     "meaning": "the part between neck and arm",
+     "ml": "തോൾ",
+     "example": "My shoulder hurts."
+    },
+    {
+     "word": "elbow",
+     "kind": "noun",
+     "meaning": "the middle joint of the arm",
+     "ml": "കൈമുട്ട്",
+     "example": "He hit his elbow on the door."
+    },
+    {
+     "word": "wrist",
+     "kind": "noun",
+     "meaning": "the joint between arm and hand",
+     "ml": "കൈത്തണ്ട",
+     "example": "She wears a watch on her left wrist."
+    },
+    {
+     "word": "thumb",
+     "kind": "noun",
+     "meaning": "the short thick finger",
+     "ml": "തള്ളവിരൽ",
+     "example": "I cut my thumb."
+    },
+    {
+     "word": "knee",
+     "kind": "noun",
+     "meaning": "the middle joint of the leg",
+     "ml": "കാൽമുട്ട്",
+     "example": "My knee is swollen."
+    },
+    {
+     "word": "ankle",
+     "kind": "noun",
+     "meaning": "the joint above the foot",
+     "ml": "കണങ്കാൽ",
+     "example": "She twisted her ankle."
+    },
+    {
+     "word": "heel",
+     "kind": "noun",
+     "meaning": "the back part of the foot",
+     "ml": "ഉപ്പൂറ്റി",
+     "example": "My new shoes hurt my heels."
+    },
+    {
+     "word": "throat",
+     "kind": "noun",
+     "meaning": "the front of the neck, inside",
+     "ml": "തൊണ്ട",
+     "example": "I have a sore throat."
+    },
+    {
+     "word": "chest",
+     "kind": "noun",
+     "meaning": "the front of the body above the stomach",
+     "ml": "നെഞ്ച്",
+     "example": "He felt pain in his chest."
+    },
+    {
+     "word": "stomach",
+     "kind": "noun",
+     "meaning": "the part where food goes",
+     "ml": "വയറ്",
+     "example": "I can't eat; my stomach hurts."
+    },
+    {
+     "word": "skin",
+     "kind": "noun",
+     "meaning": "the outside cover of the body",
+     "ml": "തൊലി, ചർമ്മം",
+     "example": "The sun is bad for your skin."
+    },
+    {
+     "word": "bone",
+     "kind": "noun",
+     "meaning": "a hard part inside the body",
+     "ml": "എല്ല്",
+     "example": "The bone is not broken."
+    },
+    {
+     "word": "muscle",
+     "kind": "noun",
+     "meaning": "the part that moves the body",
+     "ml": "പേശി",
+     "example": "Swimming makes your muscles strong."
+    },
+    {
+     "word": "lung",
+     "kind": "noun",
+     "meaning": "the part we breathe with",
+     "ml": "ശ്വാസകോശം",
+     "example": "Smoking damages the lungs."
+    }
+   ]
+  },
+  {
+   "id": "v_character",
+   "title": "Character",
+   "about": "Good and bad sides of people",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "generous",
+     "kind": "adjective",
+     "meaning": "happy to give",
+     "ml": "ഉദാരമതിയായ",
+     "example": "She is generous with her time."
+    },
+    {
+     "word": "selfish",
+     "kind": "adjective",
+     "meaning": "thinking only of yourself",
+     "ml": "സ്വാർത്ഥനായ",
+     "example": "It was selfish to eat it all."
+    },
+    {
+     "word": "polite",
+     "kind": "adjective",
+     "meaning": "having good manners",
+     "ml": "മര്യാദയുള്ള",
+     "example": "He is polite to everyone."
+    },
+    {
+     "word": "rude",
+     "kind": "adjective",
+     "meaning": "not polite",
+     "ml": "മര്യാദയില്ലാത്ത",
+     "example": "It is rude to shout."
+    },
+    {
+     "word": "stubborn",
+     "kind": "adjective",
+     "meaning": "not willing to change your mind",
+     "ml": "പിടിവാശിയുള്ള",
+     "example": "My grandfather is very stubborn."
+    },
+    {
+     "word": "brave",
+     "kind": "adjective",
+     "meaning": "not afraid of danger",
+     "ml": "ധൈര്യമുള്ള",
+     "example": "The brave girl saved her brother."
+    },
+    {
+     "word": "lazy",
+     "kind": "adjective",
+     "meaning": "not wanting to work",
+     "ml": "മടിയുള്ള",
+     "example": "I feel lazy on rainy days."
+    },
+    {
+     "word": "cheerful",
+     "kind": "adjective",
+     "meaning": "happy and positive",
+     "ml": "പ്രസന്നനായ",
+     "example": "She is cheerful in the morning."
+    },
+    {
+     "word": "modest",
+     "kind": "adjective",
+     "meaning": "not talking proudly about yourself",
+     "ml": "വിനയമുള്ള",
+     "example": "He is modest about his success."
+    },
+    {
+     "word": "arrogant",
+     "kind": "adjective",
+     "meaning": "thinking you are better than others",
+     "ml": "അഹങ്കാരമുള്ള",
+     "example": "He sounded arrogant in the meeting."
+    },
+    {
+     "word": "trustworthy",
+     "kind": "adjective",
+     "meaning": "able to be trusted",
+     "ml": "വിശ്വസിക്കാവുന്ന",
+     "example": "We need a trustworthy driver."
+    },
+    {
+     "word": "talkative",
+     "kind": "adjective",
+     "meaning": "liking to talk a lot",
+     "ml": "വാചാലനായ",
+     "example": "My neighbour is very talkative."
+    },
+    {
+     "word": "sensible",
+     "kind": "adjective",
+     "meaning": "showing good judgement",
+     "ml": "വിവേകമുള്ള",
+     "example": "That was a sensible decision."
+    },
+    {
+     "word": "sensitive",
+     "kind": "adjective",
+     "meaning": "easily hurt or upset",
+     "ml": "പെട്ടെന്ന് വിഷമിക്കുന്ന",
+     "example": "He is sensitive about his age."
+    }
+   ]
+  },
+  {
+   "id": "v_feel2",
+   "title": "Strong feelings",
+   "about": "Go beyond happy and sad",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "delighted",
+     "kind": "adjective",
+     "meaning": "very happy",
+     "ml": "അതിയായ സന്തോഷമുള്ള",
+     "example": "We are delighted with the result."
+    },
+    {
+     "word": "furious",
+     "kind": "adjective",
+     "meaning": "very angry",
+     "ml": "കടുത്ത ദേഷ്യമുള്ള",
+     "example": "My boss was furious."
+    },
+    {
+     "word": "terrified",
+     "kind": "adjective",
+     "meaning": "very afraid",
+     "ml": "പേടിച്ചരണ്ട",
+     "example": "I am terrified of snakes."
+    },
+    {
+     "word": "exhausted",
+     "kind": "adjective",
+     "meaning": "very tired",
+     "ml": "തളർന്ന",
+     "example": "I was exhausted after the trip."
+    },
+    {
+     "word": "anxious",
+     "kind": "adjective",
+     "meaning": "worried about what may happen",
+     "ml": "ഉത്കണ്ഠയുള്ള",
+     "example": "She is anxious about the exam."
+    },
+    {
+     "word": "guilty",
+     "kind": "adjective",
+     "meaning": "feeling bad about something you did",
+     "ml": "കുറ്റബോധമുള്ള",
+     "example": "I felt guilty for being late."
+    },
+    {
+     "word": "proud",
+     "kind": "adjective",
+     "meaning": "pleased with something good",
+     "ml": "അഭിമാനമുള്ള",
+     "example": "Your parents must be proud."
+    },
+    {
+     "word": "ashamed",
+     "kind": "adjective",
+     "meaning": "feeling bad about yourself",
+     "ml": "ലജ്ജ തോന്നുന്ന",
+     "example": "He was ashamed of his mistake."
+    },
+    {
+     "word": "frustrated",
+     "kind": "adjective",
+     "meaning": "annoyed because you can't do something",
+     "ml": "നിരാശയും ദേഷ്യവും തോന്നുന്ന",
+     "example": "I get frustrated in traffic."
+    },
+    {
+     "word": "amazed",
+     "kind": "adjective",
+     "meaning": "very surprised",
+     "ml": "അത്ഭുതപ്പെട്ട",
+     "example": "We were amazed at the view."
+    },
+    {
+     "word": "fed up",
+     "kind": "phrase",
+     "meaning": "bored and annoyed",
+     "ml": "മടുത്ത",
+     "example": "I'm fed up with this noise."
+    },
+    {
+     "word": "in a good mood",
+     "kind": "phrase",
+     "meaning": "feeling happy now",
+     "ml": "നല്ല മൂഡിൽ",
+     "example": "She is in a good mood today."
+    },
+    {
+     "word": "mixed feelings",
+     "kind": "phrase",
+     "meaning": "both good and bad feelings",
+     "ml": "സമ്മിശ്ര വികാരം",
+     "example": "I have mixed feelings about moving."
+    }
+   ]
+  },
+  {
+   "id": "v_bank",
+   "title": "Bank, post and forms",
+   "about": "Get things done in an office",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "account",
+     "kind": "noun",
+     "meaning": "an arrangement to keep money in a bank",
+     "ml": "അക്കൗണ്ട്",
+     "example": "I opened a savings account."
+    },
+    {
+     "word": "deposit",
+     "kind": "verb",
+     "meaning": "to put money into a bank",
+     "ml": "നിക്ഷേപിക്കുക",
+     "example": "I deposited five thousand rupees."
+    },
+    {
+     "word": "withdraw",
+     "kind": "verb",
+     "meaning": "to take money out of a bank",
+     "ml": "പിൻവലിക്കുക",
+     "example": "You can withdraw cash here."
+    },
+    {
+     "word": "loan",
+     "kind": "noun",
+     "meaning": "money that you borrow",
+     "ml": "വായ്പ",
+     "example": "They took a loan to build the house."
+    },
+    {
+     "word": "signature",
+     "kind": "noun",
+     "meaning": "your name written by you",
+     "ml": "ഒപ്പ്",
+     "example": "Your signature is needed here."
+    },
+    {
+     "word": "form",
+     "kind": "noun",
+     "meaning": "a paper with spaces to fill",
+     "ml": "ഫോം",
+     "example": "Fill in this form in blue ink."
+    },
+    {
+     "word": "queue",
+     "kind": "noun",
+     "meaning": "a line of waiting people",
+     "ml": "ക്യൂ, വരി",
+     "example": "There is a long queue at the counter."
+    },
+    {
+     "word": "parcel",
+     "kind": "noun",
+     "meaning": "a thing wrapped and sent by post",
+     "ml": "പാർസൽ",
+     "example": "A parcel has come for you."
+    },
+    {
+     "word": "stamp",
+     "kind": "noun",
+     "meaning": "a small paper that shows you paid for post",
+     "ml": "സ്റ്റാമ്പ്",
+     "example": "Put a stamp on the envelope."
+    },
+    {
+     "word": "branch",
+     "kind": "noun",
+     "meaning": "one office of a bank or company",
+     "ml": "ശാഖ",
+     "example": "The nearest branch is in Thrissur."
+    },
+    {
+     "word": "cash",
+     "kind": "noun",
+     "meaning": "money in notes and coins",
+     "ml": "പണം (നോട്ടും നാണയവും)",
+     "example": "Do you pay by cash or card?"
+    },
+    {
+     "word": "instalment",
+     "kind": "noun",
+     "meaning": "one of several payments",
+     "ml": "ഗഡു",
+     "example": "I pay for the bike in monthly instalments."
+    },
+    {
+     "word": "proof",
+     "kind": "noun",
+     "meaning": "something that shows a fact is true",
+     "ml": "തെളിവ്",
+     "example": "Bring proof of address."
+    },
+    {
+     "word": "photocopy",
+     "kind": "noun",
+     "meaning": "a copy of a paper",
+     "ml": "ഫോട്ടോകോപ്പി",
+     "example": "I need two photocopies of this."
+    }
+   ]
+  },
+  {
+   "id": "v_road",
+   "title": "On the road",
+   "about": "Driving, traffic and trips",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "driving licence",
+     "kind": "phrase",
+     "meaning": "a card that lets you drive",
+     "ml": "ഡ്രൈവിംഗ് ലൈസൻസ്",
+     "example": "She got her driving licence in May."
+    },
+    {
+     "word": "helmet",
+     "kind": "noun",
+     "meaning": "a hard hat that protects the head",
+     "ml": "ഹെൽമെറ്റ്",
+     "example": "Always wear a helmet."
+    },
+    {
+     "word": "seat belt",
+     "kind": "phrase",
+     "meaning": "a strap that keeps you safe in a car",
+     "ml": "സീറ്റ് ബെൽറ്റ്",
+     "example": "Fasten your seat belt."
+    },
+    {
+     "word": "brake",
+     "kind": "noun",
+     "meaning": "the part that stops a vehicle",
+     "ml": "ബ്രേക്ക്",
+     "example": "The brakes need checking."
+    },
+    {
+     "word": "overtake",
+     "kind": "verb",
+     "meaning": "to pass another vehicle",
+     "ml": "മറികടക്കുക",
+     "example": "Don't overtake on a bend."
+    },
+    {
+     "word": "speed limit",
+     "kind": "phrase",
+     "meaning": "the fastest you may drive",
+     "ml": "വേഗപരിധി",
+     "example": "The speed limit here is 40."
+    },
+    {
+     "word": "roundabout",
+     "kind": "noun",
+     "meaning": "a circle where roads meet",
+     "ml": "റൗണ്ട് എബൗട്ട്",
+     "example": "Turn left at the roundabout."
+    },
+    {
+     "word": "shortcut",
+     "kind": "noun",
+     "meaning": "a quicker way",
+     "ml": "കുറുക്കുവഴി",
+     "example": "I know a shortcut to the station."
+    },
+    {
+     "word": "passenger",
+     "kind": "noun",
+     "meaning": "a person travelling, not driving",
+     "ml": "യാത്രക്കാരൻ",
+     "example": "The bus carries fifty passengers."
+    },
+    {
+     "word": "puncture",
+     "kind": "noun",
+     "meaning": "a hole in a tyre",
+     "ml": "പഞ്ചർ",
+     "example": "We had a puncture on the way."
+    },
+    {
+     "word": "breakdown",
+     "kind": "noun",
+     "meaning": "a time when a car stops working",
+     "ml": "വണ്ടി കേടാകൽ",
+     "example": "A breakdown made us late."
+    },
+    {
+     "word": "petrol station",
+     "kind": "phrase",
+     "meaning": "a place that sells petrol",
+     "ml": "പെട്രോൾ പമ്പ്",
+     "example": "Stop at the next petrol station."
+    },
+    {
+     "word": "fine",
+     "kind": "noun",
+     "meaning": "money you pay as a punishment",
+     "ml": "പിഴ",
+     "example": "He paid a fine of 500 rupees."
+    },
+    {
+     "word": "one-way",
+     "kind": "adjective",
+     "meaning": "for traffic in one direction only",
+     "ml": "വൺവേ",
+     "example": "This is a one-way street."
+    }
+   ]
+  },
+  {
+   "id": "v_airport",
+   "title": "Airport and hotel",
+   "about": "Words for a trip abroad",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "departure",
+     "kind": "noun",
+     "meaning": "the act of leaving",
+     "ml": "പുറപ്പെടൽ",
+     "example": "Departure is at 6.40."
+    },
+    {
+     "word": "arrival",
+     "kind": "noun",
+     "meaning": "the act of reaching a place",
+     "ml": "എത്തിച്ചേരൽ",
+     "example": "Wait at the arrivals gate."
+    },
+    {
+     "word": "boarding pass",
+     "kind": "phrase",
+     "meaning": "the paper you need to enter the plane",
+     "ml": "ബോർഡിംഗ് പാസ്",
+     "example": "Show your boarding pass here."
+    },
+    {
+     "word": "customs",
+     "kind": "noun",
+     "meaning": "the place where bags are checked for tax",
+     "ml": "കസ്റ്റംസ്",
+     "example": "We went through customs quickly."
+    },
+    {
+     "word": "passport",
+     "kind": "noun",
+     "meaning": "a book you need to travel abroad",
+     "ml": "പാസ്പോർട്ട്",
+     "example": "My passport is valid until 2031."
+    },
+    {
+     "word": "visa",
+     "kind": "noun",
+     "meaning": "permission to enter a country",
+     "ml": "വിസ",
+     "example": "She has a student visa."
+    },
+    {
+     "word": "delayed",
+     "kind": "adjective",
+     "meaning": "later than planned",
+     "ml": "വൈകിയ",
+     "example": "Our flight was delayed by two hours."
+    },
+    {
+     "word": "direct flight",
+     "kind": "phrase",
+     "meaning": "a flight with no stop",
+     "ml": "നേരിട്ടുള്ള വിമാനം",
+     "example": "There is a direct flight to Doha."
+    },
+    {
+     "word": "reservation",
+     "kind": "noun",
+     "meaning": "a room or table kept for you",
+     "ml": "ബുക്കിംഗ്",
+     "example": "I have a reservation for two nights."
+    },
+    {
+     "word": "check in",
+     "kind": "phrase",
+     "meaning": "to show you have arrived at a hotel or airport",
+     "ml": "ചെക്ക് ഇൻ ചെയ്യുക",
+     "example": "We checked in at noon."
+    },
+    {
+     "word": "check out",
+     "kind": "phrase",
+     "meaning": "to pay and leave a hotel",
+     "ml": "ഹോട്ടൽ വിടുക",
+     "example": "Guests must check out by eleven."
+    },
+    {
+     "word": "reception",
+     "kind": "noun",
+     "meaning": "the desk where a hotel welcomes you",
+     "ml": "റിസപ്ഷൻ",
+     "example": "Leave the key at reception."
+    },
+    {
+     "word": "sightseeing",
+     "kind": "noun",
+     "meaning": "visiting interesting places",
+     "ml": "കാഴ്ച കാണൽ",
+     "example": "We spent the day sightseeing."
+    },
+    {
+     "word": "souvenir",
+     "kind": "noun",
+     "meaning": "a thing you buy to remember a trip",
+     "ml": "സ്മരണിക",
+     "example": "I bought a small souvenir."
+    }
+   ]
+  },
+  {
+   "id": "v_animals",
+   "title": "Animals and farm",
+   "about": "Pets, wild animals and farming",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "goat",
+     "kind": "noun",
+     "meaning": "a farm animal that gives milk",
+     "ml": "ആട്",
+     "example": "The goat ate our plants."
+    },
+    {
+     "word": "buffalo",
+     "kind": "noun",
+     "meaning": "a large black farm animal",
+     "ml": "പോത്ത്, എരുമ",
+     "example": "Two buffaloes stood in the field."
+    },
+    {
+     "word": "hen",
+     "kind": "noun",
+     "meaning": "a female chicken",
+     "ml": "പിടക്കോഴി",
+     "example": "The hen laid an egg."
+    },
+    {
+     "word": "puppy",
+     "kind": "noun",
+     "meaning": "a young dog",
+     "ml": "നായ്ക്കുട്ടി",
+     "example": "The puppy is six weeks old."
+    },
+    {
+     "word": "wild",
+     "kind": "adjective",
+     "meaning": "living free in nature",
+     "ml": "വന്യമായ",
+     "example": "Wild elephants came to the village."
+    },
+    {
+     "word": "feather",
+     "kind": "noun",
+     "meaning": "the soft cover of a bird",
+     "ml": "തൂവൽ",
+     "example": "He found a peacock feather."
+    },
+    {
+     "word": "tail",
+     "kind": "noun",
+     "meaning": "the long part at an animal's back",
+     "ml": "വാൽ",
+     "example": "The dog moved its tail."
+    },
+    {
+     "word": "nest",
+     "kind": "noun",
+     "meaning": "a bird's home",
+     "ml": "കൂട്",
+     "example": "There is a nest in the mango tree."
+    },
+    {
+     "word": "insect",
+     "kind": "noun",
+     "meaning": "a small animal with six legs",
+     "ml": "പ്രാണി",
+     "example": "An insect bit me."
+    },
+    {
+     "word": "bite",
+     "kind": "verb",
+     "meaning": "to cut with the teeth",
+     "ml": "കടിക്കുക",
+     "example": "That dog doesn't bite."
+    },
+    {
+     "word": "seed",
+     "kind": "noun",
+     "meaning": "the small part a plant grows from",
+     "ml": "വിത്ത്",
+     "example": "Plant the seeds in June."
+    },
+    {
+     "word": "crop",
+     "kind": "noun",
+     "meaning": "a plant grown for food",
+     "ml": "വിള",
+     "example": "Rice is the main crop here."
+    },
+    {
+     "word": "field",
+     "kind": "noun",
+     "meaning": "open land for crops",
+     "ml": "വയൽ",
+     "example": "They work in the field all day."
+    },
+    {
+     "word": "cattle",
+     "kind": "noun",
+     "meaning": "cows and bulls",
+     "ml": "കന്നുകാലികൾ",
+     "example": "The cattle are near the river."
+    }
+   ]
+  },
+  {
+   "id": "v_sport",
+   "title": "Sport and free time",
+   "about": "Games, hobbies and winning",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "match",
+     "kind": "noun",
+     "meaning": "a game between two sides",
+     "ml": "മത്സരം",
+     "example": "We watched the match together."
+    },
+    {
+     "word": "score",
+     "kind": "noun",
+     "meaning": "the number of points",
+     "ml": "സ്കോർ",
+     "example": "The final score was 2–1."
+    },
+    {
+     "word": "beat",
+     "kind": "verb",
+     "meaning": "to win against someone",
+     "ml": "തോൽപ്പിക്കുക",
+     "example": "They beat us by ten runs."
+    },
+    {
+     "word": "team",
+     "kind": "noun",
+     "meaning": "a group that plays together",
+     "ml": "ടീം",
+     "example": "She is in the school team."
+    },
+    {
+     "word": "coach",
+     "kind": "noun",
+     "meaning": "a person who trains players",
+     "ml": "പരിശീലകൻ",
+     "example": "Our coach is strict."
+    },
+    {
+     "word": "referee",
+     "kind": "noun",
+     "meaning": "the person who controls a match",
+     "ml": "റഫറി",
+     "example": "The referee stopped the game."
+    },
+    {
+     "word": "practise",
+     "kind": "verb",
+     "meaning": "to do again and again to get better",
+     "ml": "പരിശീലിക്കുക",
+     "example": "I practise the guitar daily."
+    },
+    {
+     "word": "hobby",
+     "kind": "noun",
+     "meaning": "something you enjoy in free time",
+     "ml": "ഹോബി, വിനോദം",
+     "example": "Gardening is my hobby."
+    },
+    {
+     "word": "prize",
+     "kind": "noun",
+     "meaning": "what the winner gets",
+     "ml": "സമ്മാനം",
+     "example": "He won the first prize."
+    },
+    {
+     "word": "tournament",
+     "kind": "noun",
+     "meaning": "a set of matches with one winner",
+     "ml": "ടൂർണമെന്റ്",
+     "example": "Eight teams played in the tournament."
+    },
+    {
+     "word": "draw",
+     "kind": "noun",
+     "meaning": "a game with no winner",
+     "ml": "സമനില",
+     "example": "The match ended in a draw."
+    },
+    {
+     "word": "join",
+     "kind": "verb",
+     "meaning": "to become a member",
+     "ml": "ചേരുക",
+     "example": "I joined a gym last month."
+    },
+    {
+     "word": "keen on",
+     "kind": "phrase",
+     "meaning": "liking something very much",
+     "ml": "താൽപര്യമുള്ള",
+     "example": "He is keen on cricket."
+    },
+    {
+     "word": "take up",
+     "kind": "phrase",
+     "meaning": "to start a new hobby",
+     "ml": "പുതുതായി തുടങ്ങുക",
+     "example": "She took up painting last year."
+    }
+   ]
+  },
+  {
+   "id": "v_celebrate",
+   "title": "Festivals and celebrations",
+   "about": "Birthdays, weddings and Onam",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "celebrate",
+     "kind": "verb",
+     "meaning": "to do something special for a happy event",
+     "ml": "ആഘോഷിക്കുക",
+     "example": "We celebrate Onam with family."
+    },
+    {
+     "word": "guest",
+     "kind": "noun",
+     "meaning": "a person you invite",
+     "ml": "അതിഥി",
+     "example": "Fifty guests came to the party."
+    },
+    {
+     "word": "decorate",
+     "kind": "verb",
+     "meaning": "to make a place look pretty",
+     "ml": "അലങ്കരിക്കുക",
+     "example": "They decorated the hall with flowers."
+    },
+    {
+     "word": "feast",
+     "kind": "noun",
+     "meaning": "a large special meal",
+     "ml": "സദ്യ",
+     "example": "The feast had twenty dishes."
+    },
+    {
+     "word": "bride",
+     "kind": "noun",
+     "meaning": "a woman on her wedding day",
+     "ml": "വധു",
+     "example": "The bride wore a red sari."
+    },
+    {
+     "word": "groom",
+     "kind": "noun",
+     "meaning": "a man on his wedding day",
+     "ml": "വരൻ",
+     "example": "The groom arrived on time."
+    },
+    {
+     "word": "engagement",
+     "kind": "noun",
+     "meaning": "a promise to marry",
+     "ml": "വിവാഹനിശ്ചയം",
+     "example": "Their engagement is next Sunday."
+    },
+    {
+     "word": "anniversary",
+     "kind": "noun",
+     "meaning": "the same date in a later year",
+     "ml": "വാർഷികം",
+     "example": "It is our tenth anniversary."
+    },
+    {
+     "word": "fireworks",
+     "kind": "noun",
+     "meaning": "things that burn with light and noise",
+     "ml": "കരിമരുന്ന്, പടക്കം",
+     "example": "The fireworks lit up the sky."
+    },
+    {
+     "word": "procession",
+     "kind": "noun",
+     "meaning": "people walking in a line at an event",
+     "ml": "ഘോഷയാത്ര",
+     "example": "The procession passed our house."
+    },
+    {
+     "word": "custom",
+     "kind": "noun",
+     "meaning": "what people in a place usually do",
+     "ml": "ആചാരം",
+     "example": "It is a custom to give sweets."
+    },
+    {
+     "word": "blessing",
+     "kind": "noun",
+     "meaning": "good wishes or God's help",
+     "ml": "അനുഗ്രഹം",
+     "example": "We asked for her blessing."
+    },
+    {
+     "word": "wish",
+     "kind": "verb",
+     "meaning": "to say you hope someone has something good",
+     "ml": "ആശംസിക്കുക",
+     "example": "I wish you a happy birthday."
+    },
+    {
+     "word": "get together",
+     "kind": "phrase",
+     "meaning": "to meet and spend time",
+     "ml": "ഒത്തുകൂടുക",
+     "example": "The family gets together at Christmas."
+    }
+   ]
+  },
+  {
+   "id": "v_emerg",
+   "title": "Emergencies",
+   "about": "Ask for help quickly",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "emergency",
+     "kind": "noun",
+     "meaning": "a sudden dangerous event",
+     "ml": "അടിയന്തരാവസ്ഥ",
+     "example": "Call this number in an emergency."
+    },
+    {
+     "word": "ambulance",
+     "kind": "noun",
+     "meaning": "a vehicle that takes ill people to hospital",
+     "ml": "ആംബുലൻസ്",
+     "example": "Please call an ambulance!"
+    },
+    {
+     "word": "accident",
+     "kind": "noun",
+     "meaning": "a bad event that nobody planned",
+     "ml": "അപകടം",
+     "example": "There was an accident on the bridge."
+    },
+    {
+     "word": "injured",
+     "kind": "adjective",
+     "meaning": "hurt",
+     "ml": "പരുക്കേറ്റ",
+     "example": "Two people were injured."
+    },
+    {
+     "word": "bleed",
+     "kind": "verb",
+     "meaning": "to lose blood",
+     "ml": "രക്തം വരിക",
+     "example": "Your hand is bleeding."
+    },
+    {
+     "word": "faint",
+     "kind": "verb",
+     "meaning": "to become unconscious for a short time",
+     "ml": "ബോധംകെടുക",
+     "example": "She fainted in the heat."
+    },
+    {
+     "word": "bandage",
+     "kind": "noun",
+     "meaning": "cloth put on a wound",
+     "ml": "ബാൻഡേജ്",
+     "example": "The nurse put a bandage on it."
+    },
+    {
+     "word": "fire engine",
+     "kind": "phrase",
+     "meaning": "a vehicle that carries firefighters",
+     "ml": "ഫയർ എഞ്ചിൻ",
+     "example": "The fire engine came in minutes."
+    },
+    {
+     "word": "smoke",
+     "kind": "noun",
+     "meaning": "the grey cloud from a fire",
+     "ml": "പുക",
+     "example": "I can smell smoke."
+    },
+    {
+     "word": "rescue",
+     "kind": "verb",
+     "meaning": "to save from danger",
+     "ml": "രക്ഷിക്കുക",
+     "example": "They rescued a boy from the river."
+    },
+    {
+     "word": "thief",
+     "kind": "noun",
+     "meaning": "a person who steals",
+     "ml": "കള്ളൻ",
+     "example": "The police caught the thief."
+    },
+    {
+     "word": "steal",
+     "kind": "verb",
+     "meaning": "to take what is not yours",
+     "ml": "മോഷ്ടിക്കുക",
+     "example": "Someone stole my bicycle."
+    },
+    {
+     "word": "report",
+     "kind": "verb",
+     "meaning": "to tell the police or an office",
+     "ml": "റിപ്പോർട്ട് ചെയ്യുക",
+     "example": "I reported the theft at once."
+    },
+    {
+     "word": "witness",
+     "kind": "noun",
+     "meaning": "a person who saw what happened",
+     "ml": "സാക്ഷി",
+     "example": "A witness described the car."
+    }
+   ]
+  },
+  {
+   "id": "v_opp",
+   "title": "Opposites 1",
+   "about": "Learn two words at a time",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "begin",
+     "kind": "verb",
+     "meaning": "to start; the opposite of end",
+     "ml": "തുടങ്ങുക",
+     "example": "Classes begin at nine."
+    },
+    {
+     "word": "remember",
+     "kind": "verb",
+     "meaning": "to keep in your mind; the opposite of forget",
+     "ml": "ഓർക്കുക",
+     "example": "I remember his face."
+    },
+    {
+     "word": "arrive",
+     "kind": "verb",
+     "meaning": "to reach a place; the opposite of leave",
+     "ml": "എത്തുക",
+     "example": "They arrived before lunch."
+    },
+    {
+     "word": "lend",
+     "kind": "verb",
+     "meaning": "to give for a time; the opposite of borrow",
+     "ml": "കടം കൊടുക്കുക",
+     "example": "Can you lend me a pen?"
+    },
+    {
+     "word": "strong",
+     "kind": "adjective",
+     "meaning": "having power; the opposite of weak",
+     "ml": "ശക്തമായ",
+     "example": "He is strong enough to lift it."
+    },
+    {
+     "word": "weak",
+     "kind": "adjective",
+     "meaning": "without power; the opposite of strong",
+     "ml": "ദുർബലമായ",
+     "example": "I felt weak after the fever."
+    },
+    {
+     "word": "thick",
+     "kind": "adjective",
+     "meaning": "large from one side to the other; the opposite of thin",
+     "ml": "കട്ടിയുള്ള",
+     "example": "It is a thick book."
+    },
+    {
+     "word": "shallow",
+     "kind": "adjective",
+     "meaning": "not deep",
+     "ml": "ആഴം കുറഞ്ഞ",
+     "example": "The water is shallow here."
+    },
+    {
+     "word": "ancient",
+     "kind": "adjective",
+     "meaning": "very old; the opposite of modern",
+     "ml": "പുരാതനമായ",
+     "example": "We visited an ancient temple."
+    },
+    {
+     "word": "modern",
+     "kind": "adjective",
+     "meaning": "new; the opposite of ancient",
+     "ml": "ആധുനികമായ",
+     "example": "They live in a modern flat."
+    },
+    {
+     "word": "safe",
+     "kind": "adjective",
+     "meaning": "not in danger; the opposite of dangerous",
+     "ml": "സുരക്ഷിതമായ",
+     "example": "The children are safe."
+    },
+    {
+     "word": "dangerous",
+     "kind": "adjective",
+     "meaning": "able to hurt you",
+     "ml": "അപകടകരമായ",
+     "example": "This road is dangerous at night."
+    },
+    {
+     "word": "accept",
+     "kind": "verb",
+     "meaning": "to say yes; the opposite of refuse",
+     "ml": "സ്വീകരിക്കുക",
+     "example": "She accepted the job."
+    },
+    {
+     "word": "increase",
+     "kind": "verb",
+     "meaning": "to become or make more; the opposite of decrease",
+     "ml": "വർദ്ധിക്കുക",
+     "example": "Prices increased again."
+    }
+   ]
+  },
+  {
+   "id": "v_phr1",
+   "title": "Phrasal verbs: every day",
+   "about": "Two small words, one meaning",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "get up",
+     "kind": "phrase",
+     "meaning": "to leave your bed",
+     "ml": "എഴുന്നേൽക്കുക",
+     "example": "I get up at six."
+    },
+    {
+     "word": "turn on",
+     "kind": "phrase",
+     "meaning": "to start a machine",
+     "ml": "ഓൺ ചെയ്യുക",
+     "example": "Turn on the fan, please."
+    },
+    {
+     "word": "turn down",
+     "kind": "phrase",
+     "meaning": "to make less loud, or to say no",
+     "ml": "ശബ്ദം കുറയ്ക്കുക, നിരസിക്കുക",
+     "example": "She turned down the offer."
+    },
+    {
+     "word": "put off",
+     "kind": "phrase",
+     "meaning": "to do later than planned",
+     "ml": "മാറ്റിവയ്ക്കുക",
+     "example": "Don't put off your homework."
+    },
+    {
+     "word": "give up",
+     "kind": "phrase",
+     "meaning": "to stop trying or doing",
+     "ml": "ഉപേക്ഷിക്കുക",
+     "example": "He gave up smoking."
+    },
+    {
+     "word": "find out",
+     "kind": "phrase",
+     "meaning": "to learn a fact",
+     "ml": "കണ്ടെത്തുക",
+     "example": "I found out the truth."
+    },
+    {
+     "word": "grow up",
+     "kind": "phrase",
+     "meaning": "to become an adult",
+     "ml": "വളർന്നുവലുതാകുക",
+     "example": "I grew up in Kollam."
+    },
+    {
+     "word": "throw away",
+     "kind": "phrase",
+     "meaning": "to put in the bin",
+     "ml": "കളയുക",
+     "example": "Don't throw away the receipt."
+    },
+    {
+     "word": "come across",
+     "kind": "phrase",
+     "meaning": "to find by chance",
+     "ml": "യാദൃച്ഛികമായി കാണുക",
+     "example": "I came across an old photo."
+    },
+    {
+     "word": "break down",
+     "kind": "phrase",
+     "meaning": "to stop working",
+     "ml": "കേടാകുക",
+     "example": "Our car broke down."
+    },
+    {
+     "word": "set off",
+     "kind": "phrase",
+     "meaning": "to start a journey",
+     "ml": "യാത്ര തിരിക്കുക",
+     "example": "We set off at dawn."
+    },
+    {
+     "word": "drop in",
+     "kind": "phrase",
+     "meaning": "to visit without a plan",
+     "ml": "വെറുതെ കയറുക",
+     "example": "Drop in any time you like."
+    },
+    {
+     "word": "hang on",
+     "kind": "phrase",
+     "meaning": "to wait a short time",
+     "ml": "ഒരു നിമിഷം നിൽക്കുക",
+     "example": "Hang on, I'm coming."
+    },
+    {
+     "word": "let down",
+     "kind": "phrase",
+     "meaning": "to disappoint someone",
+     "ml": "നിരാശപ്പെടുത്തുക",
+     "example": "I won't let you down."
+    }
+   ]
+  },
+  {
+   "id": "v_phr2",
+   "title": "Phrasal verbs: people and problems",
+   "about": "Sound natural when you speak",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "get over",
+     "kind": "phrase",
+     "meaning": "to feel better after something bad",
+     "ml": "മറികടക്കുക, സുഖം പ്രാപിക്കുക",
+     "example": "It took weeks to get over the flu."
+    },
+    {
+     "word": "make up",
+     "kind": "phrase",
+     "meaning": "to invent, or to become friends again",
+     "ml": "ഉണ്ടാക്കിപ്പറയുക, പിണക്കം മാറ്റുക",
+     "example": "He made up the whole story."
+    },
+    {
+     "word": "fall out",
+     "kind": "phrase",
+     "meaning": "to stop being friends",
+     "ml": "പിണങ്ങുക",
+     "example": "They fell out over money."
+    },
+    {
+     "word": "put up with",
+     "kind": "phrase",
+     "meaning": "to accept something unpleasant",
+     "ml": "സഹിക്കുക",
+     "example": "I can't put up with the noise."
+    },
+    {
+     "word": "work out",
+     "kind": "phrase",
+     "meaning": "to find an answer, or to exercise",
+     "ml": "കണ്ടുപിടിക്കുക, വ്യായാമം ചെയ്യുക",
+     "example": "We worked out a solution."
+    },
+    {
+     "word": "point out",
+     "kind": "phrase",
+     "meaning": "to show or mention",
+     "ml": "ചൂണ്ടിക്കാണിക്കുക",
+     "example": "She pointed out two errors."
+    },
+    {
+     "word": "bring up",
+     "kind": "phrase",
+     "meaning": "to raise a child, or to mention",
+     "ml": "വളർത്തുക, പരാമർശിക്കുക",
+     "example": "She was brought up by her aunt."
+    },
+    {
+     "word": "look into",
+     "kind": "phrase",
+     "meaning": "to study a problem",
+     "ml": "അന്വേഷിക്കുക",
+     "example": "We will look into your complaint."
+    },
+    {
+     "word": "turn up",
+     "kind": "phrase",
+     "meaning": "to arrive",
+     "ml": "എത്തിച്ചേരുക",
+     "example": "He turned up an hour late."
+    },
+    {
+     "word": "back up",
+     "kind": "phrase",
+     "meaning": "to support someone",
+     "ml": "പിന്തുണയ്ക്കുക",
+     "example": "My colleagues backed me up."
+    },
+    {
+     "word": "sort out",
+     "kind": "phrase",
+     "meaning": "to solve or put in order",
+     "ml": "ശരിയാക്കുക",
+     "example": "I'll sort out the tickets."
+    },
+    {
+     "word": "calm down",
+     "kind": "phrase",
+     "meaning": "to become less upset",
+     "ml": "ശാന്തനാകുക",
+     "example": "Calm down and tell me slowly."
+    },
+    {
+     "word": "run into",
+     "kind": "phrase",
+     "meaning": "to meet by chance",
+     "ml": "യാദൃച്ഛികമായി കണ്ടുമുട്ടുക",
+     "example": "I ran into my teacher at the mall."
+    },
+    {
+     "word": "show off",
+     "kind": "phrase",
+     "meaning": "to try to impress people",
+     "ml": "പൊങ്ങച്ചം കാണിക്കുക",
+     "example": "He is only showing off."
+    }
+   ]
+  },
+  {
+   "id": "v_confuse",
+   "title": "Words that look or sound alike",
+   "about": "Do not mix them up",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "advice",
+     "kind": "noun",
+     "meaning": "an opinion about what to do (a noun)",
+     "ml": "ഉപദേശം",
+     "example": "She gave me good advice."
+    },
+    {
+     "word": "advise",
+     "kind": "verb",
+     "meaning": "to give advice (a verb)",
+     "ml": "ഉപദേശിക്കുക",
+     "example": "The doctor advised rest."
+    },
+    {
+     "word": "affect",
+     "kind": "verb",
+     "meaning": "to change something",
+     "ml": "ബാധിക്കുക",
+     "example": "The rain affected the crowd."
+    },
+    {
+     "word": "effect",
+     "kind": "noun",
+     "meaning": "the result of a change",
+     "ml": "ഫലം, പ്രഭാവം",
+     "example": "The medicine had no effect."
+    },
+    {
+     "word": "lose",
+     "kind": "verb",
+     "meaning": "not to have any more",
+     "ml": "നഷ്ടപ്പെടുക",
+     "example": "Don't lose your ticket."
+    },
+    {
+     "word": "principal",
+     "kind": "noun",
+     "meaning": "the head of a school",
+     "ml": "പ്രിൻസിപ്പൽ",
+     "example": "The principal spoke first."
+    },
+    {
+     "word": "principle",
+     "kind": "noun",
+     "meaning": "a basic rule or belief",
+     "ml": "തത്ത്വം",
+     "example": "Honesty is his first principle."
+    },
+    {
+     "word": "stationery",
+     "kind": "noun",
+     "meaning": "paper, pens and so on",
+     "ml": "എഴുത്തുസാമഗ്രികൾ",
+     "example": "The stationery shop is closed."
+    },
+    {
+     "word": "stationary",
+     "kind": "adjective",
+     "meaning": "not moving",
+     "ml": "നിശ്ചലമായ",
+     "example": "The bus was stationary."
+    },
+    {
+     "word": "quiet",
+     "kind": "adjective",
+     "meaning": "with little noise",
+     "ml": "നിശ്ശബ്ദമായ",
+     "example": "Please be quiet."
+    },
+    {
+     "word": "quite",
+     "kind": "adverb",
+     "meaning": "fairly, or completely",
+     "ml": "സാമാന്യം, തികച്ചും",
+     "example": "The test was quite easy."
+    },
+    {
+     "word": "desert",
+     "kind": "noun",
+     "meaning": "dry land with sand",
+     "ml": "മരുഭൂമി",
+     "example": "Camels live in the desert."
+    },
+    {
+     "word": "dessert",
+     "kind": "noun",
+     "meaning": "sweet food after a meal",
+     "ml": "മധുരം (ഭക്ഷണശേഷം)",
+     "example": "We had ice cream for dessert."
+    },
+    {
+     "word": "besides",
+     "kind": "adverb",
+     "meaning": "also; in addition",
+     "ml": "കൂടാതെ",
+     "example": "Besides, it is too late now."
+    }
+   ]
+  },
+  {
+   "id": "v_talk",
+   "title": "Useful phrases for conversation",
+   "about": "Start, continue and end a talk",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "How is it going?",
+     "kind": "phrase",
+     "meaning": "a friendly way to ask how someone is",
+     "ml": "എങ്ങനെയുണ്ട്?",
+     "example": "Hi, Rahul! How is it going?"
+    },
+    {
+     "word": "Nice to meet you",
+     "kind": "phrase",
+     "meaning": "said when you meet someone first",
+     "ml": "പരിചയപ്പെട്ടതിൽ സന്തോഷം",
+     "example": "Nice to meet you, Mr Thomas."
+    },
+    {
+     "word": "Could you repeat that?",
+     "kind": "phrase",
+     "meaning": "a polite way to ask to hear again",
+     "ml": "ഒന്നുകൂടി പറയാമോ?",
+     "example": "Sorry, could you repeat that?"
+    },
+    {
+     "word": "What do you mean?",
+     "kind": "phrase",
+     "meaning": "asks for a clearer meaning",
+     "ml": "എന്താണ് ഉദ്ദേശിച്ചത്?",
+     "example": "What do you mean by “soon”?"
+    },
+    {
+     "word": "by the way",
+     "kind": "phrase",
+     "meaning": "used to add a new topic",
+     "ml": "അതിരിക്കട്ടെ, പറയാൻ മറന്നു",
+     "example": "By the way, did you call Anu?"
+    },
+    {
+     "word": "to be honest",
+     "kind": "phrase",
+     "meaning": "used before your real opinion",
+     "ml": "സത്യം പറഞ്ഞാൽ",
+     "example": "To be honest, I didn't like it."
+    },
+    {
+     "word": "as far as I know",
+     "kind": "phrase",
+     "meaning": "based on what I know",
+     "ml": "എന്റെ അറിവിൽ",
+     "example": "As far as I know, the shop is open."
+    },
+    {
+     "word": "never mind",
+     "kind": "phrase",
+     "meaning": "it is not important",
+     "ml": "സാരമില്ല",
+     "example": "Never mind, I'll do it myself."
+    },
+    {
+     "word": "no worries",
+     "kind": "phrase",
+     "meaning": "it is all right",
+     "ml": "കുഴപ്പമില്ല",
+     "example": "No worries, take your time."
+    },
+    {
+     "word": "it depends",
+     "kind": "phrase",
+     "meaning": "the answer can change",
+     "ml": "സാഹചര്യം പോലെ",
+     "example": "It depends on the weather."
+    },
+    {
+     "word": "go ahead",
+     "kind": "phrase",
+     "meaning": "you may start",
+     "ml": "തുടങ്ങിക്കോളൂ",
+     "example": "Go ahead, I'm listening."
+    },
+    {
+     "word": "that makes sense",
+     "kind": "phrase",
+     "meaning": "I understand the reason",
+     "ml": "അത് ശരിയാണ്, മനസ്സിലായി",
+     "example": "That makes sense now."
+    },
+    {
+     "word": "I'm afraid",
+     "kind": "phrase",
+     "meaning": "a polite start for bad news",
+     "ml": "ക്ഷമിക്കണം, …",
+     "example": "I'm afraid we are closed."
+    },
+    {
+     "word": "keep in touch",
+     "kind": "phrase",
+     "meaning": "to continue to talk or write",
+     "ml": "ബന്ധം നിലനിർത്തുക",
+     "example": "Let's keep in touch."
+    }
+   ]
+  },
+  {
+   "id": "v_shape",
+   "title": "Quantity and shape",
+   "about": "Pieces, pairs and sizes",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "piece",
+     "kind": "noun",
+     "meaning": "one part of something",
+     "ml": "കഷണം",
+     "example": "I'd like a piece of cake."
+    },
+    {
+     "word": "pair",
+     "kind": "noun",
+     "meaning": "two things together",
+     "ml": "ജോഡി",
+     "example": "I bought a pair of socks."
+    },
+    {
+     "word": "dozen",
+     "kind": "noun",
+     "meaning": "twelve",
+     "ml": "ഡസൻ, പന്ത്രണ്ട്",
+     "example": "We need a dozen eggs."
+    },
+    {
+     "word": "slice",
+     "kind": "noun",
+     "meaning": "a thin flat piece",
+     "ml": "കനം കുറഞ്ഞ കഷണം",
+     "example": "She ate two slices of bread."
+    },
+    {
+     "word": "bunch",
+     "kind": "noun",
+     "meaning": "things tied or growing together",
+     "ml": "കുല, കെട്ട്",
+     "example": "He bought a bunch of bananas."
+    },
+    {
+     "word": "half",
+     "kind": "noun",
+     "meaning": "one of two equal parts",
+     "ml": "പകുതി",
+     "example": "Give me half of it."
+    },
+    {
+     "word": "quarter",
+     "kind": "noun",
+     "meaning": "one of four equal parts",
+     "ml": "കാൽഭാഗം",
+     "example": "A quarter of the class is absent."
+    },
+    {
+     "word": "enough",
+     "kind": "adjective",
+     "meaning": "as much as needed",
+     "ml": "മതിയായ",
+     "example": "We have enough chairs."
+    },
+    {
+     "word": "plenty of",
+     "kind": "phrase",
+     "meaning": "a lot of",
+     "ml": "ധാരാളം",
+     "example": "There is plenty of time."
+    },
+    {
+     "word": "several",
+     "kind": "adjective",
+     "meaning": "more than two, but not many",
+     "ml": "പല",
+     "example": "I called several times."
+    },
+    {
+     "word": "circle",
+     "kind": "noun",
+     "meaning": "a round shape",
+     "ml": "വൃത്തം",
+     "example": "Sit in a circle."
+    },
+    {
+     "word": "square",
+     "kind": "noun",
+     "meaning": "a shape with four equal sides",
+     "ml": "സമചതുരം",
+     "example": "Draw a small square."
+    },
+    {
+     "word": "straight",
+     "kind": "adjective",
+     "meaning": "not bent",
+     "ml": "നേരായ",
+     "example": "Draw a straight line."
+    },
+    {
+     "word": "edge",
+     "kind": "noun",
+     "meaning": "the place where something ends",
+     "ml": "അറ്റം, വക്ക്",
+     "example": "Don't stand near the edge."
+    }
+   ]
+  },
+  {
+   "id": "v_idiom",
+   "title": "Everyday idioms",
+   "about": "Phrases you hear in films and at work",
+   "section": "Everyday English",
+   "words": [
+    {
+     "word": "a piece of cake",
+     "kind": "phrase",
+     "meaning": "something very easy",
+     "ml": "വളരെ എളുപ്പം",
+     "example": "The test was a piece of cake."
+    },
+    {
+     "word": "break the ice",
+     "kind": "phrase",
+     "meaning": "to start a friendly talk",
+     "ml": "സംസാരത്തിന് തുടക്കമിടുക",
+     "example": "A joke helped to break the ice."
+    },
+    {
+     "word": "cost an arm and a leg",
+     "kind": "phrase",
+     "meaning": "to be very expensive",
+     "ml": "വൻവില ആകുക",
+     "example": "The phone cost an arm and a leg."
+    },
+    {
+     "word": "under the weather",
+     "kind": "phrase",
+     "meaning": "a little ill",
+     "ml": "സുഖമില്ലാതെ",
+     "example": "I feel under the weather today."
+    },
+    {
+     "word": "once in a blue moon",
+     "kind": "phrase",
+     "meaning": "very rarely",
+     "ml": "അപൂർവത്തിൽ അപൂർവമായി",
+     "example": "He visits once in a blue moon."
+    },
+    {
+     "word": "hit the nail on the head",
+     "kind": "phrase",
+     "meaning": "to say exactly the right thing",
+     "ml": "കൃത്യമായി പറയുക",
+     "example": "You hit the nail on the head."
+    },
+    {
+     "word": "let the cat out of the bag",
+     "kind": "phrase",
+     "meaning": "to tell a secret by mistake",
+     "ml": "രഹസ്യം പുറത്താക്കുക",
+     "example": "Ravi let the cat out of the bag."
+    },
+    {
+     "word": "better late than never",
+     "kind": "phrase",
+     "meaning": "it is good even if late",
+     "ml": "ഒരിക്കലും ഇല്ലാത്തതിലും നല്ലത് വൈകിയെങ്കിലും",
+     "example": "You came! Better late than never."
+    },
+    {
+     "word": "kill two birds with one stone",
+     "kind": "phrase",
+     "meaning": "to do two things with one action",
+     "ml": "ഒരു വെടിക്ക് രണ്ട് പക്ഷി",
+     "example": "I walk to work and kill two birds with one stone."
+    },
+    {
+     "word": "pull someone's leg",
+     "kind": "phrase",
+     "meaning": "to joke with someone",
+     "ml": "കളിയാക്കുക",
+     "example": "Relax, I'm only pulling your leg."
+    },
+    {
+     "word": "the last straw",
+     "kind": "phrase",
+     "meaning": "the final problem you can't accept",
+     "ml": "സഹികെടുത്തുന്ന അവസാന കാര്യം",
+     "example": "His rude email was the last straw."
+    },
+    {
+     "word": "sit on the fence",
+     "kind": "phrase",
+     "meaning": "not to choose a side",
+     "ml": "പക്ഷം പിടിക്കാതിരിക്കുക",
+     "example": "You can't sit on the fence for ever."
+    },
+    {
+     "word": "a blessing in disguise",
+     "kind": "phrase",
+     "meaning": "a bad thing that turns out well",
+     "ml": "ദോഷമെന്ന് തോന്നിയ ഗുണം",
+     "example": "Losing that job was a blessing in disguise."
+    },
+    {
+     "word": "make ends meet",
+     "kind": "phrase",
+     "meaning": "to have just enough money",
+     "ml": "കഷ്ടിച്ച് കഴിഞ്ഞുകൂടുക",
+     "example": "They work hard to make ends meet."
+    }
+   ]
+  },
+  {
    "id": "daily",
    "title": "Everyday essentials",
    "about": "Words that make daily English smoother",
@@ -11450,6 +16791,1172 @@
    ]
   },
   {
+   "id": "w_hiring",
+   "title": "Getting hired",
+   "about": "From application to joining",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "apply",
+     "kind": "verb",
+     "meaning": "to ask for a job in writing",
+     "ml": "അപേക്ഷിക്കുക",
+     "example": "I applied for three jobs."
+    },
+    {
+     "word": "cover letter",
+     "kind": "phrase",
+     "meaning": "a letter sent with a resume",
+     "ml": "കവർ ലെറ്റർ",
+     "example": "Keep your cover letter short."
+    },
+    {
+     "word": "reference check",
+     "kind": "phrase",
+     "meaning": "a call to people who know your work",
+     "ml": "റഫറൻസ് പരിശോധന",
+     "example": "They did a reference check last week."
+    },
+    {
+     "word": "offer letter",
+     "kind": "phrase",
+     "meaning": "a letter that offers you the job",
+     "ml": "ഓഫർ ലെറ്റർ",
+     "example": "I received the offer letter today."
+    },
+    {
+     "word": "salary",
+     "kind": "noun",
+     "meaning": "money paid each month for work",
+     "ml": "ശമ്പളം",
+     "example": "The salary is paid on the first."
+    },
+    {
+     "word": "allowance",
+     "kind": "noun",
+     "meaning": "extra money for a purpose",
+     "ml": "അലവൻസ്, ബത്ത",
+     "example": "There is a travel allowance."
+    },
+    {
+     "word": "benefits",
+     "kind": "noun",
+     "meaning": "extra things a job gives you",
+     "ml": "ആനുകൂല്യങ്ങൾ",
+     "example": "The benefits include health insurance."
+    },
+    {
+     "word": "permanent",
+     "kind": "adjective",
+     "meaning": "lasting, not for a short time",
+     "ml": "സ്ഥിരമായ",
+     "example": "She has a permanent job."
+    },
+    {
+     "word": "temporary",
+     "kind": "adjective",
+     "meaning": "for a short time",
+     "ml": "താൽക്കാലികമായ",
+     "example": "It is a temporary post."
+    },
+    {
+     "word": "part-time",
+     "kind": "adjective",
+     "meaning": "for some hours of the week",
+     "ml": "പാർട്ട് ടൈം",
+     "example": "I did part-time work in college."
+    },
+    {
+     "word": "fresher",
+     "kind": "noun",
+     "meaning": "a new graduate with no work experience",
+     "ml": "ഫ്രഷർ, പുതുമുഖം",
+     "example": "The company hires freshers every June."
+    },
+    {
+     "word": "internship",
+     "kind": "noun",
+     "meaning": "a short job to learn",
+     "ml": "ഇന്റേൺഷിപ്പ്",
+     "example": "My internship lasted six months."
+    },
+    {
+     "word": "negotiable",
+     "kind": "adjective",
+     "meaning": "open to discussion",
+     "ml": "ചർച്ച ചെയ്യാവുന്ന",
+     "example": "My salary expectation is negotiable."
+    },
+    {
+     "word": "joining date",
+     "kind": "phrase",
+     "meaning": "the first day in a new job",
+     "ml": "ജോലിയിൽ ചേരുന്ന തീയതി",
+     "example": "My joining date is 2 January."
+    }
+   ]
+  },
+  {
+   "id": "w_meeting",
+   "title": "Meetings and calls",
+   "about": "Speak up with confidence",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "attendee",
+     "kind": "noun",
+     "meaning": "a person at a meeting",
+     "ml": "പങ്കെടുക്കുന്നയാൾ",
+     "example": "All attendees received the notes."
+    },
+    {
+     "word": "minutes",
+     "kind": "noun",
+     "meaning": "written notes of a meeting",
+     "ml": "യോഗക്കുറിപ്പ്",
+     "example": "Who is taking the minutes?"
+    },
+    {
+     "word": "reschedule",
+     "kind": "verb",
+     "meaning": "to change to another time",
+     "ml": "സമയം മാറ്റുക",
+     "example": "Can we reschedule the call?"
+    },
+    {
+     "word": "postpone",
+     "kind": "verb",
+     "meaning": "to move to a later time",
+     "ml": "മാറ്റിവയ്ക്കുക",
+     "example": "The meeting was postponed."
+    },
+    {
+     "word": "interrupt",
+     "kind": "verb",
+     "meaning": "to stop someone who is speaking",
+     "ml": "ഇടയ്ക്കു കയറി പറയുക",
+     "example": "Sorry to interrupt you."
+    },
+    {
+     "word": "propose",
+     "kind": "verb",
+     "meaning": "to suggest a plan",
+     "ml": "നിർദ്ദേശിക്കുക",
+     "example": "I propose a weekly review."
+    },
+    {
+     "word": "follow-up",
+     "kind": "noun",
+     "meaning": "an action after a meeting",
+     "ml": "തുടർനടപടി",
+     "example": "I sent a follow-up email."
+    },
+    {
+     "word": "consensus",
+     "kind": "noun",
+     "meaning": "agreement by everyone",
+     "ml": "പൊതുസമ്മതം",
+     "example": "We reached a consensus."
+    },
+    {
+     "word": "action point",
+     "kind": "phrase",
+     "meaning": "a task decided in a meeting",
+     "ml": "ചെയ്യേണ്ട കാര്യം",
+     "example": "Each action point has an owner."
+    },
+    {
+     "word": "mute",
+     "kind": "verb",
+     "meaning": "to switch off the sound",
+     "ml": "മ്യൂട്ട് ചെയ്യുക",
+     "example": "Please mute your microphone."
+    },
+    {
+     "word": "You are breaking up",
+     "kind": "phrase",
+     "meaning": "I can't hear you clearly on the call",
+     "ml": "ശബ്ദം മുറിയുന്നു",
+     "example": "Sorry, you are breaking up."
+    },
+    {
+     "word": "brief",
+     "kind": "adjective",
+     "meaning": "short",
+     "ml": "ചുരുങ്ങിയ",
+     "example": "I'll give a brief update."
+    },
+    {
+     "word": "recap",
+     "kind": "noun",
+     "meaning": "a short repeat of the main points",
+     "ml": "ചുരുക്കം",
+     "example": "Let me give a quick recap."
+    },
+    {
+     "word": "wrap up",
+     "kind": "phrase",
+     "meaning": "to finish",
+     "ml": "അവസാനിപ്പിക്കുക",
+     "example": "Let's wrap up in five minutes."
+    }
+   ]
+  },
+  {
+   "id": "w_email",
+   "title": "Emails and writing",
+   "about": "Write clearly and politely",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "attach",
+     "kind": "verb",
+     "meaning": "to add a file to an email",
+     "ml": "അറ്റാച്ച് ചെയ്യുക",
+     "example": "I have attached my resume."
+    },
+    {
+     "word": "subject line",
+     "kind": "phrase",
+     "meaning": "the title of an email",
+     "ml": "ഇമെയിലിന്റെ വിഷയം",
+     "example": "Write a clear subject line."
+    },
+    {
+     "word": "regarding",
+     "kind": "adverb",
+     "meaning": "about",
+     "ml": "സംബന്ധിച്ച്",
+     "example": "I am writing regarding your advertisement."
+    },
+    {
+     "word": "kindly",
+     "kind": "adverb",
+     "meaning": "please, in formal writing",
+     "ml": "ദയവായി",
+     "example": "Kindly confirm your address."
+    },
+    {
+     "word": "reply",
+     "kind": "verb",
+     "meaning": "to answer a message",
+     "ml": "മറുപടി അയയ്ക്കുക",
+     "example": "She replied within an hour."
+    },
+    {
+     "word": "confirm",
+     "kind": "verb",
+     "meaning": "to say something is certain",
+     "ml": "സ്ഥിരീകരിക്കുക",
+     "example": "Please confirm the date."
+    },
+    {
+     "word": "draft",
+     "kind": "noun",
+     "meaning": "a first version",
+     "ml": "കരട്",
+     "example": "This is only a draft."
+    },
+    {
+     "word": "proofread",
+     "kind": "verb",
+     "meaning": "to check for mistakes",
+     "ml": "തെറ്റ് പരിശോധിക്കുക",
+     "example": "Always proofread your email."
+    },
+    {
+     "word": "at your earliest convenience",
+     "kind": "phrase",
+     "meaning": "as soon as you can",
+     "ml": "കഴിയുന്നതും വേഗം",
+     "example": "Please call at your earliest convenience."
+    },
+    {
+     "word": "further to",
+     "kind": "phrase",
+     "meaning": "following something earlier",
+     "ml": "മുമ്പ് പറഞ്ഞതിന്റെ തുടർച്ചയായി",
+     "example": "Further to our call, here is the plan."
+    },
+    {
+     "word": "recipient",
+     "kind": "noun",
+     "meaning": "a person who gets a message",
+     "ml": "സ്വീകർത്താവ്",
+     "example": "Check the recipient before you send."
+    },
+    {
+     "word": "enclosed",
+     "kind": "adjective",
+     "meaning": "put in the same envelope",
+     "ml": "ഉള്ളടക്കം ചെയ്ത",
+     "example": "Please find the form enclosed."
+    },
+    {
+     "word": "urgent",
+     "kind": "adjective",
+     "meaning": "needing action now",
+     "ml": "അടിയന്തരമായ",
+     "example": "This is urgent."
+    },
+    {
+     "word": "sincerely",
+     "kind": "adverb",
+     "meaning": "honestly; also used to end a letter",
+     "ml": "ആത്മാർത്ഥമായി",
+     "example": "I sincerely thank you."
+    }
+   ]
+  },
+  {
+   "id": "w_team",
+   "title": "Teamwork and leadership",
+   "about": "Talk about people at work",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "colleague",
+     "kind": "noun",
+     "meaning": "a person you work with",
+     "ml": "സഹപ്രവർത്തകൻ",
+     "example": "My colleagues are supportive."
+    },
+    {
+     "word": "mentor",
+     "kind": "noun",
+     "meaning": "an experienced person who guides you",
+     "ml": "മാർഗദർശി",
+     "example": "My mentor taught me a lot."
+    },
+    {
+     "word": "cooperate",
+     "kind": "verb",
+     "meaning": "to work together",
+     "ml": "സഹകരിക്കുക",
+     "example": "Both teams cooperated well."
+    },
+    {
+     "word": "conflict",
+     "kind": "noun",
+     "meaning": "a serious disagreement",
+     "ml": "തർക്കം, സംഘർഷം",
+     "example": "I solved a conflict between two members."
+    },
+    {
+     "word": "compromise",
+     "kind": "noun",
+     "meaning": "an agreement where both sides give a little",
+     "ml": "വിട്ടുവീഴ്ച",
+     "example": "We found a fair compromise."
+    },
+    {
+     "word": "encourage",
+     "kind": "verb",
+     "meaning": "to give hope or support",
+     "ml": "പ്രോത്സാഹിപ്പിക്കുക",
+     "example": "She encouraged me to apply."
+    },
+    {
+     "word": "inspire",
+     "kind": "verb",
+     "meaning": "to make someone want to do well",
+     "ml": "പ്രചോദിപ്പിക്കുക",
+     "example": "His story inspired the team."
+    },
+    {
+     "word": "recognise",
+     "kind": "verb",
+     "meaning": "to notice and praise good work",
+     "ml": "അംഗീകരിക്കുക",
+     "example": "The company recognised our effort."
+    },
+    {
+     "word": "trust",
+     "kind": "noun",
+     "meaning": "the belief that someone is honest",
+     "ml": "വിശ്വാസം",
+     "example": "Trust takes time to build."
+    },
+    {
+     "word": "feedback",
+     "kind": "noun",
+     "meaning": "opinions about how you did",
+     "ml": "പ്രതികരണം, അഭിപ്രായം",
+     "example": "I ask for feedback every month."
+    },
+    {
+     "word": "accountable",
+     "kind": "adjective",
+     "meaning": "responsible for the result",
+     "ml": "ഉത്തരവാദിത്തമുള്ള",
+     "example": "I am accountable for the budget."
+    },
+    {
+     "word": "morale",
+     "kind": "noun",
+     "meaning": "how positive a group feels",
+     "ml": "മനോവീര്യം",
+     "example": "Team morale is high."
+    },
+    {
+     "word": "take the lead",
+     "kind": "phrase",
+     "meaning": "to be the one who guides",
+     "ml": "നേതൃത്വം ഏറ്റെടുക്കുക",
+     "example": "I took the lead on the project."
+    },
+    {
+     "word": "lead by example",
+     "kind": "phrase",
+     "meaning": "to show others by doing it yourself",
+     "ml": "മാതൃക കാട്ടി നയിക്കുക",
+     "example": "Good managers lead by example."
+    }
+   ]
+  },
+  {
+   "id": "w_results",
+   "title": "Results and numbers",
+   "about": "Show what you achieved",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "reduce",
+     "kind": "verb",
+     "meaning": "to make less",
+     "ml": "കുറയ്ക്കുക",
+     "example": "We reduced the cost by ten per cent."
+    },
+    {
+     "word": "double",
+     "kind": "verb",
+     "meaning": "to become twice as much",
+     "ml": "ഇരട്ടിയാക്കുക",
+     "example": "Sales doubled in a year."
+    },
+    {
+     "word": "generate",
+     "kind": "verb",
+     "meaning": "to produce",
+     "ml": "ഉണ്ടാക്കുക",
+     "example": "The campaign generated 200 leads."
+    },
+    {
+     "word": "launch",
+     "kind": "verb",
+     "meaning": "to start something new",
+     "ml": "പുറത്തിറക്കുക",
+     "example": "We launched the app in June."
+    },
+    {
+     "word": "measure",
+     "kind": "verb",
+     "meaning": "to find the size or amount",
+     "ml": "അളക്കുക",
+     "example": "How do you measure success?"
+    },
+    {
+     "word": "boost",
+     "kind": "verb",
+     "meaning": "to make better or higher",
+     "ml": "ഉയർത്തുക",
+     "example": "The training boosted our confidence."
+    },
+    {
+     "word": "simplify",
+     "kind": "verb",
+     "meaning": "to make easier",
+     "ml": "ലളിതമാക്കുക",
+     "example": "I simplified the form."
+    },
+    {
+     "word": "save time",
+     "kind": "phrase",
+     "meaning": "to use less time",
+     "ml": "സമയം ലാഭിക്കുക",
+     "example": "The tool saves time every day."
+    },
+    {
+     "word": "on average",
+     "kind": "phrase",
+     "meaning": "usually, if you count all",
+     "ml": "ശരാശരി",
+     "example": "I handle forty calls a day on average."
+    },
+    {
+     "word": "ahead of schedule",
+     "kind": "phrase",
+     "meaning": "earlier than planned",
+     "ml": "നിശ്ചയിച്ചതിലും നേരത്തേ",
+     "example": "We finished ahead of schedule."
+    },
+    {
+     "word": "within budget",
+     "kind": "phrase",
+     "meaning": "not costing more than planned",
+     "ml": "ബജറ്റിനുള്ളിൽ",
+     "example": "The project stayed within budget."
+    },
+    {
+     "word": "meet a target",
+     "kind": "phrase",
+     "meaning": "to reach a goal",
+     "ml": "ലക്ഷ്യം കൈവരിക്കുക",
+     "example": "I met my target every month."
+    },
+    {
+     "word": "award",
+     "kind": "noun",
+     "meaning": "a prize for good work",
+     "ml": "പുരസ്കാരം",
+     "example": "She won the best employee award."
+    },
+    {
+     "word": "breakthrough",
+     "kind": "noun",
+     "meaning": "an important discovery or success",
+     "ml": "വഴിത്തിരിവ്",
+     "example": "The new design was a breakthrough."
+    }
+   ]
+  },
+  {
+   "id": "w_problem",
+   "title": "Solving problems",
+   "about": "Explain what went wrong and what you did",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "issue",
+     "kind": "noun",
+     "meaning": "a problem",
+     "ml": "പ്രശ്നം",
+     "example": "We fixed the issue in an hour."
+    },
+    {
+     "word": "cause",
+     "kind": "noun",
+     "meaning": "the reason something happens",
+     "ml": "കാരണം",
+     "example": "I looked for the cause first."
+    },
+    {
+     "word": "identify",
+     "kind": "verb",
+     "meaning": "to find and name",
+     "ml": "തിരിച്ചറിയുക",
+     "example": "I identified three risks."
+    },
+    {
+     "word": "investigate",
+     "kind": "verb",
+     "meaning": "to look for the facts",
+     "ml": "അന്വേഷിക്കുക",
+     "example": "They are investigating the error."
+    },
+    {
+     "word": "alternative",
+     "kind": "noun",
+     "meaning": "another choice",
+     "ml": "മറ്റൊരു വഴി",
+     "example": "Is there an alternative?"
+    },
+    {
+     "word": "solution",
+     "kind": "noun",
+     "meaning": "an answer to a problem",
+     "ml": "പരിഹാരം",
+     "example": "We found a cheap solution."
+    },
+    {
+     "word": "obstacle",
+     "kind": "noun",
+     "meaning": "something that stops you",
+     "ml": "തടസ്സം",
+     "example": "Language was the main obstacle."
+    },
+    {
+     "word": "overcome",
+     "kind": "verb",
+     "meaning": "to deal with a problem successfully",
+     "ml": "മറികടക്കുക",
+     "example": "I overcame my fear of speaking."
+    },
+    {
+     "word": "prevent",
+     "kind": "verb",
+     "meaning": "to stop something before it happens",
+     "ml": "തടയുക",
+     "example": "Checks prevent mistakes."
+    },
+    {
+     "word": "workaround",
+     "kind": "noun",
+     "meaning": "a way to avoid a problem for now",
+     "ml": "താൽക്കാലിക പരിഹാരം",
+     "example": "We used a workaround until Monday."
+    },
+    {
+     "word": "root cause",
+     "kind": "phrase",
+     "meaning": "the main reason behind a problem",
+     "ml": "മൂലകാരണം",
+     "example": "The root cause was a wrong setting."
+    },
+    {
+     "word": "under pressure",
+     "kind": "phrase",
+     "meaning": "with a lot of stress",
+     "ml": "സമ്മർദ്ദത്തിൽ",
+     "example": "I stay calm under pressure."
+    },
+    {
+     "word": "trade-off",
+     "kind": "noun",
+     "meaning": "giving up one thing to get another",
+     "ml": "ഒന്നിനുവേണ്ടി മറ്റൊന്ന് വിട്ടുകൊടുക്കൽ",
+     "example": "There is a trade-off between speed and quality."
+    },
+    {
+     "word": "lesson learned",
+     "kind": "phrase",
+     "meaning": "something you know after an experience",
+     "ml": "പഠിച്ച പാഠം",
+     "example": "The lesson learned was to test early."
+    }
+   ]
+  },
+  {
+   "id": "w_hospital",
+   "title": "Nursing and hospital",
+   "about": "For health workers",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "patient care",
+     "kind": "phrase",
+     "meaning": "looking after ill people",
+     "ml": "രോഗീപരിചരണം",
+     "example": "Patient care comes first."
+    },
+    {
+     "word": "ward",
+     "kind": "noun",
+     "meaning": "a room with beds in a hospital",
+     "ml": "വാർഡ്",
+     "example": "I worked in the children's ward."
+    },
+    {
+     "word": "shift",
+     "kind": "noun",
+     "meaning": "a period of work",
+     "ml": "ഷിഫ്റ്റ്",
+     "example": "I can work night shifts."
+    },
+    {
+     "word": "dose",
+     "kind": "noun",
+     "meaning": "the amount of medicine taken at one time",
+     "ml": "ഡോസ്",
+     "example": "Check the dose twice."
+    },
+    {
+     "word": "injection",
+     "kind": "noun",
+     "meaning": "medicine given with a needle",
+     "ml": "കുത്തിവയ്പ്",
+     "example": "He needs an injection."
+    },
+    {
+     "word": "blood pressure",
+     "kind": "phrase",
+     "meaning": "the force of blood in the body",
+     "ml": "രക്തസമ്മർദ്ദം",
+     "example": "Her blood pressure is normal."
+    },
+    {
+     "word": "pulse",
+     "kind": "noun",
+     "meaning": "the beat of the heart you can feel",
+     "ml": "നാഡിമിടിപ്പ്",
+     "example": "I checked his pulse."
+    },
+    {
+     "word": "wound",
+     "kind": "noun",
+     "meaning": "a cut or hole in the skin",
+     "ml": "മുറിവ്",
+     "example": "Keep the wound clean and dry."
+    },
+    {
+     "word": "infection",
+     "kind": "noun",
+     "meaning": "an illness caused by germs",
+     "ml": "അണുബാധ",
+     "example": "Wash your hands to prevent infection."
+    },
+    {
+     "word": "diagnosis",
+     "kind": "noun",
+     "meaning": "the name of the illness found by a doctor",
+     "ml": "രോഗനിർണയം",
+     "example": "The diagnosis was asthma."
+    },
+    {
+     "word": "surgery",
+     "kind": "noun",
+     "meaning": "a medical operation",
+     "ml": "ശസ്ത്രക്രിയ",
+     "example": "The surgery took three hours."
+    },
+    {
+     "word": "discharge",
+     "kind": "verb",
+     "meaning": "to let a patient go home",
+     "ml": "ഡിസ്ചാർജ് ചെയ്യുക",
+     "example": "She was discharged on Friday."
+    },
+    {
+     "word": "vital signs",
+     "kind": "phrase",
+     "meaning": "pulse, temperature, breathing and blood pressure",
+     "ml": "ശരീരത്തിന്റെ അടിസ്ഥാന സൂചകങ്ങൾ",
+     "example": "I recorded the vital signs every hour."
+    },
+    {
+     "word": "hygiene",
+     "kind": "noun",
+     "meaning": "keeping clean to stay healthy",
+     "ml": "ശുചിത്വം",
+     "example": "Hand hygiene saves lives."
+    }
+   ]
+  },
+  {
+   "id": "w_school",
+   "title": "Teaching words",
+   "about": "For teachers and trainers",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "lesson plan",
+     "kind": "phrase",
+     "meaning": "a teacher's plan for a class",
+     "ml": "പാഠാസൂത്രണം",
+     "example": "I write a lesson plan every day."
+    },
+    {
+     "word": "syllabus",
+     "kind": "noun",
+     "meaning": "the topics of a course",
+     "ml": "പാഠ്യപദ്ധതി",
+     "example": "We finished the syllabus in February."
+    },
+    {
+     "word": "assessment",
+     "kind": "noun",
+     "meaning": "a test or judgement of learning",
+     "ml": "മൂല്യനിർണയം",
+     "example": "The assessment has two parts."
+    },
+    {
+     "word": "classroom management",
+     "kind": "phrase",
+     "meaning": "keeping a class in order",
+     "ml": "ക്ലാസ് നിയന്ത്രണം",
+     "example": "Good classroom management needs clear rules."
+    },
+    {
+     "word": "engage",
+     "kind": "verb",
+     "meaning": "to keep someone interested",
+     "ml": "താൽപര്യം പിടിച്ചുനിർത്തുക",
+     "example": "Games engage young learners."
+    },
+    {
+     "word": "discipline",
+     "kind": "noun",
+     "meaning": "control of behaviour",
+     "ml": "അച്ചടക്കം",
+     "example": "Discipline should be fair."
+    },
+    {
+     "word": "participate",
+     "kind": "verb",
+     "meaning": "to take part",
+     "ml": "പങ്കെടുക്കുക",
+     "example": "Every child participated."
+    },
+    {
+     "word": "progress",
+     "kind": "noun",
+     "meaning": "movement towards a goal",
+     "ml": "പുരോഗതി",
+     "example": "Parents want to see progress."
+    },
+    {
+     "word": "struggle",
+     "kind": "verb",
+     "meaning": "to find something very hard",
+     "ml": "ബുദ്ധിമുട്ടുക",
+     "example": "Some students struggle with maths."
+    },
+    {
+     "word": "inclusive",
+     "kind": "adjective",
+     "meaning": "open to everyone",
+     "ml": "എല്ലാവരെയും ഉൾക്കൊള്ളുന്ന",
+     "example": "We run an inclusive classroom."
+    },
+    {
+     "word": "teaching aid",
+     "kind": "phrase",
+     "meaning": "a thing that helps you teach",
+     "ml": "പഠനോപകരണം",
+     "example": "A map is a useful teaching aid."
+    },
+    {
+     "word": "curiosity",
+     "kind": "noun",
+     "meaning": "the wish to learn",
+     "ml": "ജിജ്ഞാസ",
+     "example": "Good questions build curiosity."
+    },
+    {
+     "word": "homework",
+     "kind": "noun",
+     "meaning": "school work done at home",
+     "ml": "ഗൃഹപാഠം",
+     "example": "I give homework twice a week."
+    },
+    {
+     "word": "parent-teacher meeting",
+     "kind": "phrase",
+     "meaning": "a talk between school and family",
+     "ml": "രക്ഷാകർതൃ യോഗം",
+     "example": "The parent-teacher meeting is on Saturday."
+    }
+   ]
+  },
+  {
+   "id": "w_sales",
+   "title": "Sales and marketing",
+   "about": "Win and keep customers",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "customer base",
+     "kind": "phrase",
+     "meaning": "all the customers of a business",
+     "ml": "ഉപഭോക്താക്കളുടെ കൂട്ടം",
+     "example": "We have a loyal customer base."
+    },
+    {
+     "word": "lead",
+     "kind": "noun",
+     "meaning": "a person who may buy",
+     "ml": "സാധ്യതയുള്ള ഉപഭോക്താവ്",
+     "example": "I followed up every lead."
+    },
+    {
+     "word": "pitch",
+     "kind": "noun",
+     "meaning": "a talk to sell something",
+     "ml": "വിൽപന അവതരണം",
+     "example": "My pitch lasted two minutes."
+    },
+    {
+     "word": "persuade",
+     "kind": "verb",
+     "meaning": "to make someone agree",
+     "ml": "പറഞ്ഞ് സമ്മതിപ്പിക്കുക",
+     "example": "I persuaded them to try it."
+    },
+    {
+     "word": "brand",
+     "kind": "noun",
+     "meaning": "the name and image of a product",
+     "ml": "ബ്രാൻഡ്",
+     "example": "It is a trusted brand."
+    },
+    {
+     "word": "campaign",
+     "kind": "noun",
+     "meaning": "planned activities to sell or tell",
+     "ml": "പ്രചാരണം",
+     "example": "The campaign ran for a month."
+    },
+    {
+     "word": "competitor",
+     "kind": "noun",
+     "meaning": "a business selling the same thing",
+     "ml": "എതിരാളി",
+     "example": "Our main competitor cut prices."
+    },
+    {
+     "word": "demand",
+     "kind": "noun",
+     "meaning": "how much people want something",
+     "ml": "ആവശ്യകത",
+     "example": "Demand rises before Onam."
+    },
+    {
+     "word": "profit",
+     "kind": "noun",
+     "meaning": "money left after costs",
+     "ml": "ലാഭം",
+     "example": "We made a small profit."
+    },
+    {
+     "word": "loss",
+     "kind": "noun",
+     "meaning": "money lost by a business",
+     "ml": "നഷ്ടം",
+     "example": "The shop closed after a big loss."
+    },
+    {
+     "word": "commission",
+     "kind": "noun",
+     "meaning": "money you earn for each sale",
+     "ml": "കമ്മീഷൻ",
+     "example": "I earn a commission on each sale."
+    },
+    {
+     "word": "objection",
+     "kind": "noun",
+     "meaning": "a reason not to buy or agree",
+     "ml": "എതിർപ്പ്",
+     "example": "Listen to the objection first."
+    },
+    {
+     "word": "close a deal",
+     "kind": "phrase",
+     "meaning": "to finish a sale",
+     "ml": "കച്ചവടം ഉറപ്പിക്കുക",
+     "example": "She closed a deal worth two lakhs."
+    },
+    {
+     "word": "word of mouth",
+     "kind": "phrase",
+     "meaning": "people telling other people",
+     "ml": "പറഞ്ഞുകേട്ടുള്ള പ്രചാരം",
+     "example": "Most customers come by word of mouth."
+    }
+   ]
+  },
+  {
+   "id": "w_gulf",
+   "title": "Working abroad",
+   "about": "For jobs in the Gulf and beyond",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "employer",
+     "kind": "noun",
+     "meaning": "a person or company you work for",
+     "ml": "തൊഴിലുടമ",
+     "example": "My employer paid for the flight."
+    },
+    {
+     "word": "employee",
+     "kind": "noun",
+     "meaning": "a person who works for a company",
+     "ml": "ജീവനക്കാരൻ",
+     "example": "The firm has ninety employees."
+    },
+    {
+     "word": "contract",
+     "kind": "noun",
+     "meaning": "a written agreement",
+     "ml": "കരാർ",
+     "example": "Read the contract before you sign."
+    },
+    {
+     "word": "work permit",
+     "kind": "phrase",
+     "meaning": "permission to work in a country",
+     "ml": "തൊഴിൽ അനുമതി",
+     "example": "My work permit is valid for two years."
+    },
+    {
+     "word": "accommodation",
+     "kind": "noun",
+     "meaning": "a place to live",
+     "ml": "താമസസൗകര്യം",
+     "example": "The company provides accommodation."
+    },
+    {
+     "word": "overtime",
+     "kind": "noun",
+     "meaning": "extra hours of work",
+     "ml": "ഓവർടൈം",
+     "example": "They pay overtime at a higher rate."
+    },
+    {
+     "word": "site",
+     "kind": "noun",
+     "meaning": "the place where something is built",
+     "ml": "സൈറ്റ്, നിർമ്മാണസ്ഥലം",
+     "example": "Wear a helmet on the site."
+    },
+    {
+     "word": "supervisor",
+     "kind": "noun",
+     "meaning": "a person who checks others' work",
+     "ml": "സൂപ്പർവൈസർ",
+     "example": "I report to the site supervisor."
+    },
+    {
+     "word": "safety rules",
+     "kind": "phrase",
+     "meaning": "what you must do to stay safe",
+     "ml": "സുരക്ഷാ നിയമങ്ങൾ",
+     "example": "Everyone must follow the safety rules."
+    },
+    {
+     "word": "tools",
+     "kind": "noun",
+     "meaning": "things you use to do a job",
+     "ml": "പണിയായുധങ്ങൾ",
+     "example": "Clean your tools after use."
+    },
+    {
+     "word": "warehouse",
+     "kind": "noun",
+     "meaning": "a large building to keep goods",
+     "ml": "ഗോഡൗൺ",
+     "example": "I worked in a warehouse in Sharjah."
+    },
+    {
+     "word": "skilled",
+     "kind": "adjective",
+     "meaning": "having training for a job",
+     "ml": "വൈദഗ്ധ്യമുള്ള",
+     "example": "They need skilled welders."
+    },
+    {
+     "word": "currency",
+     "kind": "noun",
+     "meaning": "the money of a country",
+     "ml": "കറൻസി, നാണയം",
+     "example": "The local currency is the dirham."
+    },
+    {
+     "word": "multicultural",
+     "kind": "adjective",
+     "meaning": "with people from many cultures",
+     "ml": "പല സംസ്കാരങ്ങളുള്ള",
+     "example": "I enjoy a multicultural workplace."
+    }
+   ]
+  },
+  {
+   "id": "w_phrase",
+   "title": "Interview phrases that work",
+   "about": "Whole sentences you can use",
+   "section": "Work and interviews",
+   "words": [
+    {
+     "word": "I am responsible for",
+     "kind": "phrase",
+     "meaning": "says what your job is",
+     "ml": "എന്റെ ചുമതല … ആണ്",
+     "example": "I am responsible for daily reports."
+    },
+    {
+     "word": "I have experience in",
+     "kind": "phrase",
+     "meaning": "says what you have done before",
+     "ml": "എനിക്ക് … പരിചയമുണ്ട്",
+     "example": "I have experience in customer service."
+    },
+    {
+     "word": "I am a quick learner",
+     "kind": "phrase",
+     "meaning": "says you learn fast",
+     "ml": "ഞാൻ വേഗം പഠിക്കും",
+     "example": "I am a quick learner and I ask questions."
+    },
+    {
+     "word": "One of my strengths is",
+     "kind": "phrase",
+     "meaning": "starts an answer about strengths",
+     "ml": "എന്റെ ഒരു മികവ് … ആണ്",
+     "example": "One of my strengths is planning."
+    },
+    {
+     "word": "I am working on",
+     "kind": "phrase",
+     "meaning": "says you are improving something",
+     "ml": "ഞാൻ … മെച്ചപ്പെടുത്തുകയാണ്",
+     "example": "I am working on my public speaking."
+    },
+    {
+     "word": "For example",
+     "kind": "phrase",
+     "meaning": "starts a real case",
+     "ml": "ഉദാഹരണത്തിന്",
+     "example": "For example, I trained two new members."
+    },
+    {
+     "word": "As a result",
+     "kind": "phrase",
+     "meaning": "starts the outcome",
+     "ml": "അതിന്റെ ഫലമായി",
+     "example": "As a result, complaints fell."
+    },
+    {
+     "word": "In my previous role",
+     "kind": "phrase",
+     "meaning": "talks about your last job",
+     "ml": "കഴിഞ്ഞ ജോലിയിൽ",
+     "example": "In my previous role, I managed stock."
+    },
+    {
+     "word": "Let me think for a moment",
+     "kind": "phrase",
+     "meaning": "gives you time",
+     "ml": "ഒന്ന് ആലോചിക്കട്ടെ",
+     "example": "That is a good question. Let me think for a moment."
+    },
+    {
+     "word": "Could you please clarify?",
+     "kind": "phrase",
+     "meaning": "asks the interviewer to explain",
+     "ml": "ഒന്ന് വ്യക്തമാക്കാമോ?",
+     "example": "Could you please clarify the question?"
+    },
+    {
+     "word": "I would be happy to",
+     "kind": "phrase",
+     "meaning": "says yes warmly",
+     "ml": "സന്തോഷത്തോടെ ചെയ്യാം",
+     "example": "I would be happy to relocate."
+    },
+    {
+     "word": "I am looking for",
+     "kind": "phrase",
+     "meaning": "says what you want next",
+     "ml": "ഞാൻ അന്വേഷിക്കുന്നത്",
+     "example": "I am looking for a role with more responsibility."
+    },
+    {
+     "word": "What does a typical day look like?",
+     "kind": "phrase",
+     "meaning": "a good question to ask at the end",
+     "ml": "ഒരു സാധാരണ ദിവസം എങ്ങനെയാണ്?",
+     "example": "May I ask, what does a typical day look like?"
+    },
+    {
+     "word": "Thank you for your time",
+     "kind": "phrase",
+     "meaning": "a polite ending",
+     "ml": "സമയം തന്നതിന് നന്ദി",
+     "example": "Thank you for your time today."
+    }
+   ]
+  },
+  {
    "id": "i_trends",
    "title": "Describing charts",
    "about": "For Academic Writing Task 1",
@@ -11998,6 +18505,960 @@
      "meaning": "mostly",
      "ml": "വലിയൊരളവോളം",
      "example": "I agree to a large extent."
+    }
+   ]
+  },
+  {
+   "id": "i_opinion",
+   "title": "Giving opinions",
+   "about": "For essays and Speaking Part 3",
+   "section": "IELTS and study",
+   "words": [
+    {
+     "word": "in my view",
+     "kind": "phrase",
+     "meaning": "I think",
+     "ml": "എന്റെ അഭിപ്രായത്തിൽ",
+     "example": "In my view, exams should change."
+    },
+    {
+     "word": "I am convinced that",
+     "kind": "phrase",
+     "meaning": "I am sure",
+     "ml": "എനിക്ക് ഉറപ്പുണ്ട്",
+     "example": "I am convinced that reading helps."
+    },
+    {
+     "word": "it is often said that",
+     "kind": "phrase",
+     "meaning": "many people say",
+     "ml": "പലരും പറയാറുണ്ട്",
+     "example": "It is often said that money brings comfort."
+    },
+    {
+     "word": "on the one hand",
+     "kind": "phrase",
+     "meaning": "introduces the first side",
+     "ml": "ഒരു വശത്ത്",
+     "example": "On the one hand, cars are useful."
+    },
+    {
+     "word": "on the other hand",
+     "kind": "phrase",
+     "meaning": "introduces the other side",
+     "ml": "മറുവശത്ത്",
+     "example": "On the other hand, they pollute the air."
+    },
+    {
+     "word": "broadly speaking",
+     "kind": "phrase",
+     "meaning": "in general",
+     "ml": "പൊതുവേ പറഞ്ഞാൽ",
+     "example": "Broadly speaking, cities are growing."
+    },
+    {
+     "word": "there is no doubt that",
+     "kind": "phrase",
+     "meaning": "it is certain",
+     "ml": "സംശയമില്ല",
+     "example": "There is no doubt that health matters."
+    },
+    {
+     "word": "to some extent",
+     "kind": "phrase",
+     "meaning": "partly",
+     "ml": "ഒരു പരിധി വരെ",
+     "example": "I agree to some extent."
+    },
+    {
+     "word": "a key factor",
+     "kind": "phrase",
+     "meaning": "an important cause",
+     "ml": "ഒരു പ്രധാന ഘടകം",
+     "example": "Cost is a key factor."
+    },
+    {
+     "word": "justify",
+     "kind": "verb",
+     "meaning": "to give good reasons for",
+     "ml": "ന്യായീകരിക്കുക",
+     "example": "It is hard to justify the price."
+    },
+    {
+     "word": "oppose",
+     "kind": "verb",
+     "meaning": "to be against",
+     "ml": "എതിർക്കുക",
+     "example": "Many residents oppose the plan."
+    },
+    {
+     "word": "in favour of",
+     "kind": "phrase",
+     "meaning": "supporting",
+     "ml": "അനുകൂലിച്ച്",
+     "example": "I am in favour of free transport."
+    },
+    {
+     "word": "debatable",
+     "kind": "adjective",
+     "meaning": "not certain; open to argument",
+     "ml": "തർക്കവിഷയമായ",
+     "example": "Whether it works is debatable."
+    },
+    {
+     "word": "in conclusion",
+     "kind": "phrase",
+     "meaning": "to finish",
+     "ml": "ഉപസംഹാരമായി",
+     "example": "In conclusion, both sides have a point."
+    }
+   ]
+  },
+  {
+   "id": "i_tech",
+   "title": "Technology and science",
+   "about": "Common essay topic",
+   "section": "IELTS and study",
+   "words": [
+    {
+     "word": "device",
+     "kind": "noun",
+     "meaning": "a machine made for a purpose",
+     "ml": "ഉപകരണം",
+     "example": "Most people own a mobile device."
+    },
+    {
+     "word": "innovation",
+     "kind": "noun",
+     "meaning": "a new idea or method",
+     "ml": "പുതുമ, നവീകരണം",
+     "example": "Innovation creates jobs."
+    },
+    {
+     "word": "artificial intelligence",
+     "kind": "phrase",
+     "meaning": "computer systems that can learn or decide",
+     "ml": "നിർമ്മിതബുദ്ധി",
+     "example": "Artificial intelligence is changing work."
+    },
+    {
+     "word": "research",
+     "kind": "noun",
+     "meaning": "careful study to find facts",
+     "ml": "ഗവേഷണം",
+     "example": "The research took five years."
+    },
+    {
+     "word": "experiment",
+     "kind": "noun",
+     "meaning": "a scientific test",
+     "ml": "പരീക്ഷണം",
+     "example": "The experiment failed twice."
+    },
+    {
+     "word": "discover",
+     "kind": "verb",
+     "meaning": "to find for the first time",
+     "ml": "കണ്ടെത്തുക",
+     "example": "They discovered a new planet."
+    },
+    {
+     "word": "invention",
+     "kind": "noun",
+     "meaning": "a thing made for the first time",
+     "ml": "കണ്ടുപിടുത്തം",
+     "example": "The wheel was a great invention."
+    },
+    {
+     "word": "obsolete",
+     "kind": "adjective",
+     "meaning": "no longer used",
+     "ml": "കാലഹരണപ്പെട്ട",
+     "example": "Typewriters are almost obsolete."
+    },
+    {
+     "word": "cutting-edge",
+     "kind": "adjective",
+     "meaning": "the newest and best",
+     "ml": "അത്യാധുനികമായ",
+     "example": "The lab uses cutting-edge equipment."
+    },
+    {
+     "word": "access",
+     "kind": "noun",
+     "meaning": "the chance to use something",
+     "ml": "പ്രവേശനം, ലഭ്യത",
+     "example": "Villages need better internet access."
+    },
+    {
+     "word": "digital divide",
+     "kind": "phrase",
+     "meaning": "the gap between people with and without technology",
+     "ml": "ഡിജിറ്റൽ അന്തരം",
+     "example": "Cheap phones reduce the digital divide."
+    },
+    {
+     "word": "rely on",
+     "kind": "phrase",
+     "meaning": "to need and trust",
+     "ml": "ആശ്രയിക്കുക",
+     "example": "We rely on computers."
+    },
+    {
+     "word": "online security",
+     "kind": "phrase",
+     "meaning": "safety on the internet",
+     "ml": "ഓൺലൈൻ സുരക്ഷ",
+     "example": "Strong passwords improve online security."
+    },
+    {
+     "word": "drawbacks",
+     "kind": "noun",
+     "meaning": "bad sides",
+     "ml": "ദോഷവശങ്ങൾ",
+     "example": "Every tool has its drawbacks."
+    }
+   ]
+  },
+  {
+   "id": "i_city",
+   "title": "Cities and transport",
+   "about": "Common essay topic",
+   "section": "IELTS and study",
+   "words": [
+    {
+     "word": "congestion",
+     "kind": "noun",
+     "meaning": "too much traffic",
+     "ml": "ഗതാഗതക്കുരുക്ക്",
+     "example": "Congestion costs hours each week."
+    },
+    {
+     "word": "commute",
+     "kind": "verb",
+     "meaning": "to travel to work every day",
+     "ml": "ദിവസവും ജോലിക്ക് യാത്ര ചെയ്യുക",
+     "example": "She commutes from Aluva."
+    },
+    {
+     "word": "pedestrian",
+     "kind": "noun",
+     "meaning": "a person who walks",
+     "ml": "കാൽനടക്കാരൻ",
+     "example": "The road is unsafe for pedestrians."
+    },
+    {
+     "word": "suburb",
+     "kind": "noun",
+     "meaning": "an area outside the centre of a city",
+     "ml": "നഗരപ്രാന്തം",
+     "example": "They live in a quiet suburb."
+    },
+    {
+     "word": "housing",
+     "kind": "noun",
+     "meaning": "homes for people",
+     "ml": "ഭവനം, പാർപ്പിടം",
+     "example": "Housing is expensive in cities."
+    },
+    {
+     "word": "overcrowded",
+     "kind": "adjective",
+     "meaning": "with too many people",
+     "ml": "ആളുകൾ തിങ്ങിനിറഞ്ഞ",
+     "example": "The trains are overcrowded."
+    },
+    {
+     "word": "construction",
+     "kind": "noun",
+     "meaning": "the building of something",
+     "ml": "നിർമ്മാണം",
+     "example": "Construction began in March."
+    },
+    {
+     "word": "slum",
+     "kind": "noun",
+     "meaning": "a very poor city area",
+     "ml": "ചേരി",
+     "example": "The slum has no clean water."
+    },
+    {
+     "word": "cost of living",
+     "kind": "phrase",
+     "meaning": "the money you need for normal life",
+     "ml": "ജീവിതച്ചെലവ്",
+     "example": "The cost of living is rising."
+    },
+    {
+     "word": "green space",
+     "kind": "phrase",
+     "meaning": "parks and areas with trees",
+     "ml": "പച്ചപ്പുള്ള സ്ഥലം",
+     "example": "Every city needs green space."
+    },
+    {
+     "word": "affordable",
+     "kind": "adjective",
+     "meaning": "not too expensive",
+     "ml": "താങ്ങാവുന്ന വിലയുള്ള",
+     "example": "We need affordable homes."
+    },
+    {
+     "word": "urban planning",
+     "kind": "phrase",
+     "meaning": "deciding how a city should grow",
+     "ml": "നഗരാസൂത്രണം",
+     "example": "Good urban planning reduces traffic."
+    },
+    {
+     "word": "vehicle",
+     "kind": "noun",
+     "meaning": "a car, bus or truck",
+     "ml": "വാഹനം",
+     "example": "Heavy vehicles use the bypass."
+    },
+    {
+     "word": "network",
+     "kind": "noun",
+     "meaning": "a system of connected things",
+     "ml": "ശൃംഖല",
+     "example": "The metro network is growing."
+    }
+   ]
+  },
+  {
+   "id": "i_crime",
+   "title": "Crime and law",
+   "about": "Common essay topic",
+   "section": "IELTS and study",
+   "words": [
+    {
+     "word": "commit a crime",
+     "kind": "phrase",
+     "meaning": "to do something against the law",
+     "ml": "കുറ്റം ചെയ്യുക",
+     "example": "Few young people commit a crime."
+    },
+    {
+     "word": "offender",
+     "kind": "noun",
+     "meaning": "a person who breaks the law",
+     "ml": "കുറ്റവാളി",
+     "example": "Young offenders need support."
+    },
+    {
+     "word": "victim",
+     "kind": "noun",
+     "meaning": "a person who is harmed",
+     "ml": "ഇര",
+     "example": "The victim called the police."
+    },
+    {
+     "word": "punishment",
+     "kind": "noun",
+     "meaning": "what happens to someone who does wrong",
+     "ml": "ശിക്ഷ",
+     "example": "The punishment should be fair."
+    },
+    {
+     "word": "prison",
+     "kind": "noun",
+     "meaning": "a place where criminals are kept",
+     "ml": "ജയിൽ",
+     "example": "He spent two years in prison."
+    },
+    {
+     "word": "theft",
+     "kind": "noun",
+     "meaning": "the crime of stealing",
+     "ml": "മോഷണം",
+     "example": "Car theft has fallen."
+    },
+    {
+     "word": "fraud",
+     "kind": "noun",
+     "meaning": "cheating people to get money",
+     "ml": "തട്ടിപ്പ്",
+     "example": "Online fraud is increasing."
+    },
+    {
+     "word": "law",
+     "kind": "noun",
+     "meaning": "a rule made by the government",
+     "ml": "നിയമം",
+     "example": "The law protects children."
+    },
+    {
+     "word": "court",
+     "kind": "noun",
+     "meaning": "the place where cases are decided",
+     "ml": "കോടതി",
+     "example": "The case went to court."
+    },
+    {
+     "word": "evidence-based",
+     "kind": "adjective",
+     "meaning": "using facts from studies",
+     "ml": "തെളിവുകളെ അടിസ്ഥാനമാക്കിയ",
+     "example": "We need evidence-based rules."
+    },
+    {
+     "word": "deter",
+     "kind": "verb",
+     "meaning": "to stop someone by fear",
+     "ml": "പിന്തിരിപ്പിക്കുക",
+     "example": "Cameras deter thieves."
+    },
+    {
+     "word": "rehabilitation",
+     "kind": "noun",
+     "meaning": "helping someone return to normal life",
+     "ml": "പുനരധിവാസം",
+     "example": "Rehabilitation costs less than prison."
+    },
+    {
+     "word": "illegal",
+     "kind": "adjective",
+     "meaning": "against the law",
+     "ml": "നിയമവിരുദ്ധമായ",
+     "example": "Parking here is illegal."
+    },
+    {
+     "word": "guilt",
+     "kind": "noun",
+     "meaning": "the fact of having done wrong",
+     "ml": "കുറ്റം",
+     "example": "The court proved his guilt."
+    }
+   ]
+  },
+  {
+   "id": "i_culture",
+   "title": "Culture, media and travel",
+   "about": "Common essay topic",
+   "section": "IELTS and study",
+   "words": [
+    {
+     "word": "heritage",
+     "kind": "noun",
+     "meaning": "things passed down from the past",
+     "ml": "പൈതൃകം",
+     "example": "The palace is part of our heritage."
+    },
+    {
+     "word": "diverse",
+     "kind": "adjective",
+     "meaning": "with many different kinds",
+     "ml": "വൈവിധ്യമാർന്ന",
+     "example": "India is a diverse country."
+    },
+    {
+     "word": "tourism",
+     "kind": "noun",
+     "meaning": "the business of holidays",
+     "ml": "വിനോദസഞ്ചാരം",
+     "example": "Tourism supports many families."
+    },
+    {
+     "word": "preserve",
+     "kind": "verb",
+     "meaning": "to keep safe for the future",
+     "ml": "സംരക്ഷിക്കുക",
+     "example": "We must preserve old buildings."
+    },
+    {
+     "word": "identity",
+     "kind": "noun",
+     "meaning": "who a person or group is",
+     "ml": "സ്വത്വം",
+     "example": "Language is part of our identity."
+    },
+    {
+     "word": "globalisation",
+     "kind": "noun",
+     "meaning": "the world becoming more connected",
+     "ml": "ആഗോളവൽക്കരണം",
+     "example": "Globalisation changed food habits."
+    },
+    {
+     "word": "influence",
+     "kind": "verb",
+     "meaning": "to change how people think or act",
+     "ml": "സ്വാധീനിക്കുക",
+     "example": "Friends influence teenagers."
+    },
+    {
+     "word": "stereotype",
+     "kind": "noun",
+     "meaning": "a fixed idea about a group",
+     "ml": "മുൻധാരണ",
+     "example": "Films can spread stereotypes."
+    },
+    {
+     "word": "celebrity",
+     "kind": "noun",
+     "meaning": "a famous person",
+     "ml": "പ്രശസ്ത വ്യക്തി",
+     "example": "Not every celebrity is a good model."
+    },
+    {
+     "word": "broadcast",
+     "kind": "verb",
+     "meaning": "to send out on radio or TV",
+     "ml": "പ്രക്ഷേപണം ചെയ്യുക",
+     "example": "The match was broadcast live."
+    },
+    {
+     "word": "censorship",
+     "kind": "noun",
+     "meaning": "control of what people may see or read",
+     "ml": "സെൻസർഷിപ്പ്",
+     "example": "Censorship limits free speech."
+    },
+    {
+     "word": "misleading",
+     "kind": "adjective",
+     "meaning": "giving a wrong idea",
+     "ml": "തെറ്റിദ്ധരിപ്പിക്കുന്ന",
+     "example": "The headline was misleading."
+    },
+    {
+     "word": "exhibition",
+     "kind": "noun",
+     "meaning": "a public show of art or objects",
+     "ml": "പ്രദർശനം",
+     "example": "The exhibition opens on Monday."
+    },
+    {
+     "word": "local community",
+     "kind": "phrase",
+     "meaning": "the people living in an area",
+     "ml": "പ്രാദേശിക സമൂഹം",
+     "example": "The project helps the local community."
+    }
+   ]
+  },
+  {
+   "id": "i_economy",
+   "title": "Money and the economy",
+   "about": "Common essay topic",
+   "section": "IELTS and study",
+   "words": [
+    {
+     "word": "economy",
+     "kind": "noun",
+     "meaning": "the system of money and trade",
+     "ml": "സമ്പദ്‌വ്യവസ്ഥ",
+     "example": "The economy is growing slowly."
+    },
+    {
+     "word": "inflation",
+     "kind": "noun",
+     "meaning": "a general rise in prices",
+     "ml": "പണപ്പെരുപ്പം, വിലക്കയറ്റം",
+     "example": "Inflation hurts poor families."
+    },
+    {
+     "word": "consumer",
+     "kind": "noun",
+     "meaning": "a person who buys and uses things",
+     "ml": "ഉപഭോക്താവ്",
+     "example": "Consumers want lower prices."
+    },
+    {
+     "word": "income",
+     "kind": "noun",
+     "meaning": "money that you earn",
+     "ml": "വരുമാനം",
+     "example": "His income has doubled."
+    },
+    {
+     "word": "wealth",
+     "kind": "noun",
+     "meaning": "a large amount of money",
+     "ml": "സമ്പത്ത്",
+     "example": "Wealth does not always bring happiness."
+    },
+    {
+     "word": "debt",
+     "kind": "noun",
+     "meaning": "money that you owe",
+     "ml": "കടം",
+     "example": "They paid off their debt."
+    },
+    {
+     "word": "invest",
+     "kind": "verb",
+     "meaning": "to put money in to make more",
+     "ml": "നിക്ഷേപിക്കുക",
+     "example": "The state should invest in schools."
+    },
+    {
+     "word": "manufacture",
+     "kind": "verb",
+     "meaning": "to make in a factory",
+     "ml": "ഉൽപാദിപ്പിക്കുക",
+     "example": "The plant manufactures tyres."
+    },
+    {
+     "word": "import",
+     "kind": "verb",
+     "meaning": "to bring goods into a country",
+     "ml": "ഇറക്കുമതി ചെയ്യുക",
+     "example": "India imports oil."
+    },
+    {
+     "word": "export",
+     "kind": "verb",
+     "meaning": "to sell goods to another country",
+     "ml": "കയറ്റുമതി ചെയ്യുക",
+     "example": "Kerala exports spices."
+    },
+    {
+     "word": "industry",
+     "kind": "noun",
+     "meaning": "the making of goods",
+     "ml": "വ്യവസായം",
+     "example": "The film industry employs thousands."
+    },
+    {
+     "word": "self-employed",
+     "kind": "adjective",
+     "meaning": "working for yourself",
+     "ml": "സ്വയം തൊഴിൽ ചെയ്യുന്ന",
+     "example": "My uncle is self-employed."
+    },
+    {
+     "word": "financial",
+     "kind": "adjective",
+     "meaning": "about money",
+     "ml": "സാമ്പത്തികമായ",
+     "example": "They need financial help."
+    },
+    {
+     "word": "living standards",
+     "kind": "phrase",
+     "meaning": "how comfortably people live",
+     "ml": "ജീവിതനിലവാരം",
+     "example": "Living standards have improved."
+    }
+   ]
+  },
+  {
+   "id": "i_family",
+   "title": "Family and young people",
+   "about": "Common essay topic",
+   "section": "IELTS and study",
+   "words": [
+    {
+     "word": "childhood",
+     "kind": "noun",
+     "meaning": "the time when you are a child",
+     "ml": "കുട്ടിക്കാലം",
+     "example": "I had a happy childhood."
+    },
+    {
+     "word": "teenager",
+     "kind": "noun",
+     "meaning": "a person aged 13 to 19",
+     "ml": "കൗമാരക്കാരൻ",
+     "example": "Teenagers need more sleep."
+    },
+    {
+     "word": "adulthood",
+     "kind": "noun",
+     "meaning": "the time when you are grown up",
+     "ml": "പ്രായപൂർത്തിയായ കാലം",
+     "example": "Habits from school last into adulthood."
+    },
+    {
+     "word": "upbringing",
+     "kind": "noun",
+     "meaning": "the way a child is raised",
+     "ml": "വളർത്തൽ",
+     "example": "She had a strict upbringing."
+    },
+    {
+     "word": "nuclear family",
+     "kind": "phrase",
+     "meaning": "parents and their children only",
+     "ml": "അണുകുടുംബം",
+     "example": "Most of my friends live in a nuclear family."
+    },
+    {
+     "word": "extended family",
+     "kind": "phrase",
+     "meaning": "a family with grandparents, uncles and aunts",
+     "ml": "കൂട്ടുകുടുംബം",
+     "example": "I grew up in an extended family."
+    },
+    {
+     "word": "sibling",
+     "kind": "noun",
+     "meaning": "a brother or sister",
+     "ml": "സഹോദരൻ അല്ലെങ്കിൽ സഹോദരി",
+     "example": "I have two siblings."
+    },
+    {
+     "word": "peer pressure",
+     "kind": "phrase",
+     "meaning": "the wish to do what friends do",
+     "ml": "കൂട്ടുകാരുടെ സമ്മർദ്ദം",
+     "example": "Peer pressure can be harmful."
+    },
+    {
+     "word": "role model",
+     "kind": "phrase",
+     "meaning": "a person others want to copy",
+     "ml": "മാതൃകയായ വ്യക്തി",
+     "example": "My mother is my role model."
+    },
+    {
+     "word": "independent",
+     "kind": "adjective",
+     "meaning": "not needing help",
+     "ml": "സ്വതന്ത്രനായ",
+     "example": "College made me independent."
+    },
+    {
+     "word": "responsibility",
+     "kind": "noun",
+     "meaning": "a duty you must take care of",
+     "ml": "ഉത്തരവാദിത്തം",
+     "example": "Looking after a pet teaches responsibility."
+    },
+    {
+     "word": "strict",
+     "kind": "adjective",
+     "meaning": "expecting rules to be followed",
+     "ml": "കർശനമായ",
+     "example": "My father was strict but fair."
+    },
+    {
+     "word": "spoil",
+     "kind": "verb",
+     "meaning": "to give a child too much",
+     "ml": "ലാളിച്ച് വഷളാക്കുക",
+     "example": "Grandparents often spoil children."
+    },
+    {
+     "word": "generation gap",
+     "kind": "phrase",
+     "meaning": "differences between old and young",
+     "ml": "തലമുറകളുടെ അന്തരം",
+     "example": "The generation gap is clear in music."
+    }
+   ]
+  },
+  {
+   "id": "i_link",
+   "title": "Linking and academic words",
+   "about": "Join your ideas well",
+   "section": "IELTS and study",
+   "words": [
+    {
+     "word": "moreover",
+     "kind": "adverb",
+     "meaning": "also; in addition",
+     "ml": "മാത്രമല്ല",
+     "example": "It is cheap. Moreover, it is safe."
+    },
+    {
+     "word": "nevertheless",
+     "kind": "adverb",
+     "meaning": "but still",
+     "ml": "എന്നിരുന്നാലും",
+     "example": "It rained; nevertheless, we went."
+    },
+    {
+     "word": "therefore",
+     "kind": "adverb",
+     "meaning": "for this reason",
+     "ml": "അതുകൊണ്ട്",
+     "example": "He was ill and therefore absent."
+    },
+    {
+     "word": "consequently",
+     "kind": "adverb",
+     "meaning": "as a result",
+     "ml": "തന്മൂലം",
+     "example": "Sales fell; consequently, staff were cut."
+    },
+    {
+     "word": "whereas",
+     "kind": "adverb",
+     "meaning": "but, comparing two things",
+     "ml": "എന്നാൽ (താരതമ്യത്തിൽ)",
+     "example": "He likes tea, whereas I like coffee."
+    },
+    {
+     "word": "in contrast",
+     "kind": "phrase",
+     "meaning": "showing a clear difference",
+     "ml": "ഇതിനു വിപരീതമായി",
+     "example": "In contrast, rural areas are quiet."
+    },
+    {
+     "word": "similarly",
+     "kind": "adverb",
+     "meaning": "in almost the same way",
+     "ml": "അതുപോലെ",
+     "example": "Similarly, girls scored well."
+    },
+    {
+     "word": "namely",
+     "kind": "adverb",
+     "meaning": "that is to say",
+     "ml": "അതായത്",
+     "example": "Two states won, namely Kerala and Goa."
+    },
+    {
+     "word": "overall",
+     "kind": "adverb",
+     "meaning": "in general",
+     "ml": "മൊത്തത്തിൽ",
+     "example": "Overall, the number rose."
+    },
+    {
+     "word": "initially",
+     "kind": "adverb",
+     "meaning": "at first",
+     "ml": "തുടക്കത്തിൽ",
+     "example": "Initially, few people came."
+    },
+    {
+     "word": "eventually",
+     "kind": "adverb",
+     "meaning": "in the end, after some time",
+     "ml": "ഒടുവിൽ",
+     "example": "Eventually, she passed."
+    },
+    {
+     "word": "apart from",
+     "kind": "phrase",
+     "meaning": "except for",
+     "ml": "ഒഴികെ",
+     "example": "Apart from one mistake, it was perfect."
+    },
+    {
+     "word": "due to",
+     "kind": "phrase",
+     "meaning": "because of",
+     "ml": "കാരണം",
+     "example": "The delay was due to fog."
+    },
+    {
+     "word": "in terms of",
+     "kind": "phrase",
+     "meaning": "thinking about one part",
+     "ml": "…ന്റെ കാര്യത്തിൽ",
+     "example": "It is better in terms of cost."
+    }
+   ]
+  },
+  {
+   "id": "i_exact",
+   "title": "Exact words for better marks",
+   "about": "Use these for very, good, bad and big",
+   "section": "IELTS and study",
+   "words": [
+    {
+     "word": "beneficial",
+     "kind": "adjective",
+     "meaning": "having a good effect",
+     "ml": "ഗുണകരമായ",
+     "example": "Walking is beneficial for everyone."
+    },
+    {
+     "word": "detrimental",
+     "kind": "adjective",
+     "meaning": "harmful",
+     "ml": "ഹാനികരമായ",
+     "example": "Smoking is detrimental to health."
+    },
+    {
+     "word": "crucial",
+     "kind": "adjective",
+     "meaning": "extremely important",
+     "ml": "നിർണായകമായ",
+     "example": "Sleep is crucial for learning."
+    },
+    {
+     "word": "substantial",
+     "kind": "adjective",
+     "meaning": "large in amount",
+     "ml": "ഗണ്യമായ",
+     "example": "There was a substantial rise."
+    },
+    {
+     "word": "negligible",
+     "kind": "adjective",
+     "meaning": "too small to matter",
+     "ml": "നിസ്സാരമായ",
+     "example": "The difference is negligible."
+    },
+    {
+     "word": "widespread",
+     "kind": "adjective",
+     "meaning": "found in many places",
+     "ml": "വ്യാപകമായ",
+     "example": "There is widespread support."
+    },
+    {
+     "word": "rapid",
+     "kind": "adjective",
+     "meaning": "very fast",
+     "ml": "അതിവേഗത്തിലുള്ള",
+     "example": "We saw rapid growth."
+    },
+    {
+     "word": "severe",
+     "kind": "adjective",
+     "meaning": "very bad or serious",
+     "ml": "കഠിനമായ",
+     "example": "The area faced a severe drought."
+    },
+    {
+     "word": "subtle",
+     "kind": "adjective",
+     "meaning": "small and not easy to notice",
+     "ml": "സൂക്ഷ്മമായ",
+     "example": "There is a subtle change in tone."
+    },
+    {
+     "word": "complex",
+     "kind": "adjective",
+     "meaning": "with many connected parts",
+     "ml": "സങ്കീർണമായ",
+     "example": "Poverty is a complex problem."
+    },
+    {
+     "word": "abundant",
+     "kind": "adjective",
+     "meaning": "more than enough",
+     "ml": "സമൃദ്ധമായ",
+     "example": "Fish is abundant here."
+    },
+    {
+     "word": "tackle",
+     "kind": "verb",
+     "meaning": "to try to solve",
+     "ml": "പ്രശ്നം കൈകാര്യം ചെയ്യുക",
+     "example": "The city must tackle waste."
+    },
+    {
+     "word": "alleviate",
+     "kind": "verb",
+     "meaning": "to make less painful",
+     "ml": "ലഘൂകരിക്കുക",
+     "example": "The scheme alleviated poverty."
+    },
+    {
+     "word": "exacerbate",
+     "kind": "verb",
+     "meaning": "to make worse",
+     "ml": "വഷളാക്കുക",
+     "example": "Heat exacerbates the problem."
     }
    ]
   }
@@ -20360,6 +27821,34 @@
      ]
     },
     {
+     "title": "Asking and spelling",
+     "goal": "Ask simple questions and spell verbs",
+     "steps": [
+      "lesson:whwords",
+      "lesson:plurals",
+      "lesson:presentforms",
+      "lesson:verbspelling"
+     ]
+    },
+    {
+     "title": "More everyday words 1",
+     "goal": "Name the things and feelings around you",
+     "steps": [
+      "words:v_verbs1",
+      "words:v_verbs2",
+      "words:v_adj1",
+      "words:v_time",
+      "words:v_body"
+     ]
+    },
+    {
+     "title": "More everyday words 2",
+     "goal": "Name the things and feelings around you",
+     "steps": [
+      "words:v_opp"
+     ]
+    },
+    {
      "title": "Checkpoint",
      "goal": "Put it together",
      "steps": [
@@ -20427,6 +27916,56 @@
       "lesson:twoobjects",
       "lesson:agreement",
       "words:c_weather"
+     ]
+    },
+    {
+     "title": "Past and future in full",
+     "goal": "Say yes, no and ask in every tense",
+     "steps": [
+      "lesson:pastforms",
+      "lesson:futuretables",
+      "lesson:whichfuture",
+      "lesson:adjorder",
+      "lesson:anotherother"
+     ]
+    },
+    {
+     "title": "Irregular verbs",
+     "goal": "The verbs you use every day",
+     "steps": [
+      "lesson:irrsame",
+      "lesson:irrtwo",
+      "lesson:irrthree"
+     ]
+    },
+    {
+     "title": "More everyday words 1",
+     "goal": "Name the things and feelings around you",
+     "steps": [
+      "words:v_kitchen",
+      "words:v_clothes",
+      "words:v_house",
+      "words:v_bank",
+      "words:v_road"
+     ]
+    },
+    {
+     "title": "More everyday words 2",
+     "goal": "Name the things and feelings around you",
+     "steps": [
+      "words:v_airport",
+      "words:v_animals",
+      "words:v_sport",
+      "words:v_celebrate",
+      "words:v_emerg"
+     ]
+    },
+    {
+     "title": "More everyday words 3",
+     "goal": "Name the things and feelings around you",
+     "steps": [
+      "words:v_talk",
+      "words:v_shape"
      ]
     },
     {
@@ -20520,6 +28059,46 @@
      ]
     },
     {
+     "title": "Tense workshop",
+     "goal": "Choose the right tense every time",
+     "steps": [
+      "lesson:timewords",
+      "lesson:pastorperfect",
+      "lesson:storytenses",
+      "lesson:tensemix"
+     ]
+    },
+    {
+     "title": "Changing sentences",
+     "goal": "Active to passive, direct to reported",
+     "steps": [
+      "lesson:sentencetypes",
+      "lesson:passivetable",
+      "lesson:reporttable"
+     ]
+    },
+    {
+     "title": "More everyday words",
+     "goal": "Name the things and feelings around you",
+     "steps": [
+      "words:v_character",
+      "words:v_feel2",
+      "words:v_phr1",
+      "words:v_confuse"
+     ]
+    },
+    {
+     "title": "Words for work",
+     "goal": "Sound ready for the job",
+     "steps": [
+      "words:w_hiring",
+      "words:w_meeting",
+      "words:w_email",
+      "words:w_gulf",
+      "words:w_phrase"
+     ]
+    },
+    {
      "title": "Checkpoint",
      "goal": "Put it together",
      "steps": [
@@ -20596,6 +28175,40 @@
       "lesson:saytell",
       "words:idioms",
       "lesson:ukus"
+     ]
+    },
+    {
+     "title": "How long had it been?",
+     "goal": "Finish the 12 tenses",
+     "steps": [
+      "lesson:pastperfectcont",
+      "lesson:futureperfcont"
+     ]
+    },
+    {
+     "title": "More everyday words",
+     "goal": "Name the things and feelings around you",
+     "steps": [
+      "words:v_phr2",
+      "words:v_idiom"
+     ]
+    },
+    {
+     "title": "Words for work 1",
+     "goal": "Sound ready for the job",
+     "steps": [
+      "words:w_team",
+      "words:w_results",
+      "words:w_problem",
+      "words:w_hospital",
+      "words:w_school"
+     ]
+    },
+    {
+     "title": "Words for work 2",
+     "goal": "Sound ready for the job",
+     "steps": [
+      "words:w_sales"
      ]
     },
     {
@@ -20738,6 +28351,27 @@
       "track:s_i1",
       "track:s_i2",
       "track:s_i3"
+     ]
+    },
+    {
+     "title": "Topic words 1",
+     "goal": "Ideas and exact words for essays and speaking",
+     "steps": [
+      "words:i_opinion",
+      "words:i_tech",
+      "words:i_city",
+      "words:i_crime",
+      "words:i_culture"
+     ]
+    },
+    {
+     "title": "Topic words 2",
+     "goal": "Ideas and exact words for essays and speaking",
+     "steps": [
+      "words:i_economy",
+      "words:i_family",
+      "words:i_link",
+      "words:i_exact"
      ]
     },
     {
