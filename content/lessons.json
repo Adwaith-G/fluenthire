@@ -1,6 +1,6 @@
 {
- "version": 3,
- "updated": "2026-12-24",
+ "version": 4,
+ "updated": "2026-12-25",
  "lessons": [
   {
    "id": "tobe",
@@ -28380,6 +28380,5030 @@
      "steps": [
       "guide:g_testday"
      ]
+    }
+   ]
+  }
+ ],
+ "talks": [
+  {
+   "id": "t_shop",
+   "title": "Returning something to a shop",
+   "ml": "കടയിൽ സാധനം തിരികെ കൊടുക്കാൻ",
+   "group": "Everyday",
+   "about": "A shirt you bought is torn. You want another one or your money back.",
+   "you": "You are the customer",
+   "who": "Shop assistant",
+   "turns": [
+    {
+     "say": "Good morning. How can I help you?",
+     "task": "Say that you bought a shirt here and there is a problem with it.",
+     "keywords": [
+      [
+       "shirt"
+      ],
+      [
+       "bought",
+       "buy"
+      ],
+      [
+       "torn",
+       "tear",
+       "hole",
+       "problem",
+       "damaged"
+      ]
+     ],
+     "sample": "Good morning. I bought this shirt here yesterday, but it has a small tear on the sleeve."
+    },
+    {
+     "say": "Oh, I'm sorry about that. Do you have the bill with you?",
+     "task": "Say yes and give the bill.",
+     "keywords": [
+      [
+       "yes",
+       "sure",
+       "of course",
+       "here"
+      ],
+      [
+       "bill",
+       "receipt",
+       "it is"
+      ]
+     ],
+     "sample": "Yes, here is the bill."
+    },
+    {
+     "say": "Thank you. Would you like another shirt, or your money back?",
+     "task": "Choose one, and say your size or your reason.",
+     "keywords": [
+      [
+       "another",
+       "same",
+       "exchange",
+       "money",
+       "refund"
+      ],
+      [
+       "size",
+       "because",
+       "please",
+       "medium",
+       "large",
+       "small"
+      ]
+     ],
+     "sample": "I'd like another one in the same colour, please. My size is medium."
+    },
+    {
+     "say": "Let me check. I'm sorry, we don't have that colour in your size.",
+     "task": "Ask for another colour, or ask for your money back.",
+     "keywords": [
+      [
+       "colour",
+       "color",
+       "money",
+       "refund",
+       "other"
+      ],
+      [
+       "could",
+       "can",
+       "may",
+       "do you",
+       "please"
+      ]
+     ],
+     "sample": "Could you show me the other colours, please? If I don't like them, I'll take a refund."
+    },
+    {
+     "say": "Certainly. We have blue and grey. They came in this morning.",
+     "task": "Choose a colour, ask if you can try it on, and thank them.",
+     "keywords": [
+      [
+       "blue",
+       "grey",
+       "gray"
+      ],
+      [
+       "try"
+      ],
+      [
+       "thank"
+      ]
+     ],
+     "sample": "I like the blue one. May I try it on first? Thank you for your help."
+    }
+   ],
+   "end": "Of course. The changing room is on your left."
+  },
+  {
+   "id": "t_food",
+   "title": "Ordering at a restaurant",
+   "ml": "റെസ്റ്റോറന്റിൽ ഓർഡർ കൊടുക്കാൻ",
+   "group": "Everyday",
+   "about": "You are having dinner with a friend who does not eat meat.",
+   "you": "You are the guest",
+   "who": "Waiter",
+   "turns": [
+    {
+     "say": "Good evening. Do you have a table booked?",
+     "task": "Say you have no booking and ask for a table for two.",
+     "keywords": [
+      [
+       "table"
+      ],
+      [
+       "two"
+      ],
+      [
+       "no",
+       "haven't",
+       "don't",
+       "without",
+       "not"
+      ]
+     ],
+     "sample": "Good evening. No, we haven't booked. Do you have a table for two?"
+    },
+    {
+     "say": "Yes, this way, please. Here is the menu. Would you like something to drink?",
+     "task": "Order two drinks politely.",
+     "keywords": [
+      [
+       "like",
+       "have",
+       "could",
+       "can",
+       "please"
+      ],
+      [
+       "juice",
+       "water",
+       "tea",
+       "coffee",
+       "lime",
+       "lemon",
+       "soda"
+      ]
+     ],
+     "sample": "Could we have one lime juice and a bottle of water, please?"
+    },
+    {
+     "say": "Sure. Are you ready to order, or do you need a few minutes?",
+     "task": "Say your friend doesn't eat meat. Ask what the waiter suggests.",
+     "keywords": [
+      [
+       "meat",
+       "vegetarian"
+      ],
+      [
+       "recommend",
+       "suggest",
+       "what"
+      ]
+     ],
+     "sample": "My friend is vegetarian. What would you recommend for her?"
+    },
+    {
+     "say": "The paneer curry is very popular, and it isn't too spicy.",
+     "task": "Order the curry, and order something for yourself.",
+     "keywords": [
+      [
+       "curry",
+       "paneer"
+      ],
+      [
+       "i'll",
+       "i would",
+       "i'd",
+       "for me",
+       "have",
+       "take"
+      ],
+      [
+       "rice",
+       "chapati",
+       "naan",
+       "bread",
+       "chicken",
+       "fish",
+       "dosa"
+      ]
+     ],
+     "sample": "That sounds good. We'll have one paneer curry with chapati, and I'll have the fish with rice."
+    },
+    {
+     "say": "Here you are. Is everything all right with the food?",
+     "task": "Say something nice about the food and ask for the bill.",
+     "keywords": [
+      [
+       "good",
+       "delicious",
+       "lovely",
+       "tasty",
+       "great",
+       "nice"
+      ],
+      [
+       "bill",
+       "pay"
+      ]
+     ],
+     "sample": "It was delicious, thank you. Could we have the bill, please?"
+    }
+   ],
+   "end": "Of course. I'll bring it right away."
+  },
+  {
+   "id": "t_bank",
+   "title": "Opening a bank account",
+   "ml": "ബാങ്ക് അക്കൗണ്ട് തുറക്കാൻ",
+   "group": "Everyday",
+   "about": "You go to a bank for your first savings account.",
+   "you": "You are the customer",
+   "who": "Bank officer",
+   "turns": [
+    {
+     "say": "Good morning. What can I do for you?",
+     "task": "Say that you want to open a savings account.",
+     "keywords": [
+      [
+       "open"
+      ],
+      [
+       "account"
+      ],
+      [
+       "savings"
+      ]
+     ],
+     "sample": "Good morning. I'd like to open a savings account, please."
+    },
+    {
+     "say": "Certainly. Do you already have an account with us?",
+     "task": "Say no, this is your first account here.",
+     "keywords": [
+      [
+       "no"
+      ],
+      [
+       "first",
+       "don't",
+       "new"
+      ]
+     ],
+     "sample": "No, I don't. This will be my first account here."
+    },
+    {
+     "say": "All right. I'll need proof of who you are and where you live.",
+     "task": "Say which papers you have, and ask if they are enough.",
+     "keywords": [
+      [
+       "have",
+       "brought"
+      ],
+      [
+       "aadhaar",
+       "passport",
+       "licence",
+       "license",
+       "voter",
+       "card"
+      ],
+      [
+       "enough",
+       "okay",
+       "fine",
+       "need",
+       "else"
+      ]
+     ],
+     "sample": "I have my Aadhaar card and two photographs. Is that enough, or do you need anything else?"
+    },
+    {
+     "say": "That's enough. Will your salary be paid into this account?",
+     "task": "Answer, and say where you work or study.",
+     "keywords": [
+      [
+       "yes",
+       "no"
+      ],
+      [
+       "work",
+       "job",
+       "study",
+       "student",
+       "salary",
+       "company",
+       "college"
+      ]
+     ],
+     "sample": "Yes, it will. I started work at a small company last month, and they pay on the first."
+    },
+    {
+     "say": "Good. There is no minimum balance for salary accounts. Do you have any questions?",
+     "task": "Ask about a debit card or mobile banking.",
+     "keywords": [
+      [
+       "card",
+       "mobile",
+       "app",
+       "online",
+       "net banking"
+      ],
+      [
+       "how",
+       "when",
+       "will",
+       "can",
+       "do",
+       "is"
+      ]
+     ],
+     "sample": "Yes. When will I get my debit card, and how do I start mobile banking?"
+    }
+   ],
+   "end": "The card comes by post in about ten days, and I'll help you with the app now."
+  },
+  {
+   "id": "t_card",
+   "title": "Calling the bank about a lost card",
+   "ml": "കാർഡ് നഷ്ടപ്പെട്ടാൽ ബാങ്കിലേക്ക് വിളിക്കാൻ",
+   "group": "Phone calls",
+   "about": "Your bank card is lost. You must stop it quickly.",
+   "you": "You are the customer",
+   "who": "Call centre agent",
+   "turns": [
+    {
+     "say": "Thank you for calling. How may I help you today?",
+     "task": "Say you have lost your card and want it blocked.",
+     "keywords": [
+      [
+       "lost",
+       "missing",
+       "can't find"
+      ],
+      [
+       "card"
+      ],
+      [
+       "block",
+       "stop",
+       "cancel"
+      ]
+     ],
+     "sample": "Hello. I've lost my debit card, and I'd like to block it, please."
+    },
+    {
+     "say": "I'm sorry to hear that. When did you last use it?",
+     "task": "Say when and where you used it.",
+     "keywords": [
+      [
+       "yesterday",
+       "morning",
+       "evening",
+       "today",
+       "night",
+       "ago",
+       "last"
+      ],
+      [
+       "shop",
+       "supermarket",
+       "bank",
+       "restaurant",
+       "station",
+       "bus",
+       "petrol",
+       "atm",
+       "market"
+      ]
+     ],
+     "sample": "I used it yesterday evening at a supermarket near my office."
+    },
+    {
+     "say": "Thank you. Do you see any payment that you didn't make?",
+     "task": "Say no, you checked your messages. Ask them to check too.",
+     "keywords": [
+      [
+       "no",
+       "not",
+       "haven't"
+      ],
+      [
+       "check"
+      ]
+     ],
+     "sample": "No, I've checked my messages and I don't see any. Could you check it as well, please?"
+    },
+    {
+     "say": "Everything looks fine. Your card is now blocked. Would you like a new one?",
+     "task": "Say yes, and ask how long it will take.",
+     "keywords": [
+      [
+       "yes",
+       "please"
+      ],
+      [
+       "how long",
+       "when",
+       "how many days"
+      ]
+     ],
+     "sample": "Yes, please. How long will it take to arrive?"
+    },
+    {
+     "say": "About seven working days. Shall we send it to the same address?",
+     "task": "Say the address has changed, or confirm it, and say thank you.",
+     "keywords": [
+      [
+       "same",
+       "address",
+       "moved",
+       "changed"
+      ],
+      [
+       "thank"
+      ]
+     ],
+     "sample": "Yes, the same address is fine. Thank you for your quick help."
+    }
+   ],
+   "end": "You're welcome. Please never share your PIN with anyone, even with us."
+  },
+  {
+   "id": "t_clinic",
+   "title": "Booking a doctor's appointment",
+   "ml": "ഡോക്ടറെ കാണാൻ സമയം ബുക്ക് ചെയ്യാൻ",
+   "group": "Phone calls",
+   "about": "You call a hospital to see a skin doctor.",
+   "you": "You are the patient",
+   "who": "Receptionist",
+   "turns": [
+    {
+     "say": "City Hospital, good morning. How can I help?",
+     "task": "Say you want an appointment with a skin doctor.",
+     "keywords": [
+      [
+       "appointment",
+       "book",
+       "see"
+      ],
+      [
+       "skin",
+       "dermatolog"
+      ]
+     ],
+     "sample": "Good morning. I'd like to book an appointment with a skin doctor, please."
+    },
+    {
+     "say": "Have you visited us before?",
+     "task": "Say this is your first visit.",
+     "keywords": [
+      [
+       "no",
+       "first",
+       "never",
+       "haven't"
+      ]
+     ],
+     "sample": "No, this will be my first visit."
+    },
+    {
+     "say": "Dr Thomas is free tomorrow at ten, or on Friday at four thirty.",
+     "task": "Choose one time and give a reason.",
+     "keywords": [
+      [
+       "friday",
+       "tomorrow",
+       "ten",
+       "four"
+      ],
+      [
+       "work",
+       "because",
+       "better",
+       "suits",
+       "prefer",
+       "free",
+       "class"
+      ]
+     ],
+     "sample": "Friday at four thirty is better for me, because I work in the mornings."
+    },
+    {
+     "say": "All right, Friday at four thirty. May I have your name and phone number?",
+     "task": "Give your name and number.",
+     "keywords": [
+      [
+       "name",
+       "i'm",
+       "i am",
+       "this is"
+      ],
+      [
+       "number",
+       "nine",
+       "eight",
+       "seven",
+       "six",
+       "9",
+       "8",
+       "7",
+       "6"
+      ]
+     ],
+     "sample": "My name is Rahul Nair, and my number is nine eight four seven, one two three, four five six."
+    },
+    {
+     "say": "Thank you. Is there anything else you'd like to know?",
+     "task": "Ask what to bring, or how early to come.",
+     "keywords": [
+      [
+       "bring",
+       "early",
+       "come",
+       "cost",
+       "fee",
+       "much"
+      ],
+      [
+       "what",
+       "how",
+       "should",
+       "do"
+      ]
+     ],
+     "sample": "Yes. How early should I come, and do I need to bring anything?"
+    }
+   ],
+   "end": "Please come fifteen minutes early and bring any old reports. See you on Friday."
+  },
+  {
+   "id": "t_doctor",
+   "title": "Telling the doctor what is wrong",
+   "ml": "അസുഖം ഡോക്ടറോട് പറയാൻ",
+   "group": "Everyday",
+   "about": "You have had a fever and a headache for some days.",
+   "you": "You are the patient",
+   "who": "Doctor",
+   "turns": [
+    {
+     "say": "Please sit down. What seems to be the problem?",
+     "task": "Say you have a fever and a headache.",
+     "keywords": [
+      [
+       "fever",
+       "temperature"
+      ],
+      [
+       "headache",
+       "head"
+      ]
+     ],
+     "sample": "Good morning, doctor. I have a fever and a bad headache."
+    },
+    {
+     "say": "I see. How long have you had it?",
+     "task": "Say for how many days. Use “for” or “since”.",
+     "keywords": [
+      [
+       "for",
+       "since"
+      ],
+      [
+       "day",
+       "monday",
+       "sunday",
+       "yesterday",
+       "night",
+       "morning",
+       "week",
+       "saturday",
+       "friday"
+      ]
+     ],
+     "sample": "I've had it for three days. It gets worse at night."
+    },
+    {
+     "say": "Any cough, or pain anywhere else?",
+     "task": "Say what you have and what you don't have.",
+     "keywords": [
+      [
+       "cough",
+       "throat",
+       "pain",
+       "body",
+       "back",
+       "stomach"
+      ],
+      [
+       "no",
+       "not",
+       "but",
+       "and",
+       "also"
+      ]
+     ],
+     "sample": "I don't have a cough, but my whole body hurts and I feel weak."
+    },
+    {
+     "say": "Are you taking any medicine now? Are you allergic to anything?",
+     "task": "Answer both questions.",
+     "keywords": [
+      [
+       "tablet",
+       "medicine",
+       "paracetamol",
+       "nothing",
+       "taking",
+       "took"
+      ],
+      [
+       "allerg"
+      ]
+     ],
+     "sample": "I took one paracetamol last night. I'm not allergic to anything, as far as I know."
+    },
+    {
+     "say": "It looks like a viral fever. Take rest, drink plenty of water, and take this tablet after food.",
+     "task": "Ask how many times a day, and when to come back.",
+     "keywords": [
+      [
+       "how many",
+       "how often",
+       "times",
+       "twice",
+       "when"
+      ],
+      [
+       "come back",
+       "again",
+       "return",
+       "better",
+       "see you"
+      ]
+     ],
+     "sample": "How many times a day should I take it? And when should I come back if I'm not better?"
+    }
+   ],
+   "end": "Three times a day. Come back if the fever is still there after three days."
+  },
+  {
+   "id": "t_way",
+   "title": "Asking the way",
+   "ml": "വഴി ചോദിക്കാൻ",
+   "group": "Everyday",
+   "about": "You are new in town and have to reach the railway station.",
+   "you": "You are the visitor",
+   "who": "Passer-by",
+   "turns": [
+    {
+     "say": "Yes? Do you need some help?",
+     "task": "Say excuse me, and ask how to get to the railway station.",
+     "keywords": [
+      [
+       "station"
+      ],
+      [
+       "how",
+       "where",
+       "way",
+       "could",
+       "can"
+      ]
+     ],
+     "sample": "Excuse me, could you tell me how to get to the railway station?"
+    },
+    {
+     "say": "The station? Go straight to the traffic lights and turn left. It's next to the post office.",
+     "task": "Repeat it to check that you understood.",
+     "keywords": [
+      [
+       "straight",
+       "lights"
+      ],
+      [
+       "left"
+      ],
+      [
+       "post office",
+       "right",
+       "correct",
+       "so"
+      ]
+     ],
+     "sample": "So I go straight, turn left at the traffic lights, and it's next to the post office. Is that right?"
+    },
+    {
+     "say": "Yes, that's it.",
+     "task": "Ask how far it is, or if you can walk.",
+     "keywords": [
+      [
+       "far",
+       "walk",
+       "long",
+       "minutes"
+      ],
+      [
+       "how",
+       "can",
+       "is"
+      ]
+     ],
+     "sample": "Great. How far is it? Can I walk from here?"
+    },
+    {
+     "say": "It's about fifteen minutes on foot. Is your train soon?",
+     "task": "Say when your train leaves. Ask about a bus or an auto.",
+     "keywords": [
+      [
+       "train",
+       "leaves",
+       "leave"
+      ],
+      [
+       "bus",
+       "auto",
+       "taxi"
+      ]
+     ],
+     "sample": "Yes, my train leaves in twenty minutes. Is there a bus or an auto from here?"
+    },
+    {
+     "say": "There's an auto stand just across the road.",
+     "task": "Say thank you and goodbye.",
+     "keywords": [
+      [
+       "thank"
+      ],
+      [
+       "bye",
+       "nice",
+       "day",
+       "help"
+      ]
+     ],
+     "sample": "Thank you so much for your help. Have a nice day."
+    }
+   ],
+   "end": "You're welcome. Have a safe journey!"
+  },
+  {
+   "id": "t_hotel",
+   "title": "Checking in at a hotel",
+   "ml": "ഹോട്ടലിൽ മുറി എടുക്കാൻ",
+   "group": "Travel",
+   "about": "You booked a room for two nights.",
+   "you": "You are the guest",
+   "who": "Receptionist",
+   "turns": [
+    {
+     "say": "Good evening, and welcome. Do you have a reservation?",
+     "task": "Say yes, and give your name and the number of nights.",
+     "keywords": [
+      [
+       "yes",
+       "booked",
+       "booking",
+       "reservation"
+      ],
+      [
+       "name",
+       "under"
+      ],
+      [
+       "night"
+      ]
+     ],
+     "sample": "Good evening. Yes, I booked a room for two nights. The name is Anjali Menon."
+    },
+    {
+     "say": "Thank you. I have a room with two single beds. Is that all right?",
+     "task": "Say you asked for a double bed. Stay polite.",
+     "keywords": [
+      [
+       "double"
+      ],
+      [
+       "asked",
+       "booked",
+       "requested",
+       "ordered"
+      ],
+      [
+       "please",
+       "could",
+       "can",
+       "is",
+       "sorry"
+      ]
+     ],
+     "sample": "I'm sorry, but I asked for a double bed when I booked. Could you check, please?"
+    },
+    {
+     "say": "You're right. I apologise. I can give you a double room on the fourth floor.",
+     "task": "Accept, and ask if there is a lift.",
+     "keywords": [
+      [
+       "fine",
+       "good",
+       "okay",
+       "thank",
+       "perfect",
+       "great"
+      ],
+      [
+       "lift",
+       "elevator"
+      ]
+     ],
+     "sample": "That's fine, thank you. Is there a lift?"
+    },
+    {
+     "say": "Yes, just behind you. Breakfast is from seven to ten.",
+     "task": "Ask about Wi-Fi, or about leaving your bags after check-out.",
+     "keywords": [
+      [
+       "wi-fi",
+       "wifi",
+       "internet",
+       "password",
+       "bag",
+       "luggage",
+       "check out",
+       "check-out"
+      ],
+      [
+       "could",
+       "can",
+       "is",
+       "what",
+       "how",
+       "may"
+      ]
+     ],
+     "sample": "Thank you. What is the Wi-Fi password, and can I leave my bags here after I check out?"
+    },
+    {
+     "say": "The password is on your key card, and yes, we can keep your bags.",
+     "task": "Thank them, and ask for a wake-up call or a taxi for the morning.",
+     "keywords": [
+      [
+       "thank"
+      ],
+      [
+       "taxi",
+       "wake",
+       "call",
+       "car"
+      ],
+      [
+       "morning",
+       "tomorrow",
+       "six",
+       "seven",
+       "eight",
+       "nine"
+      ]
+     ],
+     "sample": "Thank you. Could you also book a taxi for eight o'clock tomorrow morning, please?"
+    }
+   ],
+   "end": "Certainly. Your taxi will be here at eight. Enjoy your stay."
+  },
+  {
+   "id": "t_airport",
+   "title": "At the airport",
+   "ml": "വിമാനത്താവളത്തിൽ",
+   "group": "Travel",
+   "about": "You are checking in for a flight and going through immigration.",
+   "you": "You are the passenger",
+   "who": "Airport officer",
+   "turns": [
+    {
+     "say": "Good morning. Where are you flying to today?",
+     "task": "Say where you are going, and give your passport.",
+     "keywords": [
+      [
+       "to",
+       "dubai",
+       "flying",
+       "going"
+      ],
+      [
+       "passport",
+       "here",
+       "ticket"
+      ]
+     ],
+     "sample": "Good morning. I'm flying to Dubai. Here is my passport and ticket."
+    },
+    {
+     "say": "Thank you. How many bags are you checking in?",
+     "task": "Say how many bags, and ask about your small bag.",
+     "keywords": [
+      [
+       "one",
+       "two",
+       "1",
+       "2",
+       "bag"
+      ],
+      [
+       "carry",
+       "cabin",
+       "hand",
+       "small",
+       "with me",
+       "take"
+      ]
+     ],
+     "sample": "Just one. Can I carry this small bag with me?"
+    },
+    {
+     "say": "Yes, that one is fine. Did you pack the bags yourself?",
+     "task": "Say yes, you did.",
+     "keywords": [
+      [
+       "yes"
+      ],
+      [
+       "myself",
+       "packed",
+       "did"
+      ]
+     ],
+     "sample": "Yes, I packed them myself."
+    },
+    {
+     "say": "What is the purpose of your visit?",
+     "task": "Say why you are going and for how long.",
+     "keywords": [
+      [
+       "work",
+       "visit",
+       "holiday",
+       "job",
+       "business",
+       "family",
+       "brother",
+       "sister",
+       "study",
+       "tourist"
+      ],
+      [
+       "day",
+       "week",
+       "month",
+       "year"
+      ]
+     ],
+     "sample": "I'm visiting my brother, and I'll be there for two weeks."
+    },
+    {
+     "say": "All right. Would you like a window seat or an aisle seat?",
+     "task": "Choose a seat, and ask for the gate and boarding time.",
+     "keywords": [
+      [
+       "window",
+       "aisle"
+      ],
+      [
+       "gate",
+       "boarding",
+       "board",
+       "time"
+      ]
+     ],
+     "sample": "A window seat, please. Which gate is it, and what time does boarding start?"
+    }
+   ],
+   "end": "Gate twelve, and boarding starts at nine forty. Have a pleasant flight."
+  },
+  {
+   "id": "t_flat",
+   "title": "Looking at a flat to rent",
+   "ml": "വാടകയ്ക്ക് വീട് നോക്കാൻ",
+   "group": "Everyday",
+   "about": "You have found a job in a new city and need a place to live.",
+   "you": "You are looking for a flat",
+   "who": "House owner",
+   "turns": [
+    {
+     "say": "Hello, come in. So this is the flat. What do you do?",
+     "task": "Say who you are and where you work.",
+     "keywords": [
+      [
+       "i'm",
+       "i am",
+       "name"
+      ],
+      [
+       "work",
+       "job",
+       "started",
+       "company",
+       "hospital",
+       "bank",
+       "school"
+      ]
+     ],
+     "sample": "Hello, I'm Vishnu. I've just started work at an IT company near here."
+    },
+    {
+     "say": "I see. Will you be living alone?",
+     "task": "Say who will live with you.",
+     "keywords": [
+      [
+       "alone",
+       "friend",
+       "wife",
+       "husband",
+       "family",
+       "myself",
+       "share",
+       "brother",
+       "sister"
+      ]
+     ],
+     "sample": "No, I'll share it with a friend from my office. We're both quiet people."
+    },
+    {
+     "say": "That's fine. The rent is twelve thousand a month.",
+     "task": "Ask what the rent includes, and how much the deposit is.",
+     "keywords": [
+      [
+       "include",
+       "water",
+       "electricity",
+       "maintenance"
+      ],
+      [
+       "deposit",
+       "advance"
+      ]
+     ],
+     "sample": "Does that include water and maintenance? And how much is the deposit?"
+    },
+    {
+     "say": "Water is included. The deposit is two months' rent.",
+     "task": "Say it is a little high for you, and ask for a lower rent.",
+     "keywords": [
+      [
+       "high",
+       "more",
+       "budget",
+       "much"
+      ],
+      [
+       "could",
+       "can",
+       "would",
+       "possible",
+       "reduce",
+       "lower"
+      ]
+     ],
+     "sample": "It's a little more than our budget. Would it be possible to reduce the rent to eleven thousand?"
+    },
+    {
+     "say": "Well, if you stay for at least a year, I can agree to eleven thousand.",
+     "task": "Agree, and ask when you can move in.",
+     "keywords": [
+      [
+       "agree",
+       "yes",
+       "thank",
+       "good",
+       "fine",
+       "great"
+      ],
+      [
+       "move",
+       "when",
+       "start",
+       "from"
+      ]
+     ],
+     "sample": "Thank you, that sounds fair. We'd like to stay for a year. When can we move in?"
+    }
+   ],
+   "end": "You can move in on the first. I'll keep the agreement ready."
+  },
+  {
+   "id": "t_small",
+   "title": "Talking to someone you just met",
+   "ml": "പുതിയ ഒരാളോട് സംസാരിച്ചു തുടങ്ങാൻ",
+   "group": "Everyday",
+   "about": "You meet someone at a friend's wedding and get talking.",
+   "you": "You are a guest",
+   "who": "Another guest",
+   "turns": [
+    {
+     "say": "Hi! I don't think we've met. I'm Sara.",
+     "task": "Say your name and that you are happy to meet her.",
+     "keywords": [
+      [
+       "i'm",
+       "i am",
+       "name"
+      ],
+      [
+       "nice",
+       "pleased",
+       "glad",
+       "happy",
+       "good"
+      ]
+     ],
+     "sample": "Hi, Sara. I'm Arun. It's nice to meet you."
+    },
+    {
+     "say": "Nice to meet you too. How do you know the couple?",
+     "task": "Say how you know them.",
+     "keywords": [
+      [
+       "friend",
+       "college",
+       "school",
+       "work",
+       "cousin",
+       "groom",
+       "bride",
+       "office",
+       "know"
+      ]
+     ],
+     "sample": "I went to college with the groom. We shared a room for three years. How about you?"
+    },
+    {
+     "say": "I work with the bride. So, what do you do?",
+     "task": "Say what you do, and one thing you like about it.",
+     "keywords": [
+      [
+       "i'm",
+       "i am",
+       "work",
+       "study",
+       "job"
+      ],
+      [
+       "like",
+       "enjoy",
+       "love",
+       "interesting"
+      ]
+     ],
+     "sample": "I work for a travel company. I enjoy it, because I meet new people every day."
+    },
+    {
+     "say": "That sounds fun! Do you travel a lot yourself?",
+     "task": "Answer, and ask her a question back.",
+     "keywords": [
+      [
+       "travel",
+       "trip",
+       "go",
+       "been",
+       "year"
+      ],
+      [
+       "you",
+       "your",
+       "what",
+       "where"
+      ]
+     ],
+     "sample": "Not as much as I'd like, but I went to Munnar last month. Do you like travelling?"
+    },
+    {
+     "say": "I love it. Oh, my friends are calling me. It was lovely talking to you.",
+     "task": "End the talk in a friendly way.",
+     "keywords": [
+      [
+       "nice",
+       "lovely",
+       "great",
+       "good",
+       "enjoyed"
+      ],
+      [
+       "see you",
+       "bye",
+       "enjoy",
+       "later",
+       "take care"
+      ]
+     ],
+     "sample": "It was great talking to you too. Enjoy the evening, and see you later!"
+    }
+   ],
+   "end": "See you! Try the payasam before it's finished."
+  },
+  {
+   "id": "t_first",
+   "title": "Your first day at the office",
+   "ml": "ഓഫീസിലെ ആദ്യ ദിവസം",
+   "group": "Work",
+   "about": "You have just joined, and a colleague shows you around.",
+   "you": "You are the new employee",
+   "who": "Colleague",
+   "turns": [
+    {
+     "say": "Hi, you must be the new person. Welcome! I'm Priya, from the same team.",
+     "task": "Thank her and introduce yourself.",
+     "keywords": [
+      [
+       "thank",
+       "nice",
+       "pleased",
+       "glad"
+      ],
+      [
+       "i'm",
+       "i am",
+       "name"
+      ]
+     ],
+     "sample": "Thank you, Priya. I'm Joseph. It's nice to meet you."
+    },
+    {
+     "say": "Is this your first job?",
+     "task": "Say yes or no, and tell her about your studies or your last job.",
+     "keywords": [
+      [
+       "yes",
+       "no"
+      ],
+      [
+       "finished",
+       "completed",
+       "worked",
+       "college",
+       "degree",
+       "graduated",
+       "company",
+       "before"
+      ]
+     ],
+     "sample": "Yes, it is. I finished my BTech in May, and I did an internship for three months."
+    },
+    {
+     "say": "Great. This is your desk. Do you need anything to start?",
+     "task": "Ask about your computer, password or ID card.",
+     "keywords": [
+      [
+       "computer",
+       "laptop",
+       "password",
+       "login",
+       "id card",
+       "email"
+      ],
+      [
+       "who",
+       "how",
+       "where",
+       "when",
+       "could",
+       "can"
+      ]
+     ],
+     "sample": "Thank you. Who can help me with my computer login and my ID card?"
+    },
+    {
+     "say": "The IT team on the second floor. Our team meets every day at ten.",
+     "task": "Ask where the meeting is, and if you should prepare anything.",
+     "keywords": [
+      [
+       "where",
+       "room",
+       "online"
+      ],
+      [
+       "prepare",
+       "bring",
+       "say",
+       "need",
+       "ready"
+      ]
+     ],
+     "sample": "Where is the meeting, and should I prepare anything for today?"
+    },
+    {
+     "say": "It's in the small meeting room. Just listen today. Shall we have lunch together at one?",
+     "task": "Accept and thank her.",
+     "keywords": [
+      [
+       "yes",
+       "love",
+       "sure",
+       "great",
+       "like"
+      ],
+      [
+       "thank",
+       "kind",
+       "see you",
+       "one"
+      ]
+     ],
+     "sample": "I'd love to, thank you. See you at one."
+    }
+   ],
+   "end": "Perfect. And ask me anything, even small things."
+  },
+  {
+   "id": "t_leave",
+   "title": "Asking your manager for leave",
+   "ml": "മാനേജരോട് ലീവ് ചോദിക്കാൻ",
+   "group": "Work",
+   "about": "Your sister is getting married, and you need three days off.",
+   "you": "You are the employee",
+   "who": "Manager",
+   "turns": [
+    {
+     "say": "Come in. You wanted to talk to me?",
+     "task": "Ask politely if this is a good time, and say it is about leave.",
+     "keywords": [
+      [
+       "minute",
+       "time",
+       "moment",
+       "busy",
+       "now"
+      ],
+      [
+       "leave",
+       "days off"
+      ]
+     ],
+     "sample": "Yes, do you have a minute? I'd like to ask for a few days of leave."
+    },
+    {
+     "say": "Sure. When do you need it, and for how long?",
+     "task": "Give the dates and the reason.",
+     "keywords": [
+      [
+       "day",
+       "three",
+       "from"
+      ],
+      [
+       "wedding",
+       "married",
+       "marriage"
+      ],
+      [
+       "sister",
+       "family"
+      ]
+     ],
+     "sample": "I need three days, from the tenth to the twelfth. My sister is getting married."
+    },
+    {
+     "say": "Congratulations! But the monthly report is due on the eleventh.",
+     "task": "Say how you will finish the work before you go.",
+     "keywords": [
+      [
+       "finish",
+       "complete",
+       "submit",
+       "before"
+      ],
+      [
+       "report",
+       "ninth",
+       "9",
+       "early"
+      ]
+     ],
+     "sample": "Thank you. I'll finish the report by the ninth, before I go, and send it to you for checking."
+    },
+    {
+     "say": "Good. And who will answer the client while you are away?",
+     "task": "Say who will cover for you, and that you have asked them.",
+     "keywords": [
+      [
+       "cover",
+       "handle",
+       "take care",
+       "help",
+       "answer",
+       "agreed"
+      ],
+      [
+       "asked",
+       "spoke",
+       "spoken",
+       "talked",
+       "agreed",
+       "told"
+      ]
+     ],
+     "sample": "Meera has agreed to cover for me. I've already spoken to her and shared the files."
+    },
+    {
+     "say": "That sounds well planned. Please send me a mail as well.",
+     "task": "Say you will send it today, and thank your manager.",
+     "keywords": [
+      [
+       "send",
+       "mail",
+       "email"
+      ],
+      [
+       "today",
+       "now",
+       "right away",
+       "this"
+      ],
+      [
+       "thank"
+      ]
+     ],
+     "sample": "I'll send it today. Thank you very much."
+    }
+   ],
+   "end": "You're welcome. Enjoy the wedding!"
+  },
+  {
+   "id": "t_daily",
+   "title": "Giving an update in a team meeting",
+   "ml": "ടീം മീറ്റിങ്ങിൽ ജോലിയുടെ വിവരം പറയാൻ",
+   "group": "Work",
+   "about": "Your team meets for ten minutes every morning.",
+   "you": "You are a team member",
+   "who": "Team leader",
+   "turns": [
+    {
+     "say": "Good morning, everyone. Let's start with you. What did you do yesterday?",
+     "task": "Say one thing you finished yesterday. Use the past tense.",
+     "keywords": [
+      [
+       "yesterday",
+       "finished",
+       "completed",
+       "fixed",
+       "worked",
+       "tested",
+       "wrote",
+       "called",
+       "sent",
+       "made"
+      ],
+      [
+       "page",
+       "report",
+       "client",
+       "bug",
+       "form",
+       "design",
+       "list",
+       "test",
+       "file",
+       "data"
+      ]
+     ],
+     "sample": "Good morning. Yesterday I finished the login page and sent it for testing."
+    },
+    {
+     "say": "Nice. And what are you working on today?",
+     "task": "Say what you will do today.",
+     "keywords": [
+      [
+       "today",
+       "i'll",
+       "i will",
+       "going to",
+       "working"
+      ],
+      [
+       "report",
+       "page",
+       "form",
+       "client",
+       "test",
+       "fix",
+       "list",
+       "design",
+       "data",
+       "file"
+      ]
+     ],
+     "sample": "Today I'm going to work on the payment form. I'll finish the design first."
+    },
+    {
+     "say": "Is anything stopping you?",
+     "task": "Say what you are waiting for.",
+     "keywords": [
+      [
+       "waiting",
+       "need",
+       "yet",
+       "stuck",
+       "blocked",
+       "problem"
+      ],
+      [
+       "client",
+       "access",
+       "data",
+       "server",
+       "details",
+       "approval",
+       "file",
+       "team"
+      ]
+     ],
+     "sample": "Yes, I'm waiting for the bank details from the client. I haven't received them yet."
+    },
+    {
+     "say": "I'll write to them. When do you think the form will be ready?",
+     "task": "Give a day. Say what it depends on.",
+     "keywords": [
+      [
+       "by",
+       "on",
+       "friday",
+       "thursday",
+       "wednesday",
+       "tomorrow",
+       "monday",
+       "tuesday"
+      ],
+      [
+       "if",
+       "once",
+       "depends",
+       "after",
+       "when"
+      ]
+     ],
+     "sample": "If I get the details today, I can finish it by Thursday."
+    },
+    {
+     "say": "Good. Can you also help Ravi with testing?",
+     "task": "Say yes, and say when. Or say politely why you can't.",
+     "keywords": [
+      [
+       "yes",
+       "sure",
+       "happy",
+       "afraid",
+       "sorry"
+      ],
+      [
+       "after",
+       "afternoon",
+       "morning",
+       "tomorrow",
+       "lunch",
+       "today",
+       "until"
+      ]
+     ],
+     "sample": "Sure. I can help him after lunch, once the design is done."
+    }
+   ],
+   "end": "Thank you. That was clear and short. Who's next?"
+  },
+  {
+   "id": "t_help",
+   "title": "Asking a colleague for help",
+   "ml": "സഹപ്രവർത്തകരോട് സഹായം ചോദിക്കാൻ",
+   "group": "Work",
+   "about": "A spreadsheet formula is not working, and your report is due today.",
+   "you": "You are the employee",
+   "who": "Colleague",
+   "turns": [
+    {
+     "say": "Hey, you look worried. Is everything okay?",
+     "task": "Say you have a problem with a formula, and ask for help.",
+     "keywords": [
+      [
+       "formula",
+       "sheet",
+       "excel",
+       "file",
+       "total"
+      ],
+      [
+       "help",
+       "look",
+       "problem",
+       "wrong"
+      ]
+     ],
+     "sample": "Not really. I have a problem with a formula in my sheet. Could you help me?"
+    },
+    {
+     "say": "Sure. What is it doing wrong?",
+     "task": "Explain what you expected and what happens.",
+     "keywords": [
+      [
+       "should",
+       "expected",
+       "supposed",
+       "want"
+      ],
+      [
+       "but",
+       "shows",
+       "gives",
+       "error",
+       "wrong",
+       "zero"
+      ]
+     ],
+     "sample": "It should add all the sales, but it shows zero."
+    },
+    {
+     "say": "Hmm. Did you change anything in the sheet?",
+     "task": "Say what you did. Use the past tense.",
+     "keywords": [
+      [
+       "yes",
+       "copied",
+       "pasted",
+       "changed",
+       "added",
+       "moved",
+       "typed",
+       "i"
+      ],
+      [
+       "column",
+       "numbers",
+       "sheet",
+       "file",
+       "data",
+       "row"
+      ]
+     ],
+     "sample": "Yes, I copied the numbers from another file this morning."
+    },
+    {
+     "say": "That's it. The numbers were pasted as text. Change the column to numbers.",
+     "task": "Check that you understood, and say you will try.",
+     "keywords": [
+      [
+       "so",
+       "you mean",
+       "select",
+       "change"
+      ],
+      [
+       "column",
+       "number",
+       "format",
+       "try"
+      ]
+     ],
+     "sample": "So I select the column and change the format to numbers? Let me try that now."
+    },
+    {
+     "say": "Exactly. Is it working?",
+     "task": "Say it works, thank them, and offer help in return.",
+     "keywords": [
+      [
+       "yes",
+       "works",
+       "working"
+      ],
+      [
+       "thank"
+      ],
+      [
+       "help",
+       "time",
+       "anything",
+       "owe"
+      ]
+     ],
+     "sample": "Yes, it's working now. Thank you so much. Tell me if you ever need help with anything."
+    }
+   ],
+   "end": "Any time! Now go and finish that report."
+  },
+  {
+   "id": "t_disagree",
+   "title": "Disagreeing politely in a meeting",
+   "ml": "മര്യാദയോടെ വിയോജിക്കാൻ",
+   "group": "Work",
+   "about": "Your colleague wants to launch on Friday. You think it is too early.",
+   "you": "You are a team member",
+   "who": "Colleague",
+   "turns": [
+    {
+     "say": "I think we should launch the app this Friday. What do you say?",
+     "task": "Say something good first, then say you are not sure about Friday.",
+     "keywords": [
+      [
+       "understand",
+       "see",
+       "good",
+       "agree",
+       "like",
+       "idea"
+      ],
+      [
+       "but",
+       "however",
+       "not sure",
+       "worried",
+       "concern"
+      ]
+     ],
+     "sample": "I understand why you want to launch soon, but I'm not sure Friday is the best day."
+    },
+    {
+     "say": "Why not? Everything is ready.",
+     "task": "Give one clear reason.",
+     "keywords": [
+      [
+       "test",
+       "bug",
+       "time",
+       "check",
+       "weekend",
+       "because",
+       "payment"
+      ],
+      [
+       "not",
+       "need",
+       "still",
+       "haven't"
+      ]
+     ],
+     "sample": "We haven't tested the payment page fully. If it fails, we'll lose customers on the first day."
+    },
+    {
+     "say": "But the client is waiting. We can't delay it for weeks.",
+     "task": "Suggest another way, such as a short delay or a small launch first.",
+     "keywords": [
+      [
+       "what if",
+       "how about",
+       "could",
+       "suggest",
+       "why don't"
+      ],
+      [
+       "monday",
+       "tuesday",
+       "week",
+       "small",
+       "few",
+       "first",
+       "two"
+      ]
+     ],
+     "sample": "I agree that we can't wait long. What if we test on Friday and launch on Tuesday?"
+    },
+    {
+     "say": "Hmm. That's only two working days. Would that be enough?",
+     "task": "Say yes, and say how you will use the time.",
+     "keywords": [
+      [
+       "yes",
+       "enough",
+       "think"
+      ],
+      [
+       "test",
+       "check",
+       "fix",
+       "friday",
+       "monday"
+      ]
+     ],
+     "sample": "Yes, I think so. We can test on Friday and fix any problems on Monday."
+    },
+    {
+     "say": "All right. Will you explain that to the client?",
+     "task": "Agree, and say when you will do it.",
+     "keywords": [
+      [
+       "yes",
+       "sure",
+       "i'll",
+       "i will",
+       "happy"
+      ],
+      [
+       "call",
+       "mail",
+       "email",
+       "write",
+       "tell",
+       "explain",
+       "today"
+      ]
+     ],
+     "sample": "Sure. I'll call them this afternoon and send the new date by email."
+    }
+   ],
+   "end": "Great. That's a good plan. Tuesday it is."
+  },
+  {
+   "id": "t_angry",
+   "title": "Calming an angry customer",
+   "ml": "ദേഷ്യപ്പെട്ട കസ്റ്റമറോട് സംസാരിക്കാൻ",
+   "group": "Work",
+   "about": "You work in customer support, and a customer's order has not come.",
+   "you": "You are the support agent",
+   "who": "Customer",
+   "turns": [
+    {
+     "say": "I ordered a phone ten days ago and it still hasn't come! This is terrible service.",
+     "task": "Say sorry, and say you will help.",
+     "keywords": [
+      [
+       "sorry",
+       "apologise",
+       "apologize"
+      ],
+      [
+       "help",
+       "check",
+       "look"
+      ]
+     ],
+     "sample": "I'm very sorry about the delay. I understand how you feel, and I'll help you right now."
+    },
+    {
+     "say": "Everyone says that, and nothing happens!",
+     "task": "Stay calm. Ask for the order number.",
+     "keywords": [
+      [
+       "order number",
+       "order",
+       "number"
+      ],
+      [
+       "may",
+       "could",
+       "can",
+       "please",
+       "have"
+      ]
+     ],
+     "sample": "I understand. Let me check it while you are on the line. Could I have your order number, please?"
+    },
+    {
+     "say": "It's four five seven two. I paid for fast delivery too!",
+     "task": "Say what you found: the parcel is late at the courier's office.",
+     "keywords": [
+      [
+       "parcel",
+       "order",
+       "phone",
+       "it"
+      ],
+      [
+       "courier",
+       "late",
+       "delayed",
+       "office",
+       "held",
+       "stuck"
+      ],
+      [
+       "see",
+       "found",
+       "checked"
+      ]
+     ],
+     "sample": "Thank you. I can see your order here. The parcel is delayed at the courier's office in Kochi."
+    },
+    {
+     "say": "So when will I get it? And what about the money for fast delivery?",
+     "task": "Give a day, and offer to return the delivery fee.",
+     "keywords": [
+      [
+       "tomorrow",
+       "today",
+       "by",
+       "within",
+       "monday",
+       "evening"
+      ],
+      [
+       "refund",
+       "return",
+       "back",
+       "fee",
+       "charge"
+      ]
+     ],
+     "sample": "It will reach you by tomorrow evening, and I'll refund the delivery charge today."
+    },
+    {
+     "say": "Fine. But what if it doesn't come tomorrow?",
+     "task": "Say what you will do yourself, and thank the customer for waiting.",
+     "keywords": [
+      [
+       "i'll",
+       "i will",
+       "call",
+       "myself"
+      ],
+      [
+       "thank",
+       "patience",
+       "waiting"
+      ]
+     ],
+     "sample": "I'll check it myself and call you tomorrow at six. Thank you for your patience."
+    }
+   ],
+   "end": "All right. Thank you for sorting it out."
+  },
+  {
+   "id": "t_delay",
+   "title": "Telling a client you will be late",
+   "ml": "ജോലി വൈകുമെന്ന് ക്ലയന്റിനോട് പറയാൻ",
+   "group": "Phone calls",
+   "about": "Your work for a client needs two more days.",
+   "you": "You are the project person",
+   "who": "Client",
+   "turns": [
+    {
+     "say": "Hello, Meridian Stores. Rakesh speaking.",
+     "task": "Say who you are, where you call from, and ask if it is a good time.",
+     "keywords": [
+      [
+       "this is",
+       "i'm",
+       "i am",
+       "name"
+      ],
+      [
+       "from"
+      ],
+      [
+       "time",
+       "minute",
+       "moment",
+       "busy",
+       "talk"
+      ]
+     ],
+     "sample": "Hello, Rakesh. This is Divya from Bright Web. Is this a good time to talk?"
+    },
+    {
+     "say": "Yes, go ahead. Is the website ready?",
+     "task": "Say it is not ready yet and that you need two more days.",
+     "keywords": [
+      [
+       "not",
+       "need",
+       "yet"
+      ],
+      [
+       "two",
+       "more",
+       "day",
+       "wednesday",
+       "friday"
+      ]
+     ],
+     "sample": "Not yet, I'm afraid. We need two more days to finish it."
+    },
+    {
+     "say": "Two more days? You promised it for today. What happened?",
+     "task": "Say sorry, and explain briefly without blaming anyone.",
+     "keywords": [
+      [
+       "sorry",
+       "apologise",
+       "apologize"
+      ],
+      [
+       "found",
+       "problem",
+       "error",
+       "took",
+       "because",
+       "issue",
+       "longer"
+      ]
+     ],
+     "sample": "I'm sorry about that. We found a problem in the order page, and fixing it took longer than we planned."
+    },
+    {
+     "say": "We have already told our customers. This is difficult for us.",
+     "task": "Offer something that helps, such as showing the finished pages today.",
+     "keywords": [
+      [
+       "can",
+       "could",
+       "offer",
+       "today",
+       "meanwhile"
+      ],
+      [
+       "pages",
+       "part",
+       "home",
+       "show",
+       "launch",
+       "send",
+       "rest",
+       "first"
+      ]
+     ],
+     "sample": "I understand. We can put the home page and the product pages online today, and add orders on Friday."
+    },
+    {
+     "say": "Well, that would help. Can I trust the new date?",
+     "task": "Promise the date, and say how you will keep them informed.",
+     "keywords": [
+      [
+       "yes",
+       "promise",
+       "sure",
+       "friday",
+       "will"
+      ],
+      [
+       "call",
+       "update",
+       "message",
+       "mail",
+       "email",
+       "every",
+       "tomorrow"
+      ]
+     ],
+     "sample": "Yes. It will be ready on Friday, and I'll send you an update every evening until then."
+    }
+   ],
+   "end": "Good. Thank you for telling me yourself."
+  },
+  {
+   "id": "t_message",
+   "title": "Taking a phone message",
+   "ml": "ഫോണിൽ മെസ്സേജ് എടുക്കാൻ",
+   "group": "Phone calls",
+   "about": "Someone calls for your manager, who is not at the desk.",
+   "you": "You answer the phone",
+   "who": "Caller",
+   "turns": [
+    {
+     "say": "Hello, may I speak to Mr Suresh, please?",
+     "task": "Say he is not available. Ask who is calling.",
+     "keywords": [
+      [
+       "not",
+       "away",
+       "out",
+       "meeting",
+       "afraid",
+       "sorry"
+      ],
+      [
+       "who",
+       "name",
+       "calling"
+      ]
+     ],
+     "sample": "I'm afraid he's in a meeting now. May I know who's calling, please?"
+    },
+    {
+     "say": "This is Fathima from Coastal Traders. It's about the invoice.",
+     "task": "Offer to take a message.",
+     "keywords": [
+      [
+       "message",
+       "tell",
+       "call",
+       "pass"
+      ],
+      [
+       "can",
+       "could",
+       "may",
+       "would",
+       "shall"
+      ]
+     ],
+     "sample": "Hello, Fathima. Would you like to leave a message?"
+    },
+    {
+     "say": "Yes. Please tell him that the amount is wrong. It should be fifty-four thousand, not forty-five.",
+     "task": "Repeat the amount to check it.",
+     "keywords": [
+      [
+       "fifty",
+       "54"
+      ],
+      [
+       "forty",
+       "45",
+       "not",
+       "instead"
+      ],
+      [
+       "right",
+       "correct",
+       "so",
+       "let me",
+       "check"
+      ]
+     ],
+     "sample": "Let me check that. It should be fifty-four thousand, not forty-five thousand. Is that right?"
+    },
+    {
+     "say": "That's right. Can he call me back before four?",
+     "task": "Say you will tell him, and ask for the number.",
+     "keywords": [
+      [
+       "tell",
+       "ask",
+       "pass",
+       "let him"
+      ],
+      [
+       "number",
+       "reach",
+       "contact"
+      ]
+     ],
+     "sample": "I'll ask him to call you before four. Could I have your number, please?"
+    },
+    {
+     "say": "It's nine four four six, two two one, zero nine eight.",
+     "task": "Repeat the number, and end the call politely.",
+     "keywords": [
+      [
+       "nine",
+       "9"
+      ],
+      [
+       "thank",
+       "welcome",
+       "bye",
+       "day",
+       "call"
+      ]
+     ],
+     "sample": "Nine four four six, two two one, zero nine eight. Thank you for calling. Goodbye."
+    }
+   ],
+   "end": "That's correct. Thank you. Goodbye."
+  },
+  {
+   "id": "t_raise",
+   "title": "Asking for a pay rise",
+   "ml": "ശമ്പളം കൂട്ടിത്തരാൻ ചോദിക്കാൻ",
+   "group": "Work",
+   "about": "You have worked well for two years, and you want more salary.",
+   "you": "You are the employee",
+   "who": "Manager",
+   "turns": [
+    {
+     "say": "Thanks for coming. You asked for this meeting. What's on your mind?",
+     "task": "Thank your manager, and say you want to talk about your salary.",
+     "keywords": [
+      [
+       "thank"
+      ],
+      [
+       "salary",
+       "pay"
+      ]
+     ],
+     "sample": "Thank you for your time. I'd like to talk about my work and my salary."
+    },
+    {
+     "say": "I see. Tell me why you think it should change.",
+     "task": "Say how long you have worked here, and what new work you do.",
+     "keywords": [
+      [
+       "two",
+       "year",
+       "for"
+      ],
+      [
+       "now",
+       "also",
+       "new",
+       "more",
+       "handle",
+       "lead",
+       "train",
+       "manage"
+      ]
+     ],
+     "sample": "I've been here for two years. I now handle the three biggest clients, and I train the new staff."
+    },
+    {
+     "say": "That's true. Can you give me one result?",
+     "task": "Give one result with a number.",
+     "keywords": [
+      [
+       "percent",
+       "lakh",
+       "customers",
+       "clients",
+       "hours",
+       "days",
+       "sales",
+       "orders",
+       "%"
+      ],
+      [
+       "increased",
+       "reduced",
+       "saved",
+       "grew",
+       "brought",
+       "improved",
+       "finished"
+      ]
+     ],
+     "sample": "Last year I reduced late orders by thirty percent, and two clients increased their orders."
+    },
+    {
+     "say": "Those are good points. What amount do you have in mind?",
+     "task": "Say a figure politely, and give a reason for it.",
+     "keywords": [
+      [
+       "percent",
+       "thousand",
+       "lakh",
+       "%"
+      ],
+      [
+       "because",
+       "based",
+       "market",
+       "similar",
+       "feel",
+       "think",
+       "believe"
+      ]
+     ],
+     "sample": "Based on similar jobs in the city, I think a rise of fifteen percent would be fair."
+    },
+    {
+     "say": "I can't promise that today. The budget is decided next month.",
+     "task": "Say you understand, and ask when you can talk again.",
+     "keywords": [
+      [
+       "understand",
+       "okay",
+       "fine",
+       "see"
+      ],
+      [
+       "when",
+       "could",
+       "can",
+       "next",
+       "again",
+       "meet"
+      ]
+     ],
+     "sample": "I understand. Could we meet again next month, after the budget is decided?"
+    }
+   ],
+   "end": "Yes, let's do that. I'll speak to HR before then."
+  },
+  {
+   "id": "t_hrcall",
+   "title": "The first call from HR",
+   "ml": "HR-ൽ നിന്നുള്ള ആദ്യ ഫോൺ കോൾ",
+   "group": "Getting a job",
+   "about": "A company calls about your job application.",
+   "you": "You are the applicant",
+   "who": "HR person",
+   "turns": [
+    {
+     "say": "Hello, am I speaking to the person who applied for the accounts assistant job?",
+     "task": "Say yes, and give your name.",
+     "keywords": [
+      [
+       "yes",
+       "speaking"
+      ],
+      [
+       "this is",
+       "i'm",
+       "i am",
+       "name"
+      ]
+     ],
+     "sample": "Yes, speaking. This is Anjali Menon."
+    },
+    {
+     "say": "Good. I'm Neha from Greenfield Foods. Is this a good time to talk?",
+     "task": "Say yes and thank her for calling. Or ask for another time politely.",
+     "keywords": [
+      [
+       "yes",
+       "good",
+       "fine",
+       "could",
+       "later"
+      ],
+      [
+       "thank",
+       "call"
+      ]
+     ],
+     "sample": "Yes, it's a good time. Thank you for calling me."
+    },
+    {
+     "say": "Could you tell me a little about yourself?",
+     "task": "Give a short answer: study, work or training, and what you want now.",
+     "keywords": [
+      [
+       "completed",
+       "degree",
+       "bcom",
+       "studied",
+       "graduated",
+       "finished"
+      ],
+      [
+       "worked",
+       "internship",
+       "experience",
+       "course",
+       "training",
+       "project"
+      ],
+      [
+       "looking",
+       "want",
+       "interested",
+       "hope"
+      ]
+     ],
+     "sample": "I completed my BCom last year and did a three-month internship with an auditor. I'm now looking for a full-time accounts job."
+    },
+    {
+     "say": "And why did you apply to us?",
+     "task": "Give one reason about this company or this job.",
+     "keywords": [
+      [
+       "company",
+       "your",
+       "role",
+       "job",
+       "food",
+       "work"
+      ],
+      [
+       "because",
+       "like",
+       "growing",
+       "learn",
+       "interested",
+       "know"
+      ]
+     ],
+     "sample": "I know your company is growing fast in Kerala, and this role would let me learn the full accounting cycle."
+    },
+    {
+     "say": "When could you join, and what salary do you expect?",
+     "task": "Answer both. A range is fine for salary.",
+     "keywords": [
+      [
+       "join",
+       "week",
+       "month",
+       "immediately",
+       "notice",
+       "can start"
+      ],
+      [
+       "salary",
+       "range",
+       "between",
+       "thousand",
+       "lakh",
+       "open",
+       "expect"
+      ]
+     ],
+     "sample": "I can join within two weeks. I expect between twenty and twenty-five thousand, but I'm open to your offer."
+    },
+    {
+     "say": "Thank you. Can you come for an interview on Tuesday at eleven?",
+     "task": "Say yes, repeat the day and time, and ask for the address.",
+     "keywords": [
+      [
+       "tuesday",
+       "yes"
+      ],
+      [
+       "eleven",
+       "11"
+      ],
+      [
+       "address",
+       "where",
+       "location",
+       "office",
+       "send"
+      ]
+     ],
+     "sample": "Yes, Tuesday at eleven is fine. Could you please send me the address?"
+    }
+   ],
+   "end": "I'll mail it to you now. See you on Tuesday."
+  },
+  {
+   "id": "t_reception",
+   "title": "Arriving for an interview",
+   "ml": "ഇന്റർവ്യൂവിന് എത്തുമ്പോൾ റിസപ്ഷനിൽ",
+   "group": "Getting a job",
+   "about": "You are at the reception desk, ten minutes early.",
+   "you": "You are the applicant",
+   "who": "Receptionist",
+   "turns": [
+    {
+     "say": "Good morning. Can I help you?",
+     "task": "Greet, give your name, and say you have an interview.",
+     "keywords": [
+      [
+       "good morning",
+       "hello"
+      ],
+      [
+       "name",
+       "i'm",
+       "i am"
+      ],
+      [
+       "interview"
+      ]
+     ],
+     "sample": "Good morning. My name is Rahul Nair. I have an interview at eleven."
+    },
+    {
+     "say": "Who are you here to see?",
+     "task": "Say the person's name and the job.",
+     "keywords": [
+      [
+       "neha",
+       "mr",
+       "ms",
+       "hr",
+       "manager"
+      ],
+      [
+       "for",
+       "position",
+       "job",
+       "role",
+       "post"
+      ]
+     ],
+     "sample": "I'm here to see Ms Neha from HR. It's for the accounts assistant position."
+    },
+    {
+     "say": "Please fill in this form and take a seat. Did you find us easily?",
+     "task": "Answer in a friendly way with one detail.",
+     "keywords": [
+      [
+       "yes",
+       "thank",
+       "easy",
+       "easily",
+       "found"
+      ],
+      [
+       "map",
+       "bus",
+       "address",
+       "directions",
+       "metro",
+       "clear",
+       "station",
+       "drive"
+      ]
+     ],
+     "sample": "Yes, thank you. The directions in the email were very clear."
+    },
+    {
+     "say": "Good. Would you like some water while you wait?",
+     "task": "Accept or refuse politely.",
+     "keywords": [
+      [
+       "please",
+       "thank",
+       "fine"
+      ],
+      [
+       "yes",
+       "no",
+       "water",
+       "kind",
+       "just"
+      ]
+     ],
+     "sample": "Yes, please. That's very kind of you."
+    },
+    {
+     "say": "Ms Neha is ready for you now. It's the second door on the right.",
+     "task": "Thank them, and repeat where to go.",
+     "keywords": [
+      [
+       "thank"
+      ],
+      [
+       "second",
+       "right",
+       "door"
+      ]
+     ],
+     "sample": "Thank you. The second door on the right. Have a good day."
+    }
+   ],
+   "end": "You're welcome. Good luck!"
+  },
+  {
+   "id": "t_resched",
+   "title": "Changing an interview date",
+   "ml": "ഇന്റർവ്യൂ തീയതി മാറ്റാൻ",
+   "group": "Getting a job",
+   "about": "You have an exam on the day of your interview.",
+   "you": "You are the applicant",
+   "who": "HR person",
+   "turns": [
+    {
+     "say": "Greenfield Foods, HR. Neha speaking.",
+     "task": "Say who you are, and that you have an interview on Tuesday.",
+     "keywords": [
+      [
+       "this is",
+       "i'm",
+       "i am",
+       "name"
+      ],
+      [
+       "interview"
+      ],
+      [
+       "tuesday"
+      ]
+     ],
+     "sample": "Good morning. This is Rahul Nair. I have an interview with you on Tuesday at eleven."
+    },
+    {
+     "say": "Yes, Rahul. Is there a problem?",
+     "task": "Say sorry, and explain that you have an exam that day.",
+     "keywords": [
+      [
+       "sorry",
+       "apologise",
+       "apologize",
+       "afraid"
+      ],
+      [
+       "exam"
+      ]
+     ],
+     "sample": "I'm sorry, but I've just learned that my final exam is on the same day."
+    },
+    {
+     "say": "I see. Do you still want to attend the interview?",
+     "task": "Say yes, you are very interested. Ask for another day.",
+     "keywords": [
+      [
+       "yes",
+       "very",
+       "interested",
+       "definitely",
+       "still"
+      ],
+      [
+       "another",
+       "other",
+       "different",
+       "change",
+       "move",
+       "wednesday",
+       "thursday",
+       "day"
+      ]
+     ],
+     "sample": "Yes, I'm very interested in the job. Would it be possible to come on another day?"
+    },
+    {
+     "say": "We could do Thursday at two, or an online interview on Wednesday evening.",
+     "task": "Choose one and confirm the day and time.",
+     "keywords": [
+      [
+       "thursday",
+       "wednesday"
+      ],
+      [
+       "two",
+       "evening",
+       "2",
+       "online"
+      ]
+     ],
+     "sample": "Thursday at two would be perfect for me."
+    },
+    {
+     "say": "Done. Please bring your certificates.",
+     "task": "Confirm, and thank her for understanding.",
+     "keywords": [
+      [
+       "bring",
+       "certificates",
+       "will",
+       "sure",
+       "certainly"
+      ],
+      [
+       "thank"
+      ]
+     ],
+     "sample": "Certainly, I'll bring them. Thank you for understanding."
+    }
+   ],
+   "end": "No problem. All the best for your exam."
+  },
+  {
+   "id": "t_offer",
+   "title": "Talking about a job offer",
+   "ml": "ജോലി കിട്ടിയ ശേഷം ശമ്പളം സംസാരിക്കാൻ",
+   "group": "Getting a job",
+   "about": "You got the job, but the salary is lower than you hoped.",
+   "you": "You are the applicant",
+   "who": "HR manager",
+   "turns": [
+    {
+     "say": "Good news! We'd like to offer you the job.",
+     "task": "Thank them and show that you are happy.",
+     "keywords": [
+      [
+       "thank"
+      ],
+      [
+       "happy",
+       "great",
+       "glad",
+       "pleased",
+       "excited",
+       "wonderful",
+       "delighted"
+      ]
+     ],
+     "sample": "Thank you so much. I'm really happy to hear that."
+    },
+    {
+     "say": "The salary is three lakh a year. How does that sound?",
+     "task": "Say you like the job. Then say you hoped for a little more.",
+     "keywords": [
+      [
+       "thank",
+       "excited",
+       "interested",
+       "like",
+       "love",
+       "happy",
+       "appreciate"
+      ],
+      [
+       "more",
+       "higher",
+       "hoped",
+       "hoping",
+       "expect",
+       "expected",
+       "bit",
+       "little"
+      ]
+     ],
+     "sample": "I'm very interested in the job. I was hoping for a little more, though."
+    },
+    {
+     "say": "What did you have in mind?",
+     "task": "Give a figure and one reason.",
+     "keywords": [
+      [
+       "lakh",
+       "thousand"
+      ],
+      [
+       "because",
+       "experience",
+       "course",
+       "skill",
+       "similar",
+       "market",
+       "based",
+       "internship"
+      ]
+     ],
+     "sample": "Around three and a half lakh, because I already have a year of experience and I know Tally well."
+    },
+    {
+     "say": "We can offer three lakh thirty thousand, with a review after six months.",
+     "task": "Ask one question about the offer, such as leave, timing or the review.",
+     "keywords": [
+      [
+       "leave",
+       "time",
+       "hours",
+       "review",
+       "insurance",
+       "training",
+       "bonus",
+       "saturday",
+       "working"
+      ],
+      [
+       "what",
+       "how",
+       "is",
+       "are",
+       "does",
+       "could",
+       "will"
+      ]
+     ],
+     "sample": "That sounds reasonable. What are the working hours, and how does the review work?"
+    },
+    {
+     "say": "Nine to six, five days a week. The review is based on your work targets.",
+     "task": "Accept, and ask for the offer in writing, or ask for a day to think.",
+     "keywords": [
+      [
+       "accept",
+       "happy",
+       "yes",
+       "think",
+       "day"
+      ],
+      [
+       "letter",
+       "writing",
+       "email",
+       "mail",
+       "tomorrow"
+      ]
+     ],
+     "sample": "Thank you. I'm happy to accept. Could you please send me the offer letter by email?"
+    }
+   ],
+   "end": "You'll have it this evening. Welcome to the team!"
+  },
+  {
+   "id": "t_resign",
+   "title": "Telling your manager you are leaving",
+   "ml": "ജോലി വിടുന്ന കാര്യം പറയാൻ",
+   "group": "Work",
+   "about": "You have a new job and want to leave on good terms.",
+   "you": "You are the employee",
+   "who": "Manager",
+   "turns": [
+    {
+     "say": "You wanted to speak to me in private?",
+     "task": "Thank your manager, and say you have decided to leave.",
+     "keywords": [
+      [
+       "thank",
+       "time"
+      ],
+      [
+       "decided",
+       "leave",
+       "resign",
+       "leaving"
+      ]
+     ],
+     "sample": "Yes, thank you for your time. I've decided to leave the company."
+    },
+    {
+     "say": "Oh, I'm surprised. May I ask why?",
+     "task": "Give a positive reason. Don't complain.",
+     "keywords": [
+      [
+       "new",
+       "opportunity",
+       "role",
+       "job",
+       "offer",
+       "study",
+       "family"
+      ],
+      [
+       "learn",
+       "grow",
+       "closer",
+       "next",
+       "chance",
+       "career",
+       "different"
+      ]
+     ],
+     "sample": "I've been offered a new role where I can lead a small team. It's a good chance to grow."
+    },
+    {
+     "say": "I understand. Is there anything we could do to make you stay?",
+     "task": "Say no politely, and say what you liked here.",
+     "keywords": [
+      [
+       "thank",
+       "appreciate",
+       "no",
+       "decision",
+       "made up"
+      ],
+      [
+       "learned",
+       "enjoyed",
+       "team",
+       "liked",
+       "grateful"
+      ]
+     ],
+     "sample": "I appreciate that, but I've made my decision. I've learned a lot here, and I enjoyed working with the team."
+    },
+    {
+     "say": "When will your last day be?",
+     "task": "Say your notice period and the last day.",
+     "keywords": [
+      [
+       "month",
+       "notice",
+       "days",
+       "weeks"
+      ],
+      [
+       "last",
+       "until",
+       "on",
+       "till"
+      ]
+     ],
+     "sample": "My notice period is one month, so my last day will be the thirtieth."
+    },
+    {
+     "say": "And what about your work?",
+     "task": "Say how you will hand over your work.",
+     "keywords": [
+      [
+       "hand over",
+       "train",
+       "notes",
+       "share",
+       "document",
+       "finish",
+       "list",
+       "explain"
+      ],
+      [
+       "will",
+       "i'll",
+       "before"
+      ]
+     ],
+     "sample": "I'll finish the current report, write clear notes, and train the person who takes over."
+    }
+   ],
+   "end": "Thank you. That's very professional. We'll be sorry to see you go."
+  }
+ ],
+ "skills": [
+  {
+   "id": "k_comm",
+   "title": "Communication",
+   "cues": [
+    "communication",
+    "communicate",
+    "communicator",
+    "verbal and written",
+    "interpersonal",
+    "fluent",
+    "spoken english"
+   ],
+   "questions": [
+    {
+     "q": "How do you make sure people understand you at work?",
+     "checks": "Can you explain things clearly and check that you were understood?",
+     "plan": [
+      "Say who you explain things to",
+      "Describe how you keep it simple",
+      "Say how you check",
+      "Give one example"
+     ],
+     "keywords": [
+      [
+       "simple",
+       "clear",
+       "short"
+      ],
+      [
+       "check",
+       "ask",
+       "question",
+       "repeat"
+      ],
+      [
+       "example",
+       "when",
+       "once",
+       "last"
+      ]
+     ],
+     "sample": "I keep my message short and use simple words. After I explain something, I ask the other person to tell me the next step. When I trained two new students for our college event, I also wrote a short list, and nobody missed a task.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_team",
+   "title": "Teamwork",
+   "cues": [
+    "team player",
+    "teamwork",
+    "work in a team",
+    "cross-functional",
+    "collaborate",
+    "collaboration",
+    "collaborative"
+   ],
+   "questions": [
+    {
+     "q": "What is your usual role when you work in a team?",
+     "checks": "Do you help the group, and do you know your own part in it?",
+     "plan": [
+      "Name your usual role",
+      "Say what you do for others",
+      "Give one example",
+      "Say what came of it"
+     ],
+     "keywords": [
+      [
+       "role",
+       "usually",
+       "part"
+      ],
+      [
+       "help",
+       "support",
+       "share",
+       "listen"
+      ],
+      [
+       "project",
+       "finished",
+       "result",
+       "together"
+      ]
+     ],
+     "sample": "I'm usually the person who keeps track of the work. I make a shared list, ask each person what they need, and help anyone who is stuck. In my final year project, this helped five of us finish two days early.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_lead",
+   "title": "Leadership",
+   "field": "manager",
+   "cues": [
+    "leadership",
+    "team lead",
+    "team leader",
+    "lead a team",
+    "supervise",
+    "supervisor",
+    "manage a team",
+    "people management",
+    "mentor"
+   ],
+   "questions": [
+    {
+     "q": "How would you lead a team that has more experience than you?",
+     "checks": "Are you confident without being proud?",
+     "plan": [
+      "Show respect for their experience",
+      "Say what you bring",
+      "Explain how you decide",
+      "Explain how you support them"
+     ],
+     "keywords": [
+      [
+       "respect",
+       "listen",
+       "learn",
+       "experience"
+      ],
+      [
+       "decide",
+       "decision",
+       "goal",
+       "plan",
+       "clear"
+      ],
+      [
+       "support",
+       "help",
+       "remove",
+       "thank",
+       "credit"
+      ]
+     ],
+     "sample": "I would start by listening, because their experience is valuable. My part is to set a clear goal, remove problems and make sure the work is shared fairly. When we disagree, I would hear every view, take a decision and explain the reason for it.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_problem",
+   "title": "Problem solving",
+   "cues": [
+    "problem solving",
+    "problem-solving",
+    "analytical",
+    "troubleshoot",
+    "troubleshooting",
+    "critical thinking"
+   ],
+   "questions": [
+    {
+     "q": "How do you solve a problem that you have never seen before?",
+     "checks": "Do you think in steps instead of guessing?",
+     "plan": [
+      "Understand the problem",
+      "Look for the cause",
+      "Try the simplest answer",
+      "Check the result"
+     ],
+     "keywords": [
+      [
+       "understand",
+       "find out",
+       "question",
+       "what changed"
+      ],
+      [
+       "cause",
+       "why",
+       "reason",
+       "small",
+       "parts"
+      ],
+      [
+       "try",
+       "test",
+       "check"
+      ]
+     ],
+     "sample": "First I find out exactly what is wrong and what changed. Then I divide the problem into small parts and look for the cause. I try the simplest answer first and check the result. If I'm still stuck after an hour, I ask someone, and I tell them what I have already tried.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_time",
+   "title": "Time management",
+   "cues": [
+    "time management",
+    "deadline",
+    "deadlines",
+    "multitask",
+    "multitasking",
+    "multi-tasking",
+    "prioritise",
+    "prioritize",
+    "prioritisation",
+    "prioritization"
+   ],
+   "questions": [
+    {
+     "q": "How do you plan your day when you have many tasks?",
+     "checks": "Can you choose what comes first?",
+     "plan": [
+      "Make a list",
+      "Decide what is urgent and important",
+      "Protect time for big work",
+      "Tell people early if something will be late"
+     ],
+     "keywords": [
+      [
+       "list",
+       "plan",
+       "write"
+      ],
+      [
+       "first",
+       "urgent",
+       "important",
+       "deadline"
+      ],
+      [
+       "tell",
+       "finish",
+       "check",
+       "late"
+      ]
+     ],
+     "sample": "Every morning I write a list and mark what is urgent and what is important. I do the hardest task first, when I'm fresh, and answer messages at fixed times. If I see that something will be late, I tell the person early and suggest a new time.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_pressure",
+   "title": "Working under pressure",
+   "cues": [
+    "under pressure",
+    "fast-paced",
+    "fast paced",
+    "high-pressure",
+    "tight deadlines"
+   ],
+   "questions": [
+    {
+     "q": "How do you stay calm when the work is very busy?",
+     "checks": "Can you keep your quality when there is stress?",
+     "plan": [
+      "Say what helps you stay calm",
+      "Describe your steps",
+      "Give one real example"
+     ],
+     "keywords": [
+      [
+       "calm",
+       "breathe",
+       "pause",
+       "focus"
+      ],
+      [
+       "one",
+       "step",
+       "list",
+       "first"
+      ],
+      [
+       "when",
+       "during",
+       "last",
+       "exam",
+       "festival",
+       "season"
+      ]
+     ],
+     "sample": "I focus on one step at a time. During the festival season at my last shop, we had a long line all day. I kept a short list, served one customer at a time and asked for help early. We finished the day without a single billing mistake.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_detail",
+   "title": "Attention to detail",
+   "cues": [
+    "attention to detail",
+    "detail-oriented",
+    "detail oriented",
+    "accuracy",
+    "accurate"
+   ],
+   "questions": [
+    {
+     "q": "How do you make sure your work has no mistakes?",
+     "checks": "Do you check your work in a regular way?",
+     "plan": [
+      "Say why accuracy matters",
+      "Describe how you check",
+      "Give one example of a mistake you caught"
+     ],
+     "keywords": [
+      [
+       "check",
+       "read",
+       "compare",
+       "review"
+      ],
+      [
+       "twice",
+       "list",
+       "again",
+       "break",
+       "fresh"
+      ],
+      [
+       "found",
+       "caught",
+       "example",
+       "once",
+       "when"
+      ]
+     ],
+     "sample": "I check my work twice. I read it once for the meaning and once for the numbers and names, after a short break. Once I compared a bill with the order and found that one item was counted two times, so we corrected it before it went to the customer.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_learn",
+   "title": "Learning quickly",
+   "cues": [
+    "quick learner",
+    "fast learner",
+    "willingness to learn",
+    "eager to learn",
+    "willing to learn",
+    "self-motivated",
+    "self motivated"
+   ],
+   "questions": [
+    {
+     "q": "Tell me how you learned something new by yourself.",
+     "checks": "Will you grow without being pushed?",
+     "plan": [
+      "Say what you learned and why",
+      "Describe how you studied",
+      "Say how you practised",
+      "Say what you can do now"
+     ],
+     "keywords": [
+      [
+       "learned",
+       "learn"
+      ],
+      [
+       "video",
+       "course",
+       "book",
+       "practised",
+       "practice",
+       "every day"
+      ],
+      [
+       "now",
+       "can",
+       "able",
+       "result"
+      ]
+     ],
+     "sample": "Last year I learned Excel by myself, because every job advertisement asked for it. I watched a free course for thirty minutes every day and practised with my family's monthly expenses. Now I can use formulas and charts, and I made a budget sheet that we still use.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_shift",
+   "title": "Shift work",
+   "cues": [
+    "rotational shift",
+    "rotational shifts",
+    "night shift",
+    "night shifts",
+    "shift work",
+    "flexible hours",
+    "flexible timings",
+    "weekends"
+   ],
+   "questions": [
+    {
+     "q": "Are you comfortable working in shifts or on weekends?",
+     "checks": "Is your answer honest, and have you thought about it?",
+     "plan": [
+      "Answer directly",
+      "Say how you will manage",
+      "Mention any limit honestly"
+     ],
+     "keywords": [
+      [
+       "yes",
+       "comfortable",
+       "fine",
+       "ready"
+      ],
+      [
+       "sleep",
+       "travel",
+       "plan",
+       "family",
+       "health"
+      ],
+      [
+       "week",
+       "shift",
+       "night",
+       "notice",
+       "month"
+      ]
+     ],
+     "sample": "Yes, I'm comfortable with shifts. I live thirty minutes away and I have my own transport, so late hours are not a problem. I would plan my sleep carefully in a night week. If I know the schedule a week before, I can plan my family duties around it.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_travel",
+   "title": "Travel",
+   "cues": [
+    "willing to travel",
+    "travel extensively",
+    "field work",
+    "extensive travel",
+    "field job"
+   ],
+   "questions": [
+    {
+     "q": "This job needs a lot of travel. How do you feel about that?",
+     "checks": "Will you really be able to do it?",
+     "plan": [
+      "Answer clearly",
+      "Give a reason why it suits you",
+      "Say how you will stay organised"
+     ],
+     "keywords": [
+      [
+       "travel",
+       "trip"
+      ],
+      [
+       "like",
+       "enjoy",
+       "comfortable",
+       "happy"
+      ],
+      [
+       "plan",
+       "report",
+       "route",
+       "time",
+       "organised"
+      ]
+     ],
+     "sample": "I'm happy to travel. I like meeting people face to face, and I have a two-wheeler and a valid licence. I would plan my route the evening before, so that I visit nearby places together, and send my report from my phone at the end of each day.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_email",
+   "title": "Email and reports",
+   "field": "people",
+   "cues": [
+    "email etiquette",
+    "business writing",
+    "written communication",
+    "report writing",
+    "drafting",
+    "correspondence"
+   ],
+   "questions": [
+    {
+     "q": "How do you write an email to a client about a problem?",
+     "checks": "Can you be clear, honest and polite in writing?",
+     "plan": [
+      "Clear subject line",
+      "Say the problem early",
+      "Say what you are doing",
+      "Give the next step and a date"
+     ],
+     "keywords": [
+      [
+       "subject",
+       "short",
+       "clear"
+      ],
+      [
+       "sorry",
+       "problem",
+       "honest",
+       "explain"
+      ],
+      [
+       "next",
+       "date",
+       "when",
+       "will"
+      ]
+     ],
+     "sample": "I write a clear subject line and say the problem in the first two lines. I apologise once, explain what we are doing about it, and give a date for the next update. I keep it short, and I read it aloud before I send it, to check that the tone is polite.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_office",
+   "title": "MS Office",
+   "field": "people",
+   "cues": [
+    "MS Office",
+    "Microsoft Office",
+    "ms office",
+    "ms-office",
+    "PowerPoint",
+    "Powerpoint",
+    "MS Word",
+    "Google Sheets",
+    "computer knowledge",
+    "basic computer"
+   ],
+   "questions": [
+    {
+     "q": "Which office programs do you use, and what have you made with them?",
+     "checks": "Can you really use them, or are they only on your resume?",
+     "plan": [
+      "Name the programs",
+      "Say what you made in each",
+      "Mention one feature you use well"
+     ],
+     "keywords": [
+      [
+       "word",
+       "excel",
+       "sheets",
+       "powerpoint",
+       "docs"
+      ],
+      [
+       "made",
+       "prepared",
+       "created",
+       "wrote",
+       "used"
+      ],
+      [
+       "table",
+       "chart",
+       "slides",
+       "format",
+       "formula"
+      ]
+     ],
+     "sample": "I use Word, Excel and PowerPoint. In my last year at college, I wrote a forty-page report in Word with a contents table, prepared the charts in Excel, and made the slides for our presentation. I also use Google Docs when several people work on one file.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_excel",
+   "title": "Excel",
+   "field": "data",
+   "cues": [
+    "Excel",
+    "EXCEL",
+    "VLOOKUP",
+    "pivot table",
+    "pivot tables",
+    "spreadsheets"
+   ],
+   "questions": [
+    {
+     "q": "How have you used Excel to save time?",
+     "checks": "Do you know more than typing numbers into cells?",
+     "plan": [
+      "Describe the task",
+      "Name the formulas or tools",
+      "Say how much time you saved"
+     ],
+     "keywords": [
+      [
+       "formula",
+       "pivot",
+       "vlookup",
+       "lookup",
+       "filter",
+       "sum"
+      ],
+      [
+       "sheet",
+       "data",
+       "list",
+       "report",
+       "table"
+      ],
+      [
+       "time",
+       "hour",
+       "minutes",
+       "faster",
+       "saved"
+      ]
+     ],
+     "sample": "In my internship, we copied sales figures by hand every Friday. I made a sheet with a pivot table and a lookup formula, so we only had to paste the new data. The report used to take two hours, and after that it took about ten minutes.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_tally",
+   "title": "Tally and accounting software",
+   "field": "finance",
+   "cues": [
+    "Tally",
+    "TALLY",
+    "Tally Prime",
+    "QuickBooks",
+    "Zoho Books",
+    "accounting software"
+   ],
+   "questions": [
+    {
+     "q": "What have you done in Tally or other accounting software?",
+     "checks": "Do you have practical experience, and not only a certificate?",
+     "plan": [
+      "Name the software",
+      "List the entries you made",
+      "Say how you checked your work"
+     ],
+     "keywords": [
+      [
+       "tally",
+       "zoho",
+       "quickbooks",
+       "software"
+      ],
+      [
+       "entries",
+       "voucher",
+       "purchase",
+       "sales",
+       "ledger"
+      ],
+      [
+       "bank",
+       "check",
+       "match",
+       "report",
+       "balance"
+      ]
+     ],
+     "sample": "I've used Tally Prime for six months. I entered purchase, sales and payment vouchers every day, and I created ledgers for new suppliers. At the end of each week, I matched the bank statement with our entries, and I corrected any difference before the senior accountant saw the report.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_gst",
+   "title": "GST and tax",
+   "field": "finance",
+   "cues": [
+    "GST",
+    "gst",
+    "income tax",
+    "TDS",
+    "tax filing",
+    "taxation"
+   ],
+   "questions": [
+    {
+     "q": "Can you explain GST to a small shop owner in simple words?",
+     "checks": "Do you understand it well enough to explain it?",
+     "plan": [
+      "Say what it is",
+      "Explain what the shop collects",
+      "Explain what the shop can take away",
+      "Mention returns"
+     ],
+     "keywords": [
+      [
+       "tax"
+      ],
+      [
+       "collect",
+       "customer",
+       "sale"
+      ],
+      [
+       "paid",
+       "credit",
+       "purchase",
+       "subtract"
+      ],
+      [
+       "return",
+       "file",
+       "month",
+       "government"
+      ]
+     ],
+     "sample": "GST is a tax on goods and services. When you sell something, you collect the tax from the customer. You have also paid tax on the things you bought, so you subtract that amount and pay only the rest to the government. You report both in a return, usually every month or quarter.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_account",
+   "title": "Accounting",
+   "field": "finance",
+   "cues": [
+    "accountant",
+    "accounts assistant",
+    "accounting",
+    "bookkeeping",
+    "book keeping",
+    "reconciliation",
+    "accounts payable",
+    "accounts receivable",
+    "ledger"
+   ],
+   "questions": [
+    {
+     "q": "What would you do if the accounts did not match at the end of the month?",
+     "checks": "Are you careful and honest with numbers?",
+     "plan": [
+      "Stay calm and note the difference",
+      "Check the likely causes",
+      "Go through the entries",
+      "Report it honestly"
+     ],
+     "keywords": [
+      [
+       "difference",
+       "amount"
+      ],
+      [
+       "check",
+       "compare",
+       "look"
+      ],
+      [
+       "entry",
+       "entries",
+       "bank",
+       "bill"
+      ],
+      [
+       "tell",
+       "report",
+       "inform",
+       "senior"
+      ]
+     ],
+     "sample": "First I would note the exact difference, because the amount often gives a clue. I would check for a missed entry, a bill entered two times, or two digits in the wrong order. Then I would compare the bank statement line by line. If I still couldn't find it, I would tell my senior and never hide it.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_bank",
+   "title": "Banking",
+   "field": "finance",
+   "cues": [
+    "banking",
+    "KYC",
+    "loan",
+    "loans",
+    "bank branch",
+    "credit card",
+    "teller",
+    "NBFC"
+   ],
+   "questions": [
+    {
+     "q": "A customer wants a loan but does not have the right documents. What do you say?",
+     "checks": "Can you follow the rules and still be helpful?",
+     "plan": [
+      "Show that you understand",
+      "Explain the rule simply",
+      "Tell them what they can bring",
+      "Offer the next step"
+     ],
+     "keywords": [
+      [
+       "understand",
+       "sorry"
+      ],
+      [
+       "rule",
+       "need",
+       "document",
+       "required"
+      ],
+      [
+       "bring",
+       "instead",
+       "list",
+       "alternative"
+      ],
+      [
+       "help",
+       "next",
+       "call",
+       "again"
+      ]
+     ],
+     "sample": "I would tell the customer that I understand they need the money soon. Then I would explain that the bank needs the documents by rule, and that I can't skip it. I'd write a short list of what to bring, including any other papers we accept, and offer a time to come back.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_sales",
+   "title": "Sales",
+   "field": "sales",
+   "cues": [
+    "sales",
+    "selling",
+    "sales target",
+    "targets",
+    "lead generation",
+    "cold calling",
+    "business development",
+    "telecaller",
+    "telecalling"
+   ],
+   "questions": [
+    {
+     "q": "How do you talk to a customer who says, “It is too expensive”?",
+     "checks": "Can you sell value without pushing?",
+     "plan": [
+      "Agree that price matters",
+      "Ask what they compare it with",
+      "Show the value",
+      "Offer a choice"
+     ],
+     "keywords": [
+      [
+       "understand",
+       "agree",
+       "price"
+      ],
+      [
+       "ask",
+       "compare",
+       "need",
+       "question"
+      ],
+      [
+       "value",
+       "save",
+       "quality",
+       "last",
+       "warranty"
+      ],
+      [
+       "offer",
+       "option",
+       "smaller",
+       "choice"
+      ]
+     ],
+     "sample": "I say that I understand, because price matters to everyone. Then I ask what they are comparing it with and what they need most. If our product lasts longer or saves money every month, I show that with numbers. If it is still too much, I offer a smaller option instead of pushing.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_market",
+   "title": "Digital marketing",
+   "field": "sales",
+   "cues": [
+    "digital marketing",
+    "SEO",
+    "social media",
+    "Google Ads",
+    "content marketing",
+    "Instagram",
+    "campaigns",
+    "campaign"
+   ],
+   "questions": [
+    {
+     "q": "How would you promote a small local shop online?",
+     "checks": "Can you plan simple steps and measure them?",
+     "plan": [
+      "Find out who the customers are",
+      "Choose one or two places",
+      "Say what you would post",
+      "Say how you would measure it"
+     ],
+     "keywords": [
+      [
+       "customers",
+       "people",
+       "audience"
+      ],
+      [
+       "instagram",
+       "google",
+       "whatsapp",
+       "facebook",
+       "maps"
+      ],
+      [
+       "post",
+       "photo",
+       "video",
+       "offer"
+      ],
+      [
+       "measure",
+       "number",
+       "calls",
+       "visits",
+       "result"
+      ]
+     ],
+     "sample": "I'd first ask who the customers are and where they live. I would put the shop on Google Maps with good photos and ask happy customers for reviews. Then I'd post three short videos a week on Instagram. After a month, I would compare the number of calls and visits, and keep what worked.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_customer",
+   "title": "Customer service",
+   "field": "customer",
+   "cues": [
+    "customer service",
+    "customer support",
+    "customer care",
+    "customer satisfaction",
+    "client servicing",
+    "BPO",
+    "call centre",
+    "call center",
+    "voice process"
+   ],
+   "questions": [
+    {
+     "q": "What makes a customer come back to the same company?",
+     "checks": "Do you see it from the customer's side?",
+     "plan": [
+      "Say what a customer wants",
+      "Describe how you treat them",
+      "Give an example from your life or work"
+     ],
+     "keywords": [
+      [
+       "listen",
+       "understand"
+      ],
+      [
+       "solve",
+       "help",
+       "quick",
+       "answer"
+      ],
+      [
+       "honest",
+       "promise",
+       "polite",
+       "respect"
+      ],
+      [
+       "example",
+       "once",
+       "when",
+       "shop"
+      ]
+     ],
+     "sample": "People come back when they leave with an answer and not with a new problem. I listen fully, say clearly what I can do, and keep my promise. Once a shop called me back the next day, only to ask if my phone was working. I still go to that shop.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_negotiate",
+   "title": "Negotiation",
+   "field": "sales",
+   "cues": [
+    "negotiation",
+    "negotiate",
+    "negotiating",
+    "vendor management",
+    "procurement",
+    "purchasing"
+   ],
+   "questions": [
+    {
+     "q": "How do you prepare before you negotiate a price?",
+     "checks": "Do you plan, or do you only hope?",
+     "plan": [
+      "Find the market price",
+      "Decide your best and lowest result",
+      "Think about what the other side needs",
+      "Keep the relationship good"
+     ],
+     "keywords": [
+      [
+       "price",
+       "market",
+       "compare",
+       "quote"
+      ],
+      [
+       "limit",
+       "lowest",
+       "maximum",
+       "decide"
+      ],
+      [
+       "need",
+       "want",
+       "other side",
+       "they"
+      ],
+      [
+       "relationship",
+       "both",
+       "fair",
+       "long"
+      ]
+     ],
+     "sample": "I collect at least three quotes, so that I know the market price. I decide my best result and my limit before the meeting. I also think about what the other side needs, because quick payment or a longer contract may matter more to them than the price. I want a result that is fair to both.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_stock",
+   "title": "Stock and logistics",
+   "field": "sales",
+   "cues": [
+    "inventory",
+    "stock",
+    "warehouse",
+    "logistics",
+    "supply chain",
+    "store keeper",
+    "storekeeper",
+    "dispatch"
+   ],
+   "questions": [
+    {
+     "q": "How would you find out why stock is missing?",
+     "checks": "Are you methodical and fair?",
+     "plan": [
+      "Count again",
+      "Compare with the records",
+      "Look for the pattern",
+      "Suggest a way to stop it"
+     ],
+     "keywords": [
+      [
+       "count",
+       "check"
+      ],
+      [
+       "record",
+       "bill",
+       "system",
+       "entry"
+      ],
+      [
+       "when",
+       "pattern",
+       "who",
+       "which"
+      ],
+      [
+       "stop",
+       "prevent",
+       "every week",
+       "future"
+      ]
+     ],
+     "sample": "I would count the items again with another person and compare the number with the purchase and sales records. Then I'd look for a pattern, such as one item or one day of the week. Often it is a missed entry and not a theft. After that, I'd suggest a short count every week.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_recruit",
+   "title": "Recruitment and HR",
+   "field": "people",
+   "cues": [
+    "recruitment",
+    "recruiter",
+    "recruiting",
+    "talent acquisition",
+    "onboarding",
+    "payroll",
+    "screening",
+    "HR executive",
+    "HR operations"
+   ],
+   "questions": [
+    {
+     "q": "How would you find good people for a job that is hard to fill?",
+     "checks": "Do you know more ways than posting an advertisement?",
+     "plan": [
+      "Understand the job first",
+      "Say where you would look",
+      "Say how you would screen",
+      "Keep candidates informed"
+     ],
+     "keywords": [
+      [
+       "manager",
+       "understand",
+       "need",
+       "skills"
+      ],
+      [
+       "referral",
+       "linkedin",
+       "college",
+       "portal",
+       "network"
+      ],
+      [
+       "call",
+       "screen",
+       "test",
+       "interview"
+      ],
+      [
+       "inform",
+       "reply",
+       "update",
+       "feedback"
+      ]
+     ],
+     "sample": "I'd first sit with the manager and agree on the three skills that really matter. Then I would ask our own staff for referrals and search on LinkedIn and job portals. I'd do a short phone call before the interview, and reply to every candidate, because people remember how they were treated.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_teach",
+   "title": "Teaching",
+   "field": "teaching",
+   "cues": [
+    "teacher",
+    "teaching",
+    "tutor",
+    "lesson plan",
+    "classroom",
+    "trainer",
+    "students",
+    "faculty",
+    "B.Ed"
+   ],
+   "questions": [
+    {
+     "q": "How do you help a student who is falling behind?",
+     "checks": "Do you look for the reason before you act?",
+     "plan": [
+      "Find the reason",
+      "Make a small plan",
+      "Use a different way of explaining",
+      "Talk to the parents",
+      "Check again"
+     ],
+     "keywords": [
+      [
+       "reason",
+       "why",
+       "find",
+       "ask"
+      ],
+      [
+       "small",
+       "step",
+       "plan",
+       "extra",
+       "practice"
+      ],
+      [
+       "parent",
+       "talk",
+       "encourage",
+       "praise"
+      ],
+      [
+       "check",
+       "week",
+       "progress",
+       "again"
+      ]
+     ],
+     "sample": "I would talk to the student alone and find out the reason, because it may be the subject, the language or a problem at home. Then I'd give small daily practice with examples from real life, and praise each step. I would inform the parents and check the progress every week.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_nurse",
+   "title": "Patient care",
+   "field": "health",
+   "cues": [
+    "nurse",
+    "nursing",
+    "patient care",
+    "patients",
+    "GNM",
+    "BSc Nursing",
+    "clinical",
+    "ICU",
+    "staff nurse",
+    "caregiver"
+   ],
+   "questions": [
+    {
+     "q": "How do you calm a patient who is afraid?",
+     "checks": "Are you kind as well as skilled?",
+     "plan": [
+      "Go close and introduce yourself",
+      "Listen",
+      "Explain simply",
+      "Stay honest",
+      "Tell the doctor if needed"
+     ],
+     "keywords": [
+      [
+       "name",
+       "introduce",
+       "sit",
+       "smile"
+      ],
+      [
+       "listen",
+       "ask",
+       "afraid",
+       "worry"
+      ],
+      [
+       "explain",
+       "simple",
+       "words",
+       "step"
+      ],
+      [
+       "honest",
+       "doctor",
+       "stay",
+       "check"
+      ]
+     ],
+     "sample": "I sit beside the patient, say my name and ask what worries them most. I listen without hurrying. Then I explain in simple words what we are going to do and how long it will take. I never promise that it won't hurt if it will. I also tell the doctor about any serious worry.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_hotel",
+   "title": "Front office and hospitality",
+   "field": "hospitality",
+   "cues": [
+    "front office",
+    "front desk",
+    "hotel",
+    "hospitality",
+    "guest",
+    "guests",
+    "receptionist",
+    "housekeeping",
+    "F&B",
+    "restaurant"
+   ],
+   "questions": [
+    {
+     "q": "How do you handle a guest who complains about the room?",
+     "checks": "Do you act quickly and take responsibility?",
+     "plan": [
+      "Apologise",
+      "Act at once",
+      "Offer another room",
+      "Follow up later",
+      "Tell the team"
+     ],
+     "keywords": [
+      [
+       "sorry",
+       "apologise",
+       "apologize"
+      ],
+      [
+       "change",
+       "another",
+       "clean",
+       "room"
+      ],
+      [
+       "call",
+       "check",
+       "follow",
+       "later"
+      ],
+      [
+       "team",
+       "housekeeping",
+       "record",
+       "again"
+      ]
+     ],
+     "sample": "I would apologise at once and thank the guest for telling me. I'd offer another room, or send housekeeping within five minutes, whichever the guest prefers. Half an hour later, I would call to check that everything is fine. Then I'd record it, so that the team can stop it from happening again.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_data",
+   "title": "Data analysis",
+   "field": "data",
+   "cues": [
+    "data analysis",
+    "data analyst",
+    "Power BI",
+    "Tableau",
+    "analytics",
+    "dashboard",
+    "dashboards",
+    "data-driven"
+   ],
+   "questions": [
+    {
+     "q": "Tell me about a time when data changed your mind.",
+     "checks": "Do you follow the numbers, even when they surprise you?",
+     "plan": [
+      "Say what you believed",
+      "Say what data you looked at",
+      "Say what it showed",
+      "Say what you did"
+     ],
+     "keywords": [
+      [
+       "thought",
+       "believed",
+       "expected"
+      ],
+      [
+       "data",
+       "numbers",
+       "sales",
+       "survey",
+       "chart"
+      ],
+      [
+       "showed",
+       "found",
+       "saw"
+      ],
+      [
+       "changed",
+       "decided",
+       "stopped",
+       "instead"
+      ]
+     ],
+     "sample": "I thought that our college club was getting fewer visitors because of our posters. I looked at the numbers for three months, and they showed that people stopped coming on exam weeks only. So we kept the same posters and changed the dates instead, and more people came to the next two events.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_entry",
+   "title": "Data entry",
+   "field": "data",
+   "cues": [
+    "data entry",
+    "typing speed",
+    "typing",
+    "back office",
+    "back-office",
+    "MIS"
+   ],
+   "questions": [
+    {
+     "q": "How do you keep both speed and accuracy in data entry?",
+     "checks": "Do you know that a fast mistake is still a mistake?",
+     "plan": [
+      "Say your speed honestly",
+      "Describe your method",
+      "Say how you check",
+      "Say how you rest"
+     ],
+     "keywords": [
+      [
+       "speed",
+       "words",
+       "minute",
+       "fast"
+      ],
+      [
+       "accuracy",
+       "correct",
+       "mistake",
+       "error"
+      ],
+      [
+       "check",
+       "total",
+       "compare",
+       "sample"
+      ],
+      [
+       "break",
+       "rest",
+       "shortcut",
+       "keyboard"
+      ]
+     ],
+     "sample": "I type about forty words a minute, and I use the keyboard more than the mouse. I enter the data in small groups and check the total of each group against the paper. I take a two-minute break every hour, because most of my mistakes come when I'm tired.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_sql",
+   "title": "SQL and databases",
+   "field": "data",
+   "cues": [
+    "SQL",
+    "MySQL",
+    "PostgreSQL",
+    "Oracle",
+    "database",
+    "databases",
+    "MongoDB"
+   ],
+   "questions": [
+    {
+     "q": "How would you make a slow database query faster?",
+     "checks": "Do you measure first, and know the usual causes?",
+     "plan": [
+      "Measure it",
+      "Look at the plan",
+      "Check the indexes",
+      "Read less data",
+      "Measure again"
+     ],
+     "keywords": [
+      [
+       "measure",
+       "time",
+       "plan",
+       "explain"
+      ],
+      [
+       "index"
+      ],
+      [
+       "columns",
+       "rows",
+       "less",
+       "filter",
+       "join"
+      ],
+      [
+       "again",
+       "compare",
+       "result"
+      ]
+     ],
+     "sample": "I would first measure it and look at the query plan, to see where the time goes. Often an index is missing on a column that we filter or join on. I'd also select only the columns that we need, and reduce the rows early. Then I would measure it again with real data to prove that it helped.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_python",
+   "title": "Python",
+   "field": "software",
+   "cues": [
+    "Python",
+    "PYTHON",
+    "Django",
+    "Flask",
+    "pandas"
+   ],
+   "questions": [
+    {
+     "q": "What have you built with Python, and what was difficult?",
+     "checks": "Is your knowledge practical?",
+     "plan": [
+      "Say what you built",
+      "Say who used it",
+      "Explain one difficulty",
+      "Say how you solved it"
+     ],
+     "keywords": [
+      [
+       "built",
+       "wrote",
+       "made",
+       "script"
+      ],
+      [
+       "file",
+       "data",
+       "website",
+       "api",
+       "report"
+      ],
+      [
+       "difficult",
+       "problem",
+       "slow",
+       "error"
+      ],
+      [
+       "solved",
+       "fixed",
+       "learned",
+       "changed"
+      ]
+     ],
+     "sample": "I wrote a small script that reads the attendance files of our department and sends one report. The difficult part was that every teacher used a different date style. I wrote a function to read all of them, with tests for each style. It now saves our office about two hours a month.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_java",
+   "title": "Java and object-oriented code",
+   "field": "software",
+   "cues": [
+    "Java",
+    "JAVA",
+    "Spring Boot",
+    "Spring",
+    "C#",
+    ".NET",
+    "OOP",
+    "object oriented",
+    "object-oriented"
+   ],
+   "questions": [
+    {
+     "q": "How would you explain a class and an object to a beginner?",
+     "checks": "Do you understand the idea well enough to teach it?",
+     "plan": [
+      "Use a picture from daily life",
+      "Say what a class is",
+      "Say what an object is",
+      "Connect it to code"
+     ],
+     "keywords": [
+      [
+       "class"
+      ],
+      [
+       "object"
+      ],
+      [
+       "plan",
+       "design",
+       "example",
+       "house",
+       "car",
+       "recipe"
+      ],
+      [
+       "code",
+       "data",
+       "method",
+       "variable",
+       "program"
+      ]
+     ],
+     "sample": "A class is like the plan of a house, and an object is a real house built from that plan. From one plan you can build many houses, each with its own colour. In code, a class such as Student describes the data and the methods, and each object holds the details of one real student.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_web",
+   "title": "Web development",
+   "field": "software",
+   "cues": [
+    "JavaScript",
+    "Javascript",
+    "React",
+    "Angular",
+    "Node.js",
+    "HTML",
+    "CSS",
+    "front-end",
+    "frontend",
+    "front end developer",
+    "full stack",
+    "web development",
+    "PHP",
+    "WordPress"
+   ],
+   "questions": [
+    {
+     "q": "A web page is slow on a phone. How would you find the reason?",
+     "checks": "Do you look for evidence before changing code?",
+     "plan": [
+      "Measure on a real phone",
+      "Look at what loads",
+      "Check images and scripts",
+      "Fix the biggest cause first"
+     ],
+     "keywords": [
+      [
+       "measure",
+       "test",
+       "tools",
+       "network"
+      ],
+      [
+       "image",
+       "images",
+       "script",
+       "files"
+      ],
+      [
+       "phone",
+       "connection",
+       "slow"
+      ],
+      [
+       "first",
+       "biggest",
+       "reduce",
+       "smaller",
+       "load"
+      ]
+     ],
+     "sample": "I would open the page on a real phone with a slow connection, and look at the network tab to see which files take the most time. Large images are often the cause, so I would make them smaller and load them only when needed. I'd fix the biggest cause first, and then measure again.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_git",
+   "title": "Git and working with code in a team",
+   "field": "software",
+   "cues": [
+    "Git",
+    "GitHub",
+    "GitLab",
+    "version control",
+    "code review",
+    "code reviews",
+    "CI/CD"
+   ],
+   "questions": [
+    {
+     "q": "How do you react when someone finds many problems in your code?",
+     "checks": "Can you take feedback without taking it personally?",
+     "plan": [
+      "Say how you see reviews",
+      "Describe what you do",
+      "Give an example",
+      "Say what you learned"
+     ],
+     "keywords": [
+      [
+       "review",
+       "feedback",
+       "comment"
+      ],
+      [
+       "thank",
+       "learn",
+       "better",
+       "help"
+      ],
+      [
+       "ask",
+       "reason",
+       "fix",
+       "change"
+      ],
+      [
+       "example",
+       "once",
+       "first",
+       "last"
+      ]
+     ],
+     "sample": "I see a review as free training. I read all the comments first, thank the person, and ask for the reason if I don't agree. In my first project, a senior left twelve comments on my code, mostly about names. I fixed them in an hour, and I still follow those rules today.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_cloud",
+   "title": "Cloud and DevOps",
+   "field": "support",
+   "cues": [
+    "AWS",
+    "Azure",
+    "Google Cloud",
+    "GCP",
+    "cloud",
+    "Docker",
+    "Kubernetes",
+    "DevOps"
+   ],
+   "questions": [
+    {
+     "q": "What is the cloud, and when would you not use it?",
+     "checks": "Can you see both sides?",
+     "plan": [
+      "Say what it is simply",
+      "Give the main benefit",
+      "Say when it does not fit",
+      "End with your rule"
+     ],
+     "keywords": [
+      [
+       "rent",
+       "server",
+       "servers",
+       "internet"
+      ],
+      [
+       "pay",
+       "scale",
+       "quick",
+       "grow"
+      ],
+      [
+       "not",
+       "cost",
+       "law",
+       "data",
+       "steady"
+      ],
+      [
+       "depends",
+       "choose",
+       "check",
+       "compare"
+      ]
+     ],
+     "sample": "The cloud means that we rent servers over the internet instead of buying them. It is quick to start, and we can grow when more users come. I would not use it when the law says the data must stay in our building, or when steady work costs less on our own machines. I would compare the cost first.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_network",
+   "title": "Networking and hardware",
+   "field": "support",
+   "cues": [
+    "networking",
+    "CCNA",
+    "hardware",
+    "LAN",
+    "router",
+    "routers",
+    "firewall",
+    "desktop support",
+    "IT support",
+    "help desk",
+    "helpdesk",
+    "Windows Server",
+    "Linux",
+    "system administrator"
+   ],
+   "questions": [
+    {
+     "q": "A user says, “The internet is not working.” What do you check first?",
+     "checks": "Do you go step by step?",
+     "plan": [
+      "Ask if it is one person or everyone",
+      "Check the simple things",
+      "Test the connection",
+      "Pass it on with details"
+     ],
+     "keywords": [
+      [
+       "one",
+       "everyone",
+       "others",
+       "only"
+      ],
+      [
+       "cable",
+       "wi-fi",
+       "wifi",
+       "light",
+       "restart"
+      ],
+      [
+       "ping",
+       "test",
+       "address",
+       "router"
+      ],
+      [
+       "tell",
+       "inform",
+       "note",
+       "user"
+      ]
+     ],
+     "sample": "I'd ask if it is only this user or everyone, because that tells me where to look. If it is one computer, I check the cable or the Wi-Fi, and then the network address. I test the router next, and then a website outside. I tell the user what I'm doing, and I note the cause.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_test",
+   "title": "Software testing",
+   "field": "testing",
+   "cues": [
+    "manual testing",
+    "automation testing",
+    "Selenium",
+    "test cases",
+    "QA",
+    "quality assurance",
+    "software testing",
+    "software tester",
+    "bug tracking",
+    "JIRA",
+    "Jira"
+   ],
+   "questions": [
+    {
+     "q": "How do you decide what to test when there is little time?",
+     "checks": "Can you choose by risk?",
+     "plan": [
+      "Ask what changed",
+      "Think about what would hurt users most",
+      "Test that first",
+      "Say clearly what was not tested"
+     ],
+     "keywords": [
+      [
+       "changed",
+       "new",
+       "risk"
+      ],
+      [
+       "user",
+       "customer",
+       "payment",
+       "login",
+       "important"
+      ],
+      [
+       "first",
+       "main",
+       "before"
+      ],
+      [
+       "not tested",
+       "report",
+       "tell",
+       "list"
+      ]
+     ],
+     "sample": "I ask what changed and what would hurt users most if it failed. Login and payment come first, then the new part, and then the older pages that use the same code. At the end, I write a short list of what I did not test, so that the team can decide with full information.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_agile",
+   "title": "Agile and projects",
+   "field": "manager",
+   "cues": [
+    "agile",
+    "scrum",
+    "sprint",
+    "sprints",
+    "project management",
+    "project manager",
+    "project coordinator",
+    "stakeholder",
+    "stakeholders",
+    "PMP"
+   ],
+   "questions": [
+    {
+     "q": "What do you do when a project is going to be late?",
+     "checks": "Do you speak early and bring choices?",
+     "plan": [
+      "Find out how late",
+      "Tell people early",
+      "Offer choices",
+      "Agree on a new plan"
+     ],
+     "keywords": [
+      [
+       "late",
+       "delay",
+       "behind",
+       "how much"
+      ],
+      [
+       "tell",
+       "early",
+       "inform",
+       "honest"
+      ],
+      [
+       "choice",
+       "option",
+       "less",
+       "more",
+       "smaller",
+       "extend"
+      ],
+      [
+       "agree",
+       "plan",
+       "date",
+       "decide"
+      ]
+     ],
+     "sample": "I find out how late we are and why, and I tell the client early, before they ask. I bring choices with me. We can deliver a smaller part on time, add a person, or move the date. Then we agree on one plan, write it down, and check it every week.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_cad",
+   "title": "AutoCAD and engineering design",
+   "field": "core",
+   "cues": [
+    "AutoCAD",
+    "Autocad",
+    "AUTOCAD",
+    "SolidWorks",
+    "CATIA",
+    "Revit",
+    "site engineer",
+    "civil engineer",
+    "mechanical engineer",
+    "electrical engineer",
+    "PLC",
+    "quantity surveyor"
+   ],
+   "questions": [
+    {
+     "q": "How do you check a drawing before you send it to the site?",
+     "checks": "Do you understand that a drawing mistake costs money?",
+     "plan": [
+      "Check the sizes and scale",
+      "Compare it with the other drawings",
+      "Think about how it will be built",
+      "Get a second person to look"
+     ],
+     "keywords": [
+      [
+       "size",
+       "dimension",
+       "scale",
+       "measure"
+      ],
+      [
+       "compare",
+       "other",
+       "match",
+       "drawing"
+      ],
+      [
+       "build",
+       "site",
+       "worker",
+       "practical"
+      ],
+      [
+       "second",
+       "senior",
+       "colleague",
+       "ask"
+      ]
+     ],
+     "sample": "I check every size and the scale first, and then I compare the drawing with the other sheets, so that they match. I imagine how the workers will build it on the site, because some designs only work on paper. Finally, I ask a colleague to look at it, since new eyes find old mistakes.",
+     "story": false,
+     "min": 35,
+     "max": 200
+    }
+   ]
+  },
+  {
+   "id": "k_safety",
+   "title": "Safety and quality",
+   "field": "core",
+   "cues": [
+    "safety",
+    "quality control",
+    "quality checks",
+    "ISO",
+    "maintenance",
+    "production",
+    "compliance",
+    "HACCP"
+   ],
+   "questions": [
+    {
+     "q": "What would you do if you saw a colleague ignoring a safety rule?",
+     "checks": "Will you speak up in a respectful way?",
+     "plan": [
+      "Stop the danger first",
+      "Talk to the person in private",
+      "Explain the reason",
+      "Report it if it continues"
+     ],
+     "keywords": [
+      [
+       "stop",
+       "danger",
+       "immediately",
+       "first"
+      ],
+      [
+       "talk",
+       "tell",
+       "private",
+       "politely"
+      ],
+      [
+       "reason",
+       "hurt",
+       "accident",
+       "why"
+      ],
+      [
+       "report",
+       "supervisor",
+       "manager",
+       "again"
+      ]
+     ],
+     "sample": "If there was any danger, I would ask the person to stop immediately. Then I'd talk to them in private and explain why the rule matters, because one accident can change a life. If it happened again, I would report it to the supervisor. I'd rather have a difficult talk than an accident.",
+     "story": false,
+     "min": 35,
+     "max": 200
     }
    ]
   }
